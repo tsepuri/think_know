@@ -58,7 +58,7 @@ PLACEHOLDERS = frozenset({"xxx", "yyy", "www"})
 # %mor features that depend on the utterance rather than the word: case, subject agreement, mood
 # TODO: add explanation here of what each of these mean
 CONTEXT_FEATURES = frozenset({"Nom", "Acc", "Gen", "Dat", "S", "S1", "S2", "S3", "P", "P1", "P2", "P3", "Ind", "irr"})
-CATEGORIES = ("declarative", "interrogative", "NP", "PP", "so", "infinitival", "matrix_wh", "left_clause", "none")
+CATEGORIES = ("declarative", "interrogative", "NP", "PP", "so", "infinitival", "matrix_wh", "left_clause", "discourse", "none")
 
 
 def _collection_filter():
@@ -234,21 +234,79 @@ def _matrix_wh(verb):
     return None if wh is None or any(wh in c.subtree for c in left) else wh
 
 
-def is_matrix_polar(verb):
-    """True if `verb` heads a polar (yes/no) question: an auxiliary precedes its subject
-    (do you know, can't you think) and no matrix wh-word precedes it (what do you know)."""
-    subjects = [c.i for c in verb.children if c.dep_.startswith("nsubj")]
-    inverted = bool(subjects) and any(c.dep_.startswith("aux") and c.i < min(subjects) for c in verb.children)
-    return inverted and _matrix_wh(verb) is None
+def is_question_type(utterance_type):
+    """True for the CHILDES utterance types that end in a question mark (question, trail off question, ...)."""
+    return "question" in str(utterance_type)
 
 
-def classify_complement(verb):
+def is_matrix_polar(verb, question, post_hoc=True):
+    """True if `verb` heads a polar (yes/no) question with no matrix wh-word before it (what do
+    you know): an auxiliary precedes its subject (do you know, can't you think), or, post hoc,
+    `question` (the utterance is question-typed) and `verb` is the utterance's root with a
+    second-person subject before it (you know what the weather is?, you think he was still
+    hungry?). A first-person 'I think it's broken, isn't it?' asks about the complement, not the verb."""
+    subjects = [c for c in verb.children if c.dep_.startswith("nsubj")]
+    inverted = bool(subjects) and any(c.dep_.startswith("aux") and c.i < subjects[0].i for c in verb.children)
+    intonation = (post_hoc and question and bool(subjects) and subjects[0].i < verb.i and subjects[0].lower_ in ("you", "ya")
+                  and verb.head is None)
+    return (inverted or intonation) and _matrix_wh(verb) is None
+
+
+_DEMONSTRATIVES = frozenset({"this", "that", "these", "those", "dis", "dat"})
+
+
+def _discourse_know(verb):
+    """'you_know_what', 'i_know_who', 'know_why' etc. for 'know what/who' as a turn of phrase (you
+    know what? / but you know what, if you put these together / I know what, let's play cards /
+    know what? I'm gonna paint this), else None: a bare wh-word right after an uninverted,
+    unnegated know whose subject is 'you' (what or who), 'I' with know the utterance's root (what or
+    who; I think I know who is a sluice), or absent with know the utterance's root (what or why), with no
+    dependents of its own, no clause of know's after it, and no demonstrative right after it (a
+    parse often leaves 'you know what this [is]' / 'what that's' unattached). 'you know what that
+    is', 'I don't know what' and 'do you know what it is' are not it. The 'you know what' case was
+    checked on 2,000 tokens judged blind (2026-11-16): 98% of the tokens it relabels are the turn of phrase."""
+    if verb.lower_ != "know":
+        return None
+    subjects = [c for c in verb.children if c.dep_.startswith("nsubj")]
+    if subjects:
+        if len(subjects) != 1 or subjects[0].lower_ not in ("you", "ya", "i") or subjects[0].i != verb.i - 1:
+            return None
+        if subjects[0].lower_ == "i" and verb.head is not None:
+            return None
+        subject, words = ("i" if subjects[0].lower_ == "i" else "you"), ("what", "who")
+    else:
+        if verb.head is not None:
+            return None
+        subject, words = None, ("what", "why")
+    if any(c.dep_.startswith("aux") or c.dep_ == "neg" or c.lower_ in ("not", "never") or c.lower_.endswith("n't") for c in verb.children):
+        return None
+    wh = next((c for c in verb.children if c.i == verb.i + 1), None)
+    if wh is None or _word(wh) not in words or wh.children:
+        return None
+    if any(c.dep_ in ("ccomp", "xcomp") and c.i > wh.i for c in verb.children):
+        return None
+    root = verb
+    while root.head is not None:
+        root = root.head
+    following = next((t for t in sorted(root.subtree, key=lambda t: t.i) if t.i > wh.i), None)
+    if following is not None and _word(following) in _DEMONSTRATIVES:
+        return None
+    return f"{subject + '_' if subject else ''}know_{_word(wh)}"
+
+
+def classify_complement(verb, post_hoc=True):
     """(category, detail) for a mental verb token's complement; category is in CATEGORIES.
     Only dependents whose span lies right of the verb count as complements. A clause is
     interrogative only if a wh-word or whether/if opens it: a wh-word deeper inside (think
     [you know what this is]) or inside an object's relative clause (know [a lady who...])
     doesn't count, and an if-clause that is an adverbial, or is followed by the clause it
-    conditions (think [if you said it] [would he know]), is a conditional."""
+    conditions (think [if you said it] [would he know]), is a conditional. post_hoc adds the
+    fix found by comparing with the human annotations: discourse 'you/I know what/who' and
+    subjectless 'know what/why' (_discourse_know) are their own category, discourse, not bare-wh
+    interrogatives."""
+    discourse = _discourse_know(verb) if post_hoc else None
+    if discourse:
+        return "discourse", discourse
     right = [c for c in verb.children if c.i > verb.i and c.left_edge.i > verb.i]
     for dep in ("ccomp", "xcomp", "advcl"):
         for clause in (c for c in right if c.dep_ == dep):
@@ -382,17 +440,37 @@ def gra_tree(rows):
 COLUMNS = ["id", "lemma", "form", "category", "detail", "subject", "negated", "polar"]
 
 
-def _verb_row(verb):
-    """category, detail, subject, negated, polar for one verb token."""
-    return (*classify_complement(verb), *verb_features(verb), is_matrix_polar(verb))
+def _verb_row(verb, question, post_hoc=True):
+    """category, detail, subject, negated, polar for one verb token in a (question-typed or not) utterance."""
+    return (*classify_complement(verb, post_hoc), *verb_features(verb), is_matrix_polar(verb, question, post_hoc))
 
 
-def classify_gra(tokens):
+def is_retraced(tokens):
+    """Mask of `tokens` rows (load_target_tokens) for the words the %mor tier leaves out: CHAT
+    repetitions, retracings and fillers (I think [/] I think, went [/] went), which childes-db
+    keeps as tokens with no part of speech and no %gra. %gra parses the utterance without them."""
+    return tokens.gra_index.isna() & tokens.part_of_speech.fillna("").eq("") & ~tokens.gloss.isin(PLACEHOLDERS)
+
+
+def retraced_positions(tokens):
+    """{utterance id: frozenset of 0-based positions of its retraced words in its gloss}; childes-db
+    token_order numbers an utterance's gloss words from 1."""
+    rows = tokens[is_retraced(tokens)]
+    return {uid: frozenset(o - 1 for o in orders) for uid, orders in rows.groupby("utterance_id").token_order}
+
+
+def classify_gra(tokens, questions, post_hoc=True):
     """One row per mental verb (a TARGET_FORMS stem on the %mor tier, i.e. the dictionary form
     CHILDES lemmatizes the token to, tagged verb) in each parsed utterance of `tokens`
-    (load_target_tokens): COLUMNS. xxx/yyy/www tokens carry no %gra and are dropped; utterances
-    with any other token missing a %gra annotation are skipped."""
+    (load_target_tokens): COLUMNS. `questions` is the set of question-typed utterance ids
+    (is_question_type; %gra has no end mark). xxx/yyy/www tokens and retraced words (is_retraced) carry no
+    %gra and are dropped; utterances with any other token missing a %gra annotation are skipped.
+    post_hoc=False is the original (pre-2026-11-16) pipeline: an utterance with a retraced word is
+    skipped too, losing 5.9% of mental-verb utterances, and classify_complement runs without its
+    post hoc fixes."""
     tokens = tokens[~(tokens.gloss.isin(PLACEHOLDERS) & tokens.gra_index.isna())]
+    if post_hoc:
+        tokens = tokens[~is_retraced(tokens)]
     unparsed = tokens.loc[tokens.gra_index.isna() | tokens.gra_relation.isna(), "utterance_id"].unique()
     parsed = tokens[~tokens.utterance_id.isin(unparsed)].sort_values(["utterance_id", "gra_index"])
     ids = parsed.utterance_id.to_numpy()
@@ -407,13 +485,17 @@ def classify_gra(tokens):
             continue
         nodes = _gra_nodes(*(c[start:end] for c in columns))
         for k in targets + start:
-            rows.append((ids[k], columns[2][k], columns[1][k], *_verb_row(nodes[columns[0][k]])))
+            rows.append((ids[k], columns[2][k], columns[1][k], *_verb_row(nodes[columns[0][k]], ids[k] in questions, post_hoc)))
     return pd.DataFrame(rows, columns=COLUMNS)
 
 
-def classify_gra_utterances(tokens, utterances):
+def classify_gra_utterances(tokens, utterances, post_hoc=True):
     """classify_gra joined with utterance metadata (the gloss as `text`)."""
-    return classify_gra(tokens).merge(utterances.assign(text=utterances.gloss), on="id", how="left")
+    questions = set(utterances.id[utterances.type.map(is_question_type)])
+    return classify_gra(tokens, questions, post_hoc).merge(utterances.assign(text=utterances.gloss), on="id", how="left")
+
+
+# spaCy parsing: the cross-check parser before CAIT, kept for notebooks/archive/childes_think_know_spacy.py
 
 
 def target_verbs(doc):
@@ -431,7 +513,7 @@ def classify_docs(docs):
             if t.lower_ in forms and not (t.lemma_ in TARGET_FORMS and t.pos_ == "VERB"):
                 non_verbs[(t.lower_, t.pos_)] += 1
         for verb in target_verbs(doc):
-            rows.append((index, verb.lemma_, verb.lower_, *_verb_row(verb)))
+            rows.append((index, verb.lemma_, verb.lower_, *_verb_row(verb, doc[-1].text == "?", post_hoc=False)))
     return pd.DataFrame(rows, columns=["text_index", *COLUMNS[1:]]), non_verbs
 
 
@@ -471,6 +553,51 @@ def classify_utterances(utterances, nlp, path, n_process=1):
     return verbs.join(hits.assign(text=texts), on="text_index").drop(columns="text_index")
 
 
+_CLITIC = re.compile(r"^(.+?)(n't|'s|'re|'ll|'ve|'d|'m)$")
+
+
+def cait_words(gloss, drop=frozenset()):
+    """[(CAIT word, 0-based position of the gloss word it comes from)] for a CHILDES gloss:
+    xxx/yyy/www and the words at `drop` positions (retraced_positions, so CAIT sees the same words
+    %gra parsed) left out, 'i' capitalized, clitics split off as UD does (what's -> what 's,
+    don't -> do n't, can't -> ca n't; both pieces keep the gloss word's position)."""
+    words = []
+    for position, t in enumerate(gloss.split()):
+        t = t.lower()
+        if position in drop or t in PLACEHOLDERS:
+            continue
+        t = "I" + t[1:] if t == "i" or t.startswith("i'") else t
+        m = _CLITIC.match(t)
+        words += [(w, position) for w in (m.groups() if m else [t])]
+    return words
+
+
+def cait_input(gloss, utterance_type, drop=frozenset()):
+    """CHILDES gloss -> CAIT (UD_English-CHILDES) words (cait_words), with a final ? for
+    question-type utterances, . otherwise."""
+    return [w for w, _ in cait_words(gloss, drop)] + ["?" if is_question_type(utterance_type) else "."]
+
+
+def classify_cait(parses, utterances, post_hoc=True):
+    """One row per mental verb in CAIT parses (cait_parse.py: id, words, upos, heads, rels):
+    COLUMNS, where a target is a TARGET_FORMS form tagged VERB, joined with utterance metadata.
+    post_hoc as in classify_complement and is_matrix_polar (the retraced-word fix is in the
+    parses themselves); a parse ending in ? is a question (cait_input)."""
+    form_stem = {f: stem for stem, forms in TARGET_FORMS.items() for f in forms}
+    rows = []
+    for uid, words, upos, heads, rels in zip(parses.id, parses.words, parses.upos, parses.heads, parses.rels):
+        lowered = [w.lower() for w in words]
+        targets = [i for i, (w, p) in enumerate(zip(lowered, upos)) if w in form_stem and p == "VERB"]
+        if not targets:
+            continue
+        indices = list(range(1, len(words) + 1))
+        stems = [form_stem.get(w, w) for w in lowered]
+        nodes = _gra_nodes(indices, lowered, stems, upos, [r.split(":")[0] for r in rels], [int(h) for h in heads])
+        rows += [(uid, stems[i], lowered[i], *_verb_row(nodes[i + 1], words[-1] == "?", post_hoc)) for i in targets]
+    verbs = pd.DataFrame(rows, columns=COLUMNS)
+    return verbs.merge(utterances.assign(text=utterances.gloss), on="id", how="left")
+
+
 def read_conllu(path):
     """[(comments, words)] for each sentence of a CoNLL-U file: comments as {key: value}
     (`# key = value` lines), words as (index, form, lemma, upos, relation, head), lowercased,
@@ -492,7 +619,7 @@ def read_conllu(path):
     return sentences
 
 
-def classify_conllu(sentences, reference=None):
+def classify_conllu(sentences, reference=None, post_hoc=True):
     """One row per mental verb in each CoNLL-U sentence: sentence position, lemma, k (its
     occurrence among the sentence's verbs of that lemma), then COLUMNS[3:]. Verbs and lemmas come
     from `reference` (the gold sentences), so a parser's predicted trees of the same words are
@@ -500,7 +627,7 @@ def classify_conllu(sentences, reference=None):
     rows = []
     for n, ((_, words), (_, ref)) in enumerate(zip(sentences, reference or sentences)):
         nodes = _gra_nodes([w[0] for w in words], [w[1] for w in words], [r[2] for r in ref], [r[3] for r in ref], [w[4] for w in words], [w[5] for w in words])
-        rows += [(n, r[2], *_verb_row(nodes[r[0]])) for r in ref if r[2] in TARGET_FORMS and r[3] == "VERB"]
+        rows += [(n, r[2], *_verb_row(nodes[r[0]], ref[-1][1] == "?", post_hoc)) for r in ref if r[2] in TARGET_FORMS and r[3] == "VERB"]
     result = pd.DataFrame(rows, columns=["sentence", "lemma", *COLUMNS[3:]])
     return result.assign(k=result.groupby(["sentence", "lemma"]).cumcount())
 
@@ -605,6 +732,99 @@ def augmentation_sweep(table, multiples):
         "think_decl_per_interrog": think.declarative / (think.interrogative + added),
         "share_of_think_added": added / (think.total + added),
     })
+
+
+def ablation_options(table):
+    """The planned manipulations of think's and know's clausal complements, one row each, from
+    `table` (category_table indexed by lemma; D, I, N = declarative, interrogative, total):
+    1. remove know + interrogative uses until know's I = D, and as many think + declarative uses
+       (so the two verbs lose the same number of uses);
+    2. relabel think + declarative uses as interrogative until think's I / (D + I) is know's;
+    3. relabel know + interrogative uses as declarative until know's I / (D + I) is think's.
+    Columns: uses changed (rounded up), as a share of the changed category and of the verb's uses,
+    and each verb's resulting I / (D + I), D / N, I / N and N."""
+    k, t = table.loc["know"], table.loc["think"]
+    share = lambda v: v.interrogative / (v.declarative + v.interrogative)
+    n1 = np.ceil(k.interrogative - k.declarative)
+    n2 = np.ceil(share(k) * (t.declarative + t.interrogative) - t.interrogative)
+    n3 = np.ceil(k.interrogative - share(t) * (k.declarative + k.interrogative))
+    # (know D, I, N), (think D, I, N), uses changed, changed category's count
+    states = {
+        "observed": ((k.declarative, k.interrogative, k.total), (t.declarative, t.interrogative, t.total), 0, np.nan),
+        "1: remove know interrog. + think decl.": ((k.declarative, k.interrogative - n1, k.total - n1), (t.declarative - n1, t.interrogative, t.total - n1), n1, k.interrogative),
+        "2: think decl. -> interrog.": ((k.declarative, k.interrogative, k.total), (t.declarative - n2, t.interrogative + n2, t.total), n2, t.declarative),
+        "3: know interrog. -> decl.": ((k.declarative + n3, k.interrogative - n3, k.total), (t.declarative, t.interrogative, t.total), n3, k.interrogative),
+    }
+    rows = {}
+    for name, ((kd, ki, kn), (td, ti, tn), n, source) in states.items():
+        verb_total = k.total if name.startswith(("1", "3")) else t.total
+        rows[name] = {
+            "uses_changed": n, "share_of_category": n / source, "share_of_verb_uses": n / verb_total,
+            "know_p_interrog": ki / (kd + ki), "think_p_interrog": ti / (td + ti),
+            "know_decl_share": kd / kn, "know_interrog_share": ki / kn, "think_decl_share": td / tn, "think_interrog_share": ti / tn,
+            "know_total": kn, "think_total": tn,
+        }
+    return pd.DataFrame(rows).T
+
+
+def equalizing_removal(table, targets):
+    """For each target interrogative share p of clausal complements (between think's and know's),
+    the removals that give both verbs p: know + interrogative uses removed, I_k - D_k p / (1 - p),
+    and think + declarative uses removed, D_t - I_t (1 - p) / p, with each as a share of that verb's uses."""
+    k, t = table.loc["know"], table.loc["think"]
+    p = pd.Series(targets)
+    know_removed = k.interrogative - k.declarative * p / (1 - p)
+    think_removed = t.declarative - t.interrogative * (1 - p) / p
+    return pd.DataFrame({
+        "target_p_interrog": p, "know_interrog_removed": know_removed, "think_decl_removed": think_removed,
+        "total_removed": know_removed + think_removed,
+        "share_of_know_removed": know_removed / k.total, "share_of_think_removed": think_removed / t.total,
+    })
+
+
+def removal_crossings(table):
+    """Where removing know + interrogative and think + declarative uses at the same time first gives
+    both verbs the same interrogative share, for two schedules (`table` as in ablation_options):
+    the same number n from each, the smaller root of n^2 - n (I_k + D_t) + I_k D_t - I_t D_k = 0;
+    and the same fraction f of each category, 1 - f = sqrt(I_t D_k / (I_k D_t)). One row per
+    schedule: uses removed from each verb, as a share of its category and of its uses, and the
+    common share reached."""
+    k, t = table.loc["know"], table.loc["think"]
+    b = k.interrogative + t.declarative
+    n = (b - np.sqrt(b * b - 4 * (k.interrogative * t.declarative - t.interrogative * k.declarative))) / 2
+    f = 1 - np.sqrt(t.interrogative * k.declarative / (k.interrogative * t.declarative))
+    rows = {}
+    for name, know_removed, think_removed in (("same number", n, n), ("same fraction", f * k.interrogative, f * t.declarative)):
+        rows[name] = {
+            "know_interrog_removed": know_removed, "think_decl_removed": think_removed,
+            "share_of_know_interrog": know_removed / k.interrogative, "share_of_think_decl": think_removed / t.declarative,
+            "share_of_know_uses": know_removed / k.total, "share_of_think_uses": think_removed / t.total,
+            "p_interrog": (k.interrogative - know_removed) / (k.declarative + k.interrogative - know_removed),
+        }
+    return pd.DataFrame(rows).T
+
+
+def parallel_relabelling(table, targets):
+    """Relabel think + declarative uses as interrogative and know + interrogative uses as
+    declarative at the same time, so both verbs reach a common interrogative share p of their
+    clausal complements (between think's and know's; `table` as in ablation_options). Rows per p:
+    think uses relabelled, p (D_t + I_t) - I_t; know uses relabelled, I_k - p (D_k + I_k); their
+    total; and each as a share of the relabelled category."""
+    k, t = table.loc["know"], table.loc["think"]
+    p = pd.Series(targets, dtype=float)
+    think_n = p * (t.declarative + t.interrogative) - t.interrogative
+    know_n = k.interrogative - p * (k.declarative + k.interrogative)
+    return pd.DataFrame({
+        "target_p_interrog": p, "think_decl_relabelled": think_n, "know_interrog_relabelled": know_n, "total_relabelled": think_n + know_n,
+        "share_of_think_decl": think_n / t.declarative, "share_of_know_interrog": know_n / k.interrogative,
+    })
+
+
+def parallel_relabelling_even(table):
+    """The common share p at which parallel_relabelling relabels the same number of uses of each
+    verb: p = (I_k + I_t) / (D_k + I_k + D_t + I_t)."""
+    k, t = table.loc["know"], table.loc["think"]
+    return (k.interrogative + t.interrogative) / (k.declarative + k.interrogative + t.declarative + t.interrogative)
 
 
 def augmentation_crossing(table):

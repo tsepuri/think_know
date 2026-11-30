@@ -80,7 +80,7 @@ def _swap_embedded_copula(sentence, from_tense, to_tense):
 
 
 # TODO: refactor change methods to avoid duplicate code
-def change_person(sentence, matrix_subj, matrix_verb, from_person, to_person, tense, matrix_type):
+def change_person(sentence, matrix_subj, matrix_verb, from_person, to_person, tense, matrix_type, negation="no"):
     """Swap the matrix subject and re-agree the verb. In a declarative that
     means reconjugating the verb ('John thinks' -> 'I think'); in a wh/polar
     question the verb stays bare and agreement lives on the fronted do-support
@@ -93,6 +93,9 @@ def change_person(sentence, matrix_subj, matrix_verb, from_person, to_person, te
         return None
     if matrix_type in QUESTION_TYPES:
         result = _splice_aux(result, do_form(from_person, tense), do_form(to_person, tense))
+    elif negation == "yes":
+        # agreement is on do-support: 'John doesn't think' -> 'I don't think'
+        result = _splice(result, f"{do_form(from_person, tense)}n't", f"{do_form(to_person, tense)}n't")
     else:
         result = _splice(result, conjugate(matrix_verb, from_person, tense), conjugate(matrix_verb, to_person, tense))
     if result is None:
@@ -100,7 +103,7 @@ def change_person(sentence, matrix_subj, matrix_verb, from_person, to_person, te
     return result, new_subj
 
 
-def change_tense(sentence, matrix_subj, matrix_verb, person, from_tense, to_tense, matrix_type):
+def change_tense(sentence, matrix_subj, matrix_verb, person, from_tense, to_tense, matrix_type, negation="no"):
     """Swap matrix verb tense and the embedded copula (is/was). Returns None
     if the matrix verb's conjugated form for `from_tense` isn't found.
     Wh/polar questions take a separate path that swaps the do-support
@@ -114,8 +117,12 @@ def change_tense(sentence, matrix_subj, matrix_verb, person, from_tense, to_tens
         return None if result is None else _swap_embedded_copula(result, from_tense, to_tense)
     if matrix_type != "declarative":
         return None
-    old_verb_form = conjugate(matrix_verb, person, from_tense)
-    new_verb_form = conjugate(matrix_verb, person, to_tense)
+    if negation == "yes":
+        # tense is on do-support: 'John doesn't know' -> 'John didn't know'
+        old_verb_form, new_verb_form = f"{do_form(person, from_tense)}n't", f"{do_form(person, to_tense)}n't"
+    else:
+        old_verb_form = conjugate(matrix_verb, person, from_tense)
+        new_verb_form = conjugate(matrix_verb, person, to_tense)
     result = _splice(sentence, old_verb_form, new_verb_form)
     if result is None:
         return None

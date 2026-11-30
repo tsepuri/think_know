@@ -4,6 +4,7 @@
       "phenomenon": "CP + Q",
       "subtype": null,
       "code": "cpq",
+      "category": "syntax",
       "comparison": "differences",
       "group_id": "GRP001",
       "comparison_types": [
@@ -35,6 +36,7 @@
       "phenomenon": "NP complement",
       "subtype": "NP vs CP copula deletion",
       "code": "npcop",
+      "category": "syntax",
       "group_id": "GRP002",
       "comparison": "differences",
       "comparison_types": [
@@ -63,6 +65,7 @@
       "phenomenon": "NP complement",
       "subtype": "NP vs. new sentence",
       "code": "npnew",
+      "category": "syntax",
       "comparison": "differences",
       "group_id": "GRP003",
       "comparison_types": [
@@ -91,6 +94,7 @@
       "phenomenon": "NP complement",
       "subtype": "NP vs. PP",
       "code": "nppp",
+      "category": "syntax",
       "comparison": "differences",
       "group_id": "GRP004",
       "comparison_types": [
@@ -110,6 +114,7 @@
       "phenomenon": "Factive island",
       "subtype": null,
       "code": "fact",
+      "category": "syntax",
       "comparison": "direct",
       "group_id": "GRP005",
       "comparison_types": [
@@ -148,6 +153,7 @@
       "phenomenon": "Ellipsis",
       "subtype": "Standalone",
       "code": "ellsa",
+      "category": "syntax",
       "comparison": "direct",
       "group_id": "GRP006",
       "comparison_types": [
@@ -204,6 +210,7 @@
       "phenomenon": "Ellipsis",
       "subtype": "Response to polar Q",
       "code": "ellpolq",
+      "category": "syntax",
       "comparison": "differences",
       "group_id": "GRP007",
       "comparison_types": [
@@ -217,6 +224,7 @@
       "phenomenon": "Ellipsis",
       "subtype": "Response to wh Q",
       "code": "ellwhq",
+      "category": "syntax",
       "comparison": "differences",
       "group_id": "GRP008",
       "comparison_types": [
@@ -230,6 +238,7 @@
       "phenomenon": "Ellipsis",
       "subtype": "Response to declarative",
       "code": "elldecl",
+      "category": "syntax",
       "comparison": "direct",
       "group_id": "GRP009",
       "comparison_types": [
@@ -243,6 +252,7 @@
       "phenomenon": "Parenthetical",
       "subtype": "Slifting",
       "code": "slift",
+      "category": "both",
       "comparison": "direct",
       "group_id": "GRP010",
       "comparison_types": [
@@ -251,6 +261,121 @@
       ],
       "manipulated_types": [],
       "free_embedded_clause": true
+    },
+    {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "code": "entcan",
+      "category": "sem/prag",
+      "comparison": "differences",
+      "group_id": "GRP011",
+      "comparison_types": [
+        "matrix_verb",
+        "continuation"
+      ],
+      "manipulated_types": [
+        "tense",
+        "matrix_subj_category"
+      ],
+      "followup_agreement": true,
+      "exclusions": [
+        {
+          "match": {
+            "tense": "present",
+            "matrix_subj_category": "first_person"
+          },
+          "reason": "'I think it is raining, and it is not raining.' is a Moore paradox for think too, so the present first-person set has no grammatical deny row; 'I thought .., and it was not ..' is fine"
+        }
+      ]
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "code": "projneg",
+      "category": "sem/prag",
+      "comparison": "differences",
+      "group_id": "GRP012",
+      "comparison_types": [
+        "matrix_verb",
+        "continuation"
+      ],
+      "manipulated_types": [
+        "tense",
+        "matrix_subj_category"
+      ],
+      "followup_agreement": true,
+      "exclusions": [
+        {
+          "match": {
+            "tense": "present",
+            "matrix_subj_category": "first_person"
+          },
+          "reason": "'I don't know it is raining. It is raining.' asserts p while denying knowing it (Moore paradox), so the know/affirm row isn't grammatical; 'I didn't know it was raining. It was raining.' is fine"
+        }
+      ]
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "polar",
+      "code": "projpol",
+      "category": "sem/prag",
+      "comparison": "differences",
+      "group_id": "GRP013",
+      "comparison_types": [
+        "matrix_verb",
+        "continuation"
+      ],
+      "manipulated_types": [
+        "tense",
+        "matrix_subj_category"
+      ],
+      "followup_agreement": true,
+      "exclusions": [
+        {
+          "match": {
+            "matrix_subj_category": "first_person"
+          },
+          "reason": "asking about your own mental state ('Do I know it is raining?', 'Did I think the store was open?') is odd for both verbs"
+        }
+      ]
+    },
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to declarative",
+      "code": "atdecl",
+      "category": "sem/prag",
+      "comparison": "differences",
+      "group_id": "GRP014",
+      "comparison_types": [
+        "matrix_verb",
+        "continuation"
+      ],
+      "manipulated_types": [
+        "matrix_subj_category"
+      ],
+      "followup_agreement": true,
+      "exclusions": [
+        {
+          "match": {
+            "matrix_subj_category": "first_person"
+          },
+          "reason": "'A: I think that it is raining. B: No, you don't.' - B can't deny A's report of A's own belief, so the think/matrix-denial row isn't grammatical"
+        }
+      ]
+    },
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to wh Q",
+      "code": "atwhq",
+      "category": "sem/prag",
+      "comparison": "direct",
+      "group_id": "GRP015",
+      "comparison_types": [
+        "embedded_type"
+      ],
+      "manipulated_types": [],
+      "notes": "third person only: 'B: I know they are in the kitchen.' is a direct answer, and 'B: You know they are in the kitchen.' a reminder, so neither is worse than think",
+      "followup_agreement": true
     }
   ]
 }
