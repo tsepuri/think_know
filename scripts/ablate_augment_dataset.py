@@ -1,14 +1,19 @@
 """Write an ablated or relabelled copy of the Eng-NA/Eng-UK CHILDES utterances, for the notebook's
-ablation planning. Categories come from classify_complement on the chosen parse (--parser gra:
-%gra, the default; cait: cache/childes_mental_verb_cait.parquet), post hoc pipeline, every
-speaker. Only utterances whose sole think/know token is the targeted one are changed, so no other
+ablation planning. Categories come from classify_complement on the chosen parse, post hoc
+pipeline, every speaker: --parser majority (the default) is a 2-of-3 vote of %gra, CAIT and Qwen
+on the clausal decision, falling back on CAIT with no majority (ch.majority_verbs; edit sites come
+from the tree of the parser that agrees with the vote); gra is %gra alone; cait is
+cache/childes_mental_verb_cait.parquet alone. Only utterances whose sole think/know token is the targeted one are changed, so no other
 think/know count moves. With D, I, C = a verb's declarative, interrogative and clausal counts:
 
+--mode original: the corpus unchanged, written like the others (the baseline to train on).
 --mode remove (option 1): remove n = I_k - D_k utterances with a know + interrogative token
     (know to 50% interrogative) and n with a think + declarative token. --control removes n random
     utterances whose sole think/know token is a know token, and n whose sole one is a think token.
---mode relabel50 (options 2 and 3 in parallel, both verbs to 50%) and --mode relabel_even (the
-    same number for each verb, so both meet at (I_k + I_t) / (C_k + C_t), about 29%): edit
+--mode relabel50 (options 2 and 3 in parallel, both verbs to 50%), --mode relabel_even (the
+    same number for each verb, so both meet at (I_k + I_t) / (C_k + C_t), about 29%) and --mode
+    relabel_grammatical (every know interrogative that can be edited grammatically, and as many
+    think declaratives as bring think to the same share, (I_k - grammatical) / C_k, about 59%): edit
     think + declarative complements into interrogatives and know + interrogative complements into
     declaratives. A declarative becomes interrogative by replacing its complementizer 'that' with
     'whether', or inserting 'whether' before the clause; an interrogative becomes declarative by
@@ -24,7 +29,7 @@ think/know count moves. With D, I, C = a verb's declarative, interrogative and c
     python scripts/ablate_augment_dataset.py --mode relabel50 --control
 
 Writes cache/ablations/<mode>[_anyopener][_control]_<parser>_seed<seed>/: utterances.parquet (load_utterances'
-columns; removed utterances dropped, edited glosses replaced), changed.csv (each removed or edited
+columns, ordered by transcript and position in it; removed utterances dropped, edited glosses replaced), changed.csv (each removed or edited
 utterance, with the token's lemma and category, and for edits the new category, whether the edit
 is grammatical, and the old and new gloss) and summary.json (think/know counts before and after).
 """
@@ -57,13 +62,28 @@ def counts(think_know):
 
 
 def load_verbs(parser, utterances, tokens):
+    """Classified verb rows, with `parse` naming whose tree each row's edit sites come from."""
     if parser == "gra":
-        return ch.classify_gra_utterances(tokens, utterances)
-    return ch.classify_cait(pd.read_parquet(CACHE / "childes_mental_verb_cait.parquet"), utterances)
+        return ch.classify_gra_utterances(tokens, utterances).assign(parse="gra")
+    gra = ch.classify_gra_utterances(tokens, utterances)
+    cait = ch.classify_cait(pd.read_parquet(CACHE / "childes_mental_verb_cait.parquet"), utterances, variants=ch.variant_targets(gra))
+    if parser == "cait":
+        return cait.assign(parse="cait")
+    return ch.majority_verbs(gra, cait, ch.load_qwen_labels(CACHE))
 
 
-def trees(parser, ids, utterances, tokens):
-    """{utterance id: (nodes, {node index: 0-based gloss word position})} for the utterances `ids`."""
+def parse_trees(rows, utterances, tokens):
+    """trees() for each row's utterance, from the parse named in its `parse` column."""
+    out, variants = {}, ch.variant_targets(rows)
+    for parser, ids in rows.groupby("parse").id:
+        out |= trees(parser, set(ids), utterances, tokens, variants)
+    return out
+
+
+def trees(parser, ids, utterances, tokens, variants=None):
+    """{utterance id: (nodes, {node index: 0-based gloss word position})} for the utterances `ids`;
+    `variants` (ch.variant_targets) as in classify_cait, for CAIT's trees."""
+    variants = variants or {}
     out = {}
     if parser == "gra":
         rows = tokens[tokens.utterance_id.isin(ids) & ~ch.is_retraced(tokens) & ~(tokens.gloss.isin(ch.PLACEHOLDERS) & tokens.gra_index.isna())]
@@ -77,7 +97,7 @@ def trees(parser, ids, utterances, tokens):
     form_stem = {f: stem for stem, forms in ch.TARGET_FORMS.items() for f in forms}
     for uid, words, upos, heads, rels in zip(parses.id, parses.words, parses.upos, parses.heads, parses.rels):
         lowered = [w.lower() for w in words]
-        nodes = ch._gra_nodes(list(range(1, len(words) + 1)), lowered, [form_stem.get(w, w) for w in lowered], upos,
+        nodes = ch._gra_nodes(list(range(1, len(words) + 1)), lowered, [form_stem.get(w) or variants.get((uid, w), w) for w in lowered], upos,
                               [r.split(":")[0] for r in rels], [int(h) for h in heads])
         positions = [p for _, p in ch.cait_words(glosses[uid], drop.get(uid, frozenset()))]
         out[uid] = (nodes, {k + 1: p for k, p in enumerate(positions)})
@@ -143,8 +163,8 @@ def edits(pool, new_category, word, sites, glosses):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--mode", choices=["remove", "relabel50", "relabel_even"], required=True)
-    parser.add_argument("--parser", choices=["gra", "cait"], default="gra")
+    parser.add_argument("--mode", choices=["original", "remove", "relabel50", "relabel_even", "relabel_grammatical"], required=True)
+    parser.add_argument("--parser", choices=["majority", "gra", "cait"], default="majority")
     parser.add_argument("--control", action="store_true")
     parser.add_argument("--any-opener", action="store_true", help="relabel modes: pick interrogatives at random, not grammatical swaps first")
     parser.add_argument("--seed", type=int, default=0)
@@ -160,7 +180,9 @@ def main():
     is_ = lambda lemma, category: sole[sole.lemma.isin(lemma) & sole.category.eq(category)]
     summary = {"mode": args.mode, "parser": args.parser, "control": args.control, "any_opener": args.any_opener, "seed": args.seed}
 
-    if args.mode == "remove":
+    if args.mode == "original":
+        changed, out_utterances, after = think_know.iloc[:0], utterances, before
+    elif args.mode == "remove":
         n = before["know"]["interrogative"] - before["know"]["declarative"]
         pools = [sole[sole.lemma == "know"], sole[sole.lemma == "think"]] if args.control else [is_(["know"], "interrogative"), is_(["think"], "declarative")]
         changed = pd.concat([pool.sample(n, random_state=args.seed) for pool in pools])
@@ -173,15 +195,23 @@ def main():
             assert after["know"]["declarative"] == after["know"]["interrogative"]
         summary["removed_per_verb"] = n
     else:
-        target = 0.5 if args.mode == "relabel50" else ch.parallel_relabelling_even(table)
+        assert not (args.mode == "relabel_grammatical" and args.any_opener), "relabel_grammatical uses grammatical edits only"
+        lemmas = (["think", "know"], ["think", "know"]) if args.control else (["think"], ["know"])
+        decl, interrog, know_interrog = is_(lemmas[0], "declarative"), is_(lemmas[1], "interrogative"), is_(["know"], "interrogative")
+        sites = parse_trees(pd.concat([decl, interrog, know_interrog]).drop_duplicates("id"), utterances, tokens)
+        glosses = utterances.set_index("id").gloss
+        # know interrogatives that can become declaratives grammatically: the lowest share know reaches
+        # without an ungrammatical edit is (I_k - pool) / C_k
+        pool = int(edits(know_interrog, "declarative", "that", sites, glosses).grammatical.sum())
+        know_row = table.loc["know"]
+        if args.mode == "relabel_grammatical":
+            target = (know_row.interrogative - pool) / (know_row.declarative + know_row.interrogative)
+        else:
+            target = 0.5 if args.mode == "relabel50" else ch.parallel_relabelling_even(table)
         need = ch.parallel_relabelling(table, [target]).iloc[0]
-        n_think, n_know = int(np.ceil(need.think_decl_relabelled)), int(np.ceil(need.know_interrog_relabelled))
+        n_think, n_know = int(np.ceil(need.think_decl_relabelled)), int(np.ceil(need.know_interrog_relabelled - 1e-9))
         if args.mode == "relabel_even":
             n_think = n_know = max(n_think, n_know)
-        lemmas = (["think", "know"], ["think", "know"]) if args.control else (["think"], ["know"])
-        decl, interrog = is_(lemmas[0], "declarative"), is_(lemmas[1], "interrogative")
-        sites = trees(args.parser, set(decl.id) | set(interrog.id), utterances, tokens)
-        glosses = utterances.set_index("id").gloss
         to_interrog = edits(decl, "interrogative", "whether", sites, glosses).sample(n_think, random_state=args.seed)
         to_decl = edits(interrog, "declarative", "that", sites, glosses)
         if args.any_opener:
@@ -202,15 +232,19 @@ def main():
             for lemma in ("think", "know"):
                 assert abs(after[lemma]["p_interrog_of_clausal"] - target) < 1e-3, (lemma, after[lemma], target)
         assert (out_utterances.gloss != utterances.gloss).sum() == len(changed)
-        summary |= {"target_p_interrog": float(target), "think_decl_to_interrog": n_think, "know_interrog_to_decl": n_know,
+        if args.mode == "relabel_grammatical" and not args.control:
+            assert changed.grammatical.all()
+        summary |= {"target_p_interrog": float(target), "grammatical_know_pool": pool, "think_decl_to_interrog": n_think, "know_interrog_to_decl": n_know,
                     "edited_by_lemma": {f"{lemma} -> {category}": int(k) for (lemma, category), k in changed.groupby(["lemma", "new_category"]).size().items()},
                     "ungrammatical_edits": int((~changed.grammatical).sum())}
 
     out = CACHE / "ablations" / f"{args.mode}{'_anyopener' if args.any_opener else ''}{'_control' if args.control else ''}_{args.parser}_seed{args.seed}"
     out.mkdir(parents=True, exist_ok=True)
+    out_utterances = out_utterances.sort_values(["transcript_id", "utterance_order"], kind="stable")
+    assert not out_utterances.duplicated(["transcript_id", "utterance_order"]).any()
     out_utterances.to_parquet(out / "utterances.parquet", index=False)
     columns = ["id", "lemma", "form", "category", "detail", "speaker_role", "corpus_name", "transcript_id"]
-    columns += ["new_category", "grammatical", "edit", "old_gloss", "new_gloss"] if args.mode != "remove" else ["gloss"]
+    columns += ["gloss"] if args.mode in ("original", "remove") else ["new_category", "grammatical", "edit", "old_gloss", "new_gloss"]
     changed[columns].to_csv(out / "changed.csv", index=False)
     summary |= {"utterances_before": len(utterances), "utterances_after": len(out_utterances), "before": before, "after": after}
     (out / "summary.json").write_text(json.dumps(summary, indent=2))

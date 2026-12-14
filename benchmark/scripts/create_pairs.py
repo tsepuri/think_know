@@ -29,7 +29,7 @@ import json
 import pandas as pd
 
 OUTPUT_COLUMNS = [
-    "phenomenon", "subtype", "group_id", "seed_id", "comparison", "condition_type",
+    "category", "phenomenon", "subtype", "group_id", "seed_id", "comparison", "condition_type",
     "comparison_type", "tense", "negation", "matrix_subj_category", "matrix_subj", "matrix_type",
     "verb_target", "verb_reference", "unique_id", "assertion_id", "rank",
     "sentence1", "sentence2"
@@ -261,6 +261,7 @@ def build_pairs(config, sentences_df, phenomena=None, subtypes=None, mode="diffe
         comparison = condition["comparison"]
         for set_rows in iter_groups(matched_sentences):
             meta = {
+                "category": condition.get("category", ""),
                 "phenomenon": condition["phenomenon"],
                 "subtype": condition.get("subtype") or "",
                 "group_id": condition.get("group_id"),

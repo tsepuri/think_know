@@ -1,0 +1,3987 @@
+### c1494 (know)
+   Target_Child: yeah
+   Target_Child: head
+   Mother: 
+>> Mother: do you [[know]] what it looks like Thomas
+   Mother: it looks like the cockerel on the Rice on the Kellogs_Cornflake packet doesn't it
+   Target_Child: yes
+
+### c1495 (know)
+   Target_Child: yeah
+   Investigator: you wanna put all the people on the merry-go-round
+   Target_Child: how_about her
+>> Investigator: you [[know]] what
+   Investigator: let's try her
+   Target_Child: yeah
+
+### c1496 (know)
+   Investigator: there's one bed here one bed here and one bed here
+   Adult: mm
+   Adult: we're turn da page
+>> Target_Child: you [[know]] what
+   Investigator: okay
+   Investigator: what
+
+### c1497 (know)
+   Father: what does that turkey say
+   Target_Child: gobble_gobble
+   Target_Child: 
+>> Father: you [[know]] what
+   Father: tomorrow Sandra is gonna take you to the beach
+   Target_Child: careful
+
+### c1498 (know)
+   Target_Child: draw circles
+   Mother: okay let's draw circles
+   Target_Child: broken
+>> Mother: yeah that's broken you [[know]] what we can draw at the other end if I peel back the paper though
+   Target_Child: Mommy doing
+   Mother: Mommy's taking the paper off of this end so we can draw at both ends
+
+### c1499 (know)
+   Mother: alright little boy you don't hafta take everything and toss it on the floor
+   Mother: yeah
+   Mother: Alex this looks really pasty
+>> Mother: Mommy doesn't [[know]] what she did wrong
+   Mother: but it doesn't look too good little boy
+   Mother: it doesn't look too good
+
+### c1500 (know)
+   Participant: almost look like kicks
+   Participant: oh
+   Participant: and look what else
+>> Participant: can you [[know]] what that is
+   Participant: what an egg
+   Participant: looks like he's gonna eat an egg
+
+### c1502 (know)
+   Mother: yeah
+   Mother: Daddy's not going to work tomorrow because he's got tomorrow off as well
+   Mother: Daddy's on holiday
+>> Mother: and do you [[know]] what we're gonna do tomorrow
+   Mother: we're gonna go to see Jwww at school
+   Mother: because he's got his christmas concert tomorrow
+
+### c1503 (know)
+   Investigator: dis is a game
+   Investigator: but the game is here
+   Investigator: look
+>> Investigator: do you [[know]] what this is
+   Investigator: this is a slide
+   Target_Child: slide
+
+### c1504 (know)
+   Target_Child: did it pop out of your hand
+   Mother: yeah
+   Mother: that's really strong
+>> Mother: hey you [[know]] what
+   Mother: see if I hold it upside down whether it'll go up
+   Mother: www that's wicked cool huh
+
+### c1506 (know)
+   Target_Child: yyy
+   Mother: in the closet
+   Mother: I'm having trouble in here with all these clothes that you own
+>> Mother: I don't [[know]] what to do with them
+   Mother: I don't know what to do Violet
+   Mother: we really don't
+
+### c1507 (know)
+   Target_Child: now it's gone
+   Target_Child: now we could go acwoss e stweet
+   Target_Child: xxx xxx xxx
+>> Father: you [[know]] what
+   Target_Child: yes
+   Father: I think we used up all the suitcases
+
+### c1508 (know)
+   Mother: all these things have blown down
+   Mother: can you see the little man in his boat
+   Mother: is he sailing to the river
+>> Target_Child: then you [[know]] what
+   Target_Child: a wind came up and blew him on a track
+   Mother: oh no
+
+### c1509 (know)
+   Mother: so I don't hafta bend over so far
+   Mother: Mommy's tummy hurts
+   Mother: oh boy
+>> Mother: you [[know]] what all this is huh
+   Mother: what's that
+   Target_Child: xxx
+
+### c1510 (know)
+   Target_Child: hey I never knew this before
+   Target_Child: you know what
+   Father: no
+>> Target_Child: you [[know]] what
+   Father: no
+   Target_Child: I'm not going to say the same thing
+
+### c1511 (know)
+   Mother: you wanna sit on the chair
+   Mother: they have one your size
+   Mother: mm hmm okay
+>> Mother: you [[know]] what's going on up there huh
+   Mother: what's going on ooh
+   Mother: ooh
+
+### c1512 (know)
+   Father: mhm
+   Father: good
+   Target_Child: you don't even hafta make that
+>> Target_Child: hey I might win a prize if I'm gonna be that for you [[know]] what
+   Target_Child: what
+   Target_Child: ewok for Halloween
+
+### c1514 (know)
+   Investigator: his legs have lost control
+   Investigator: quick
+   Mother: alright I've got them
+>> Investigator: I [[know]] what's wrong
+   Investigator: his legs have just lost control
+   Investigator: xxx
+
+### c1515 (know)
+   Mother: Eskimos
+   Mother: fairies
+   Target_Child: xxx
+>> Mother: <do> <you> <know> <what> do you [[know]] what a Mummy kiss is
+   Target_Child: what
+   Mother: come here
+
+### c1516 (know)
+   Target_Child: 
+   Mother: ooh
+   Mother: mm
+>> Mother: do you [[know]] what flavor that is
+   Mother: blackcurrant flavor
+   Mother: mm
+
+### c1517 (know)
+   Target_Child: these people are trading candy
+   Target_Child: I would rather not because it's during COVID
+   Target_Child: and you don't know if they already licked it
+>> Investigator: you [[know]] what
+   Investigator: that's smart
+   Target_Child: this person's in time out
+
+### c1518 (know)
+   Mother: see upside down
+   Mother: that's it
+   Mother: oh this one you don't do with a screw
+>> Mother: you [[know]] what
+   Mother: can
+   Mother: you know what you do this one with
+
+### c1519 (know)
+   Mother: I'm gonna sit back
+   Mother: Harrison Harrison
+   Mother: yeah
+>> Mother: you [[know]] <what> what I want you to do
+   Mother: don't
+   Mother: j you know you know you're stuck in there come
+
+### c1520 (know)
+   Target_Child: I going backwards
+   Visitor: well
+   Visitor: 
+>> Visitor: you know you [[know]] what
+   Visitor: you lost something
+   Target_Child: what
+
+### c1521 (know)
+   Target_Child: oh oh oh oh oh oh Sarah oh oh Fraser
+   Mother: would you please eat your lunch Miss Cummings
+   Target_Child: I sing oh oh
+>> Mother: I [[know]] what you're saying
+   Mother: I wish you'd eat you lunch though
+   Target_Child: eating my lunch
+
+### c1522 (know)
+   Mother: you do it
+   Mother: look the cup
+   Mother: oh nevermind I'm trying to tell you
+>> Mother: you don't [[know]] what you're talking about
+   Mother: this is a cup I'm getting it straight here I again can ask you to get here to put the toys in the box okay okay
+   Mother: that's really funny
+
+### c1523 (know)
+   Target_Child: Andrew's still gonna take care of Melinda
+   Sister: yeah
+   Sister: and he likes to go with Sue he says
+>> Sister: you [[know]] what's the matter with him
+   Target_Child: yeah
+   Sister: he feels sad and he needs a grown up to help him
+
+### c1527 (know)
+   Mother: the wind blew him on the track as well
+   Target_Child: 
+   Mother: gosh no wonder the poor passengers are having problems getting home
+>> Target_Child: then you [[know]] what
+   Target_Child: Bertie just fell in a railway track
+   Mother: oh no
+
+### c1528 (know)
+   Participant: you okay
+   Participant: you ready huh huh huh yeah
+   Participant: let's cut it
+>> Participant: you [[know]] what can you get a knife from over there
+   Participant: a knife from over there okay
+   Participant: grab your red knife over there that way
+
+### c1532 (know)
+   Mother: do you know what stop mean
+   Mother: stop
+   Mother: hm
+>> Mother: you [[know]] what no mean
+   Mother: stop
+   Mother: don't see how you
+
+### c1533 (know)
+   Target_Child: it's playdoh
+   Target_Child: this is playdoh really
+   Investigator: that's certainly playdoh
+>> Investigator: you [[know]] what it looks like though
+   Investigator: it looks like playdoh that's been all mixed up
+   Target_Child: it is playdoh
+
+### c1535 (know)
+   Mother: not to eat
+   Target_Child: 
+   Mother: okay
+>> Mother: you [[know]] what
+   Mother: let's put this away
+   Target_Child: 
+
+### c1536 (know)
+   Investigator: you can just read it if it's too complicated
+   Target_Child: one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen
+   Target_Child: nineteen
+>> Investigator: and do you [[know]] what this is
+   Target_Child: minus
+   Target_Child: so nineteen minus one
+
+### c1539 (know)
+   Target_Child: no
+   Mother: the grape with the big smile
+   Mother: how about
+>> Mother: you [[know]] what we haven't done in a long time
+   Mother: we haven't done the alphabet
+   Target_Child: done the alphabet
+
+### c1541 (know)
+   Participant: why are you sleeping I'm why are you sleeping I'm not sleeping
+   Participant: can you run up tomorrow when you get up yes
+   Participant: tomorrow I don't have school
+>> Participant: well tomorrow's saturday Kimberly doesn't no anybody else mom you [[know]] what
+   Participant: there's this girl on the bus
+   Participant: her name is kimberly yes
+
+### c1542 (know)
+   Mother: cname
+   Target_Child: what's that
+   Mother: you're okay
+>> Mother: you [[know]] what
+   Mother: if we play with something else we have to put this away
+   Mother: can you help me put it away
+
+### c1543 (know)
+   Mother: what_about this color
+   Mother: hm I don't know if you know that
+   Target_Child: purple
+>> Mother: and do you [[know]] what those are
+   Target_Child: yeah
+   Mother: it's a kind of fruit
+
+### c1545 (know)
+   Mother: wodar po
+   Mother: please may I have the red paint Mummy
+   Mother: is that what you mean
+>> Mother: it's a good job we [[know]] what you're talking about
+   Mother: can I have a kiss before we get messy
+   Mother: another kiss
+
+### c1547 (know)
+   Mother: so what are you gonna do when you go home tonight with Daddy
+   Mother: so what are you gonna do with Dad tonight
+   Target_Child: you go to work
+>> Mother: yes but you [[know]] what
+   Mother: I don't hafta stay late because I just give my test tonight
+   Target_Child: you'll be there before bedtime
+
+### c1548 (know)
+   Father: and that was the wicked witch and the apple
+   Father: right
+   Target_Child: right
+>> Target_Child: and you [[know]] what
+   Father: what
+   Target_Child: the I saw when I was driving I saw a witch on the floor and she popped out and and you know what
+
+### c1549 (know)
+   Target_Child: I'm gonna take dis out
+   Mother: take it all apart
+   Target_Child: no I'm
+>> Mother: you [[know]] what
+   Target_Child: huh
+   Mother: it make work better if we put that head on it
+
+### c1550 (know)
+   Participant: but we don't have any kitchen toys at home
+   Participant: so
+   Participant: okay
+>> Participant: she may not [[know]] what to do
+   Participant: okay
+   Participant: do you think there are any items
+
+### c1551 (know)
+   Target_Child: next xxx xxx
+   Target_Child: pay
+   Mother: excuse me what's that
+>> Mother: you probably xxx [[know]] what you're saying xxx
+   Target_Child: xxx
+   Mother: what's the what's this one
+
+### c1553 (know)
+   Mother: do you remember
+   Mother: you had strawberry for tea
+   Mother: oh you've put those things away have you now
+>> Target_Child: and I don't [[know]] what for you
+   Mother: didn't I I've already had some grapes
+   Target_Child: what_about a sweet pepper
+
+### c1554 (know)
+   Target_Child: n get da doughnut
+>> Father: you [[know]] what
+   Father: it is November third today
+   Father: we are gonna start taping
+
+### c1555 (know)
+   Mother: I get to put it wherever I want
+   Target_Child: yep
+   Mother: put it in here with the other xxx
+>> Mother: but you [[know]] what
+   Mother: now it's blocked
+   Mother: you can't get up there you've gotta move the pole
+
+### c1556 (know)
+   Father: what do you want
+   Father: what kind of presents do you want
+   Target_Child: xxx
+>> Target_Child: hey Dad you [[know]] what
+   Target_Child: maybe you and Mom could come with us
+   Target_Child: we can to go Children's Palace
+
+### c1557 (know)
+   Investigator: well so what do you wanna make for dinner
+   Target_Child: look what is this
+   Investigator: I don't know what is it
+>> Investigator: <looks> you [[know]] what it looks like
+   Investigator: it looks like a staple here better give it to me
+   Target_Child: why
+
+### c1558 (know)
+   Mother: xxx
+   Target_Child: she'd go there's nothing in this
+   Target_Child: nope except just a
+>> Sister: Mommy you [[know]] what
+   Brother: just a cat
+   Sister: you know the cat was in the cage in the room where all the cats are running around
+
+### c1561 (know)
+   Investigator: you got a nice view of the ocean don't you
+   Target_Child: watch dis dis is from the doctor
+   Target_Child: see dat yellow button
+>> Investigator: do you [[know]] what that does
+   Target_Child: huh but I'm I'm gonna show you what it does
+   Target_Child: hold on right here and then see
+
+### c1562 (know)
+   Target_Child: www
+   Mother: www
+   Target_Child: 
+>> Mother: do you [[know]] what that says
+   Mother: look
+   Mother: I show you
+
+### c1563 (know)
+   Grandmother: and here's me
+   Grandmother: that's terrible
+   Grandmother: it was really really foul
+>> Grandmother: I don't [[know]] what it was
+   Grandmother: but honest to goodness that was terrible
+   Grandmother: and when we went in we were just standing
+
+### c1564 (know)
+   Participant: oh that's that's only a silly joke
+   Participant: yeah
+   Participant: well once I have I have I have a friend
+>> Participant: and you [[know]] what he he's so <he's> he's funny
+   Participant: he yeah he he goes he he no Jones he makes he goes he goes mama Mama this says all those silly jokes
+   Participant: is that right
+
+### c1565 (know)
+   Target_Child: who
+   Mother: the bus driver
+   Target_Child: yeah
+>> Mother: oh here they're at the store do you [[know]] what the store is called
+   Target_Child: oh what
+   Mother: Roselinda's gift shop
+
+### c1567 (know)
+   Mother: clearly you're not too interested in in this book
+   Target_Child: I want this
+   Mother: okay
+>> Mother: you [[know]] what
+   Mother: why don't you speak a little nicer
+   Target_Child: all done
+
+### c1568 (know)
+   Mother: what is dat
+   Mother: hmm
+   Mother: has a ball
+>> Mother: do you [[know]] what animal that is
+   Mother: I think you saw that at the zoo one time
+   Target_Child: yeah
+
+### c1569 (know)
+   Mother: okay
+   Mother: on the other tape you've got ball the you think
+   Mother: yeah
+>> Mother: you've been such a you [[know]] what
+   Mother: yeah
+   Mother: that's because they always say if they do it first then do the next one if not
+
+### c1570 (know)
+   Mother: come on
+   Mother: help Mummy tidy up now
+   Mother: then we'll go downstairs and have some tea
+>> Mother: do you [[know]] what we're having for tea
+   Target_Child: they all go right there
+   Mother: we're gonna have chicken
+
+### c1572 (know)
+   Adult: yeah
+   Mother: you like those cars
+   Target_Child: xxx
+>> Investigator: you [[know]] what
+   Investigator: it's time for Investigator and Observer to go so can you help us put our toys away
+   Target_Child: xxx
+
+### c1573 (know)
+   Investigator: he's a dairy farmer in fact
+   Investigator: but he's had no BSE at all
+   Mother: uhhuh
+>> Investigator: but I don't [[know]] what's going to happen xxx
+   Investigator: because he won't be able to sell on any of his calves or anything you_know so
+   Mother: I know
+
+### c1575 (know)
+   Target_Child: and that bugs
+   Investigator: bugs yeah
+   Target_Child: xxx
+>> Investigator: do you [[know]] what those are called
+   Target_Child: one two three four five six seven eight nine
+   Investigator: very good
+
+### c1576 (know)
+   Target_Child: no
+   Target_Child: I'm thinking that it's just water
+   Mother: just water
+>> Mother: you [[know]] what
+   Mother: I think they need a lawn mower
+   Target_Child: yeah
+
+### c1577 (know)
+   Mother: does this
+   Mother: maybe it's sposta xxx no
+   Mother: but how does this car work
+>> Mother: you [[know]] what
+   Mother: I think
+   Target_Child: yeah
+
+### c1578 (know)
+   Target_Child: 
+   Mother: you think it's a phone
+   Mother: I'm going to put it on hold just in_case
+>> Mother: I [[know]] what happens
+   Mother: well I'll give it to you once you've had your hands wiped
+   Target_Child: 
+
+### c1579 (know)
+   Mother: wait wait
+   Mother: get them into line
+   Target_Child: 
+>> Target_Child: you [[know]] what I'm gonna do your name because it is for you
+   Target_Child: xxx went to is looking after her daughter
+   Target_Child: when she wants to let her mummy go out with her boyfriend
+
+### c1581 (know)
+   Target_Child: what's this
+   Father: let me see
+   Father: oh I think I know
+>> Father: do you [[know]] what that is
+   Target_Child: yeah
+   Father: what
+
+### c1582 (know)
+   Mother: will there be enough room
+   Target_Child: yyy
+   Target_Child: yyy
+>> Mother: but it's you [[know]] what William it's raining outside so we can't go outside
+   Mother: but we can
+   Target_Child: the rain
+
+### c1583 (know)
+   Target_Child: 
+   Mother: ya
+   Target_Child: 
+>> Mother: you [[know]] what
+   Mother: xxx softly
+   Mother: xxx softly
+
+### c1586 (know)
+   Mother: yeah yeah
+   Mother: I I I'll write that down
+   Mother: okay
+>> Mother: and you [[know]] what even if you think about it
+   Mother: want me to write it down
+   Mother: yeah
+
+### c1587 (know)
+   Target_Child: oops the farmer fell out xxx
+   Target_Child: now he's gonna drive
+   Target_Child: all of them fell
+>> Target_Child: you [[know]] what all of them really fell
+   Adult: all of them really fell
+   Adult: maybe she won't xxx
+
+### c1589 (know)
+   Investigator: mhm
+   Mother: 
+   Mother: she hasn't seen
+>> Mother: I don't think she's seen lobster I_mean sure she's seen a lobster in a book but she didn't [[know]] what that was
+   Mother: and even the octopus that looks like this
+   Mother: all the kid octopuses look friendlier than this
+
+### c1590 (know)
+   Father: what
+   Target_Child: hm
+   Target_Child: err my eye
+>> Target_Child: and Daddy you [[know]] what
+   Father: what my darling
+   Target_Child: you know what
+
+### c1592 (know)
+   Mother: is it is it tidy your house
+   Target_Child: no
+   Target_Child: it's messy
+>> Target_Child: I [[know]] what I can do
+   Mother: shall we tidy it up
+   Target_Child: no
+
+### c1593 (know)
+   Mother: yeah what are these
+   Target_Child: what these
+   Mother: stop
+>> Mother: you [[know]] what these are
+   Mother: you washing your hands
+   Mother: are they dirty
+
+### c1594 (know)
+   Target_Child: yeah
+   Mother: when I am big I will buy you a castle full of servants who will clean the rooms every day so that you won't hafta
+   Target_Child: mommy know what
+>> Target_Child: mommy you [[know]] what
+   Target_Child: we have one of them right
+   Mother: yeah we do
+
+### c1595 (know)
+   Mother: bath crystals
+   Mother: that
+   Mother: bubble bath
+>> Mother: Henry you [[know]] what
+   Mother: kitty is still there
+   Mother: kitty
+
+### c1597 (know)
+   Mother: why've you done that
+   Target_Child: because
+   Target_Child: the man said oh nice taperecorder
+>> Target_Child: do you [[know]] what you wanna do
+   Target_Child: do you wanna borrow
+   Mother: you wanna borrow it
+
+### c1598 (know)
+   Target_Child: no no no no no
+   Target_Child: I want the tongs instead
+   Mother: I'm lookin' for the tongs
+>> Mother: oh you [[know]] what
+   Mother: I wonder if they're in the kitchen with all your other
+   Mother: equipment
+
+### c1599 (know)
+   Investigator: so what's this one
+   Investigator: do you know what letter that is
+   Target_Child: um
+>> Investigator: do you [[know]] what that's a picture of
+   Target_Child: an apple
+   Investigator: do you know what apple starts with
+
+### c1601 (know)
+   Target_Child: Mummy sells baby things
+   Target_Child: baby things
+   Mother: it sells baby things does it
+>> Mother: do you [[know]] what that is
+   Mother: that's the little pram toy that we useta have
+   Target_Child: and then came past a taperecorder
+
+### c1602 (know)
+   Investigator: you did
+   Target_Child: yeah
+   Target_Child: but I forgot
+>> Target_Child: but you [[know]] what
+   Target_Child: what
+   Target_Child: my momma
+
+### c1604 (know)
+   Target_Child: hey
+   Target_Child: what are you thinking
+   Father: nothing I was just sitting here melting
+>> Father: hey you [[know]] what
+   Father: I don't
+   Father: guess we can make that into an ax
+
+### c1606 (know)
+   Mother: maybe we'll plant some more things in my garden
+   Mother: do you think so
+   Target_Child: it's the it's the noise of a truck
+>> Mother: I don't hear but you [[know]] what
+   Mother: Mommy thinks I might plant my string beans because Tanta planted hers
+   Father: it's surely warm enough tonight to plant string beans
+
+### c1607 (know)
+   Target_Child: this is a hat
+   Mother: let's let's see what this is really quick
+   Mother: oh
+>> Mother: you [[know]] what
+   Mother: this is a skirt
+   Mother: should we put the skirt on this baby
+
+### c1608 (know)
+   Target_Child: sparkoos
+   Mother: sparkles
+   Mother: you're ironing sparkles
+>> Mother: do you [[know]] what usually means
+   Target_Child: I don't know
+   Mother: usually means like everyday
+
+### c1611 (know)
+   Mother: Mommy move your toys
+   Mother: did you want me to pop these four
+   Mother: pop them apart
+>> Mother: you [[know]] what we could do is we could fill this with some beads
+   Mother: some of those big beads
+   Mother: and then Henry can have fun taking them out
+
+### c1612 (know)
+   Mother: you're not listening again
+   Mother: is this what happens when you get to two and a bit
+   Mother: you go deaf
+>> Mother: I [[know]] what magic word'll bring you round
+   Mother: fleeties
+   Mother: Dominic
+
+### c1614 (know)
+   Mother: should we put the tire back
+   Target_Child: no nah no
+   Mother: no
+>> Mother: you [[know]] what
+   Mother: would you like to look at a book for a little while
+   Target_Child: yeah xxx
+
+### c1616 (know)
+   Target_Child: this is xxx scolding
+   Target_Child: this is xxx scolding
+   Mother: this is my scolding
+>> Father: I don't [[know]] what she's saying
+   Mother: which picture is this
+   Mother: what are they doing
+
+### c1619 (know)
+   Target_Child: Mama when I'm older could when I'm a xxx can I xxx stay up a little longer
+   Father: xxx
+   Mother: then you will
+>> Mother: but you [[know]] what
+   Mother: at night Daddy and I have found we just sort of need a quiet time
+   Mother: you're welcome to play and work in your room till later
+
+### c1620 (know)
+   Mother: did you
+   Mother: wore it out last night didn't I
+   Target_Child: oh yes
+>> Mother: you [[know]] what
+   Mother: Mummy and Daddy couldn't sit next_to each other at the film
+   Target_Child: oh
+
+### c1625 (know)
+   Target_Child: yeah but one why aren't we go camping anymore
+   Father: why do you think
+   Target_Child: because this is the last one
+>> Investigator: you [[know]] what it was the same reason that Sophie's not playing baseball right now
+   Target_Child: hm
+   Investigator: what was that do you remember
+
+### c1626 (know)
+   Target_Child: yyy try one without nuts
+   Mother: xxx that'll sound different
+   Mother: that one will sound empty I bet
+>> Mother: xxx but you [[know]] what might sound different if you put something really small in there like some of your beans
+   Mother: let's put beans in one of them and see what it sounds like
+   Mother: and close it close it up real tight
+
+### c1627 (know)
+   Participant: yeah that's what it looked like
+   Participant: yeah it looks looks gross
+   Participant: I was like
+>> Participant: I don't [[know]] what this is
+   Participant: yeah
+   Participant: no I wanna bring that back
+
+### c1628 (know)
+   Target_Child: know what
+   Mother: guess not
+   Father: night_night xxx
+>> Target_Child: you [[know]] what
+   Target_Child: once Ross said that I littered
+   Father: littered
+
+### c1629 (know)
+   Participant: so yeah there's
+   Participant: like some different scenes like the you know ocean and stuff
+   Participant: yeah
+>> Participant: <but> but they don't really [[know]] what goes where yet
+   Participant: yeah yeah
+   Participant: so they're just putting animals on
+
+### c1630 (know)
+>> Target_Child: dad do you [[know]] what would be really fare
+   Target_Child: fare for you and fare for me
+   Father: what
+
+### c1632 (know)
+   Target_Child: acobs
+   Mother: squirrels eat those acorns
+   Target_Child: mm
+>> Mother: and you [[know]] what
+   Mother: remember when we went to Grandma Firstname's house
+   Target_Child: mhm
+
+### c1633 (know)
+   Mother: what do you think Violet
+   Mother: like my hat
+   Mother: hat
+>> Father: you [[know]] what else I need a Christmas hat
+   Father: I know I always think of it at the last minute
+   Mother: you do
+
+### c1635 (know)
+   Target_Child: c
+   Target_Child: mean d
+   Investigator: yeah that one is g
+>> Investigator: and you [[know]] what that is
+   Target_Child: guitar
+   Investigator: yes
+
+### c1636 (know)
+   Target_Child: nuh huh
+   Investigator: yeah really long lots of wheels carry stuff
+   Investigator: well anyway I got really scared because there wasn't enough room for me to drive down the road and the truck to drive down the road especially with all the snow on the sides of the roads it made the roads thinner
+>> Investigator: so I didn't [[know]] what to do I got so scared and then the truck honked his horn really loud and Anita was screaming holding onto the front of the car and I was screaming and I got really scared
+   Investigator: but luckily we just missed the truck by this much
+   Investigator: and I was very very very scared at the time
+
+### c1637 (know)
+   Mother: you didn't
+   Target_Child: I did
+   Mother: oh no
+>> Target_Child: then you [[know]] what
+   Target_Child: say no just get two books behind you and I will come
+   Mother: alright
+
+### c1638 (know)
+   Target_Child: ah yeah
+   Target_Child: because I haven't seen her in a long time
+   Mother: because you haven't seen here in a long time that's true probably
+>> Mother: you [[know]] what
+   Target_Child: what
+   Mother: I just was thinking it might actually be two years since you've seen Jaden
+
+### c1639 (know)
+   Mother: no I didn't go very far away
+   Mother: just cleaning up a little
+   Mother: I can still see ya
+>> Mother: you [[know]] what
+   Mother: I think the puppies ate more of your dinner than you did
+   Mother: come here
+
+### c1640 (know)
+   Mother: people who
+   Target_Child: have some
+   Investigator: pooh wants waffles
+>> Mother: you [[know]] what
+   Mother: pooh doesn't have a plate
+   Mother: we need another plate at our table
+
+### c1641 (know)
+   Participant: she doesn't know I tell her books right
+   Participant: she still end up getting you stuff stuff stuff stuff right
+   Participant: you got so much stuff
+>> Participant: we don't even [[know]] what to do with it
+   Participant: alright thank you
+   Participant: oh those are good
+
+### c1642 (know)
+   Mother: and now they want you to write I mean a letter to who to who
+   Target_Child: Eric Carle
+   Mother: mhm
+>> Mother: do you [[know]] what you wanna talk to him about
+   Target_Child: mm
+   Mother: write to him about
+
+### c1643 (know)
+   Target_Child: no sweeties
+   Investigator: are there no sweeties left in there for me
+   Investigator: no
+>> Investigator: Thomas do you [[know]] what this is
+   Target_Child: yeah
+   Investigator: what is it for
+
+### c1644 (know)
+   Investigator: let's see
+   Investigator: will it hook
+   Target_Child: yeah
+>> Investigator: no you [[know]] what
+   Investigator: this is not a good hook
+   Investigator: in fact oh I see that's the seat
+
+### c1645 (know)
+   Mother: oh
+   Target_Child: 
+   Mother: what's that
+>> Mother: do you [[know]] what book that is
+   Target_Child: oh wow cool
+   Mother: what book is that what book is that
+
+### c1647 (know)
+   Target_Child: 
+   Mother: I don't think we wanna do that
+   Target_Child: 
+>> Mother: do you [[know]] what Thomas_The_Tank_Engine's driver would say
+   Mother: I don't like that at all
+   Target_Child: 
+
+### c1648 (know)
+   Target_Child: I wanna play I wanna play with something else
+   Investigator: you need something else to mash into this
+   Target_Child: no
+>> Investigator: you [[know]] what
+   Target_Child: yeah
+   Investigator: see those letter blocks over there
+
+### c1649 (know)
+   Target_Child: more
+   Investigator: more
+   Target_Child: more
+>> Investigator: I don't think there are any more trains I think that is all but you [[know]] what
+   Target_Child: trains
+   Investigator: yeah I think this little puppet wants to ride the train
+
+### c1651 (know)
+   Target_Child: it looked like the Lost Legend
+   Target_Child: Mudpuddle
+   Target_Child: I don't wanna read it
+>> Target_Child: oh yes [[know]] what I have
+   Target_Child: I have Jonathon Cleaned Up and Then He Heard a Sound
+   Target_Child: no I want Have to Go
+
+### c1652 (know)
+   Child: woah
+   Child: he said he said
+   Child: look at
+>> Teacher: you [[know]] what
+   Child: you bad dinosaur
+   Teacher: alright
+
+### c1653 (know)
+   Mother: okay
+   Target_Child: dee dee dee xxx
+   Mother: goodbye
+>> Target_Child: xxx you [[know]] what
+   Mother: oh you're back again
+   Target_Child: 
+
+### c1655 (know)
+   Participant: hi mr fishy that's fishy yes that's a fishy he's sleeping I hope he's not dead I think he's sleeping
+   Participant: and then that's a small fishy with blue and red
+   Participant: and then there's a big fishy back there
+>> Participant: you know honey I don't [[know]] what's in here okay Papa's tools are in there
+   Participant: please don't i don't
+   Participant: no that's like fishy okay
+
+### c1656 (know)
+   Mother: is that a fixing thing right there
+   Mother: it's just a xxx
+   Target_Child: xxx that's right
+>> Mother: do you [[know]] what this is called
+   Mother: a screw driver
+   Target_Child: screw driver
+
+### c1657 (know)
+   Father: everybody
+   Target_Child: yeah
+   Father: good
+>> Target_Child: you [[know]] what
+   Father: what
+   Target_Child: today today all of those funny guys names aren't are are are are not sick anymore
+
+### c1659 (know)
+   Mother: where's the teddy bear
+   Mother: teddy bear
+   Mother: Miranda no no
+>> Mother: you [[know]] what
+   Mother: Mommy does not like that game very much
+   Mother: can you drink your milk
+
+### c1661 (know)
+   Target_Child: A B C D E F G then A
+   Target_Child: A B C D then G then A then S
+   Target_Child: 
+>> Brother: Mom I hope I didn't tell you this but you [[know]] what
+   Brother: I xxx four feet
+   Mother: what
+
+### c1662 (know)
+   Target_Child: swings
+   Mother: the swings
+   Target_Child: yeah
+>> Mother: you [[know]] what it's too cold outside
+   Mother: it's not like yesterday it's very cold
+   Mother: it's like thirty five degrees outside
+
+### c1663 (know)
+   Target_Child: stop man
+   Target_Child: no Mummy
+   Target_Child: the driving man stopped
+>> Target_Child: Mummy you [[know]] what
+   Mother: no
+   Target_Child: Mummy
+
+### c1665 (know)
+   Mother: that's terrific
+   Mother: you know what
+   Mother: xxx
+>> Mother: you [[know]] what
+   Target_Child: I love you
+   Mother: I love you
+
+### c1666 (know)
+   Father: the first week in July was hot
+   Father: the second week was even hotter still and then boom boom boom
+   Father: Rian a thunderstorm
+>> Father: do you [[know]] what a thunderstorm is
+   Father: thunder and lightning
+   Father: and it is heavy rain
+
+### c1667 (know)
+   Target_Child: ba
+   Mother: I know
+   Mother: but I thought we were pretending
+>> Brother: you [[know]] what
+   Mother: what
+   Brother: they swam all the way to the other beach I mean a storm xxx when when they when they already swam out too far that's the way it happened
+
+### c1668 (know)
+   Mother: no
+   Mother: well
+   Mother: you hafta tell her that you have
+>> Mother: you [[know]] what you should do this time
+   Target_Child: yeah
+   Mother: you should take some of your toys with you
+
+### c1669 (know)
+   Participant: all that was really good
+   Participant: you knew what everything was
+   Participant: now I'm gonna rip them all back in the back
+>> Participant: and you [[know]] <what> what were those all for
+   Participant: do you know what a bath
+   Participant: you're right
+
+### c1674 (know)
+   Mother: billue that's right
+   Target_Child: that's a dot to dots
+   Target_Child: banana
+>> Target_Child: I [[know]] what to do
+   Target_Child: circle
+   Target_Child: and it's the same as the game look
+
+### c1676 (know)
+   Target_Child: hunhunh
+   Father: why did you get these shoes Abe
+   Target_Child: because I want those brown shoes
+>> Father: oh you [[know]] what
+   Target_Child: uhhuh Daddy
+   Father: we hafta be careful with these shoes don't we
+
+### c1678 (know)
+   Mother: mm
+   Mother: phooey said Mommy
+   Mother: you okay
+>> Target_Child: xxx yeah mm well when I was xxx doing this I didn't [[know]] what to do
+   Mother: xxx
+   Target_Child: xxx but I put legos in this to xxx xxx
+
+### c1681 (know)
+   Target_Child: she just turn it round like this
+   Target_Child: like
+   Target_Child: like that
+>> Target_Child: and you [[know]] what she did
+   Mother: go on
+   Mother: what
+
+### c1684 (know)
+   Mother: imagine him
+   Mother: but then that woman had no brothers and sisters
+   Mother: I have a sister who has kids
+>> Investigator: och I [[know]] what you mean
+   Mother: when I thought about it
+   Mother: I'd love another one Cathy
+
+### c1685 (know)
+   Mother: yesi
+   Brother: as_soon_as I put my shoes on mom I will come in xxx
+   Mother: and have a turn
+>> Mother: well you [[know]] what
+   Mother: you gotta get going to school your late
+   Target_Child: yyy
+
+### c1688 (know)
+   Mother: how could a hand be that sticky huh
+   Mother: that's about the stickiest hand I ever saw
+   Target_Child: I'm gonna tell daddy that that was a supermarket one
+>> Mother: that's right you were asking me about the supermarket one and I just didn't [[know]] what you were talking about but sure enough there it is right
+   Target_Child: can you read
+   Mother: you sure know your books dontcha
+
+### c1689 (know)
+   Father: it was too scary for Mark
+   Target_Child: I was scared in my guts
+   Target_Child: well maybe Marie_Isabelle Mark Mark
+>> Target_Child: you [[know]] what
+   Target_Child: I was scared in my guts
+   Father: I'm sorry honey
+
+### c1690 (know)
+   Mother: oh that's a good idea
+   Target_Child: hey mommy
+   Mother: yes honey
+>> Target_Child: you [[know]] what
+   Mother: what
+   Target_Child: when you have your glasses on
+
+### c1691 (know)
+   Target_Child: marbles
+   Mother: yeah
+   Mother: did you know what these are called here
+>> Mother: oh do you [[know]] what this is called
+   Target_Child: what
+   Mother: do you know what that is
+
+### c1694 (know)
+   Investigator: it does look like a balloon
+   Investigator: yeah
+   Investigator: or like a Woopie Cushion
+>> Investigator: I don't [[know]] what it is though
+   Investigator: we got one dup
+   Investigator: and now we have two
+
+### c1696 (know)
+   Mother: they're melting all over the counter
+   Mother: xxx ice comes out of the freezer it gets hot and then it just flattens out and makes water
+   Sister: 
+>> Mother: [[know]] what he's doing look at this
+   Mother: you know what that thing is right there
+   Target_Child: no
+
+### c1697 (know)
+   Father: oh did you like that last night
+   Mother: the body lotion
+   Father: oh you wouldn't when you were going down
+>> Mother: you [[know]] what
+   Mother: you know why he likes this all of a sudden
+   Father: why's that
+
+### c1700 (know)
+   Father: it hardly gets any water
+   Mother: I know
+   Mother: and it shriveled
+>> Father: oh you [[know]] what
+   Father: I wonder if it's from that stuff I sprayed on it last night
+   Mother: I don't know
+
+### c1702 (know)
+   Investigator: so they must've had plenty of food right
+   Investigator: because look at all that
+   Investigator: 
+>> Investigator: do you [[know]] what kind of plant that is
+   Target_Child: onion
+   Investigator: an onion
+
+### c1703 (know)
+   Mother: reversing
+   Mother: look
+   Mother: what's this at the front here
+>> Mother: do you [[know]] what it is
+   Mother: it's a cow catcher
+   Mother: it's like what Toby_the_Tram_Engine has
+
+### c1704 (know)
+   Mother: xxx
+   Mother: let's try to stay on the paper okay
+   Target_Child: it did it go more yay
+>> Mother: honey honey you [[know]] what
+   Mother: these markers you're gonna ruin them
+   Mother: these markers aren't meant to be slammed down like that
+
+### c1706 (know)
+   Investigator: yeah
+   Investigator: which one
+   Investigator: this one
+>> Mother: do you [[know]] what
+   Mother: Jillian are you gonna tell Jenell what we did this weekend
+   Investigator: what did you do
+
+### c1708 (know)
+   Mother: do you think you can ride on that
+   Mother: xxx Mommy has us trapped in the room right now
+   Mother: hop on
+>> Mother: you [[know]] what goes in there
+   Mother: this cow
+   Mother: lemme show you
+
+### c1712 (know)
+   Target_Child: hey let's dance we'll dance we'll dance we'll dance
+   Mother: yeah so
+   Visitor: the vent here's trying to get wet ya know it's not gonna get any better
+>> Mother: right well yeah you [[know]] what I'll actually cuz this is his they're the owners too xxx
+   Target_Child: play baseball let's play baseball let's play baseball xxx
+   Visitor: xxx it shouldn't be much more than four hundred
+
+### c1713 (know)
+   Target_Child: Happy
+   Mother: what's who's Happy
+   Target_Child: that's Happy
+>> Mother: do you [[know]] what Happy is
+   Mother: can you tell by what he's wearing what he might be
+   Target_Child: a hat
+
+### c1716 (know)
+   Investigator: oh_boy
+   Target_Child: he dropped it and it flied way up in the air and it flew in the creek
+   Investigator: did you ever go swimming
+>> Target_Child: you [[know]] what
+   Target_Child: when my dad was out swimming a big snapping turtle came up by the shore and my dad got chased all over the land
+   Investigator: he got chased all over the land huh
+
+### c1719 (know)
+   Mother: there's some scary creatures like lions very fierce and scary
+   Target_Child: mhm
+   Mother: but
+>> Target_Child: you [[know]] what
+   Mother: we're safe from them
+   Mother: what
+
+### c1721 (know)
+   Adult: I think we should knock it down
+   Adult: it's not a tower
+   Target_Child: you're high
+>> Adult: you [[know]] what
+   Adult: I didn't hear you
+   Adult: what'd you say
+
+### c1722 (know)
+   Mother: oh what about this
+   Target_Child: yeah
+   Target_Child: I think that
+>> Mother: you [[know]] what maybe
+   Mother: oh
+   Target_Child: this is xxx xxx
+
+### c1724 (know)
+   Father: yes good
+   Target_Child: not when I'm sleeping
+   Father: no
+>> Father: you [[know]] what
+   Target_Child: what
+   Father: when you're in school you're sposta use complete sentences
+
+### c1726 (know)
+   Mother: oh you like playing an odd game
+   Mother: rar hey that's my microphone you got there
+   Target_Child: Mommy Mommy on Mommy on Mommy Dad
+>> Mother: you [[know]] what you can't play there
+   Mother: on that bed rail that's not safe
+   Target_Child: xxx yyy book
+
+### c1727 (know)
+   Target_Child: p u
+   Mother: is that all you wanna talk about
+   Target_Child: well
+>> Target_Child: I don't [[know]] what else to talk about
+
+### c1728 (know)
+   Father: good
+   Target_Child: okay
+   Father: this one you hafta push
+>> Father: you [[know]] what
+   Father: push on it
+   Father: push
+
+### c1729 (know)
+   Target_Child: and y'all was eating
+   Mother: uhhuh
+   Target_Child: and you know know
+>> Target_Child: and [[know]] what <Donna> was coming here to to
+   Brother: with who
+   Target_Child: to wedding
+
+### c1731 (know)
+   Investigator: but where does the ladybug go
+   Investigator: are we done with this
+   Target_Child: yeah
+>> Investigator: you [[know]] what
+   Investigator: I heard you asking about horsie before
+   Investigator: did you wanna see the horsie
+
+### c1733 (know)
+   Mother: xxx that
+   Mother: what's that little thing
+   Mother: hey
+>> Mother: oh you [[know]] what
+   Mother: we do have one more toy
+   Mother: I never gave you this toy
+
+### c1734 (know)
+   Father: then that lady goes in there all the time
+   Father: that young xxx goes in there and comes every morning goes in
+   Target_Child: xxx this with this xxx
+>> Mother: I know I don't [[know]] what they do some kind of
+   Target_Child: what xxx power
+   Mother: I have no idea
+
+### c1736 (know)
+   Mother: chase that raisin with your fingers
+   Mother: well done
+   Mother: you've picked it xxx with your finger and thumb
+>> Mother: [[know]] what that's called Ella
+   Mother: the pincer grip
+   Mother: and you're practising it lots with these raisins
+
+### c1738 (know)
+   Target_Child: a you know what
+   Target_Child: this little this teeny girl
+   Target_Child: you know what
+>> Target_Child: <she> <bought> <a> she catched a pike and you [[know]] what
+   Target_Child: it grabbed onto her ear
+   Investigator: it grabbed onto her ear
+
+### c1741 (know)
+   Mother: let's listen to them
+   Mother: kangaroo
+   Mother: what's wrong Henry
+>> Mother: you [[know]] what
+   Mother: Mommy is going to get the thermometer
+   Mother: are you okay Henry
+
+### c1743 (know)
+   Investigator: he had what
+   Target_Child: a black eye
+   Investigator: uhhuh
+>> Target_Child: and you [[know]] what
+   Investigator: what
+   Target_Child: he hadta stay in there
+
+### c1744 (know)
+   Target_Child: okay
+   Target_Child: ssh
+   Mother: oh
+>> Mother: you [[know]] what
+   Mother: it's probably time to get dressed now
+   Mother: while they're taking a nap
+
+### c1745 (know)
+   Target_Child: it's mommy
+   Investigator: does does mommy know how to ride a horse
+   Target_Child: yeah horse spread his legs
+>> Investigator: well you [[know]] what
+   Investigator: we hafta spread her legs really far to make her sit on this horse
+   Investigator: spread the legs there
+
+### c1746 (know)
+   Investigator: oh
+   Investigator: do you like ladybirds
+   Mother: hey Fraser
+>> Mother: do you [[know]] what this is
+   Target_Child: yeah
+   Mother: what's this here
+
+### c1747 (know)
+   Target_Child: please
+   Mother: I can smell your feet and that's enough
+   Mother: actually do you know what your feet smell
+>> Mother: do you [[know]] what your feet smell of
+   Target_Child: yeah
+   Mother: they smell gorgeous
+
+### c1748 (know)
+   Investigator: there you go
+   Investigator: xxx
+   Target_Child: the potato need some shoes
+>> Mother: you [[know]] what
+   Mother: you could use these
+   Target_Child: 
+
+### c1749 (know)
+   Participant: hmm what's that
+   Participant: a looks like a yeah
+   Participant: oh if you brush brush
+>> Participant: and how you [[know]] what that is chair
+   Participant: that's what you stand on all the time
+   Participant: chair yarn okay I don't think feeding the monkey
+
+### c1750 (know)
+   Mother: you could trace a circle around the sippy cup
+   Mother: look at that
+   Mother: a circle a circle
+>> Mother: and you [[know]] what I have a sticker for you
+   Target_Child: xxx
+   Mother: xxx
+
+### c1751 (know)
+   Target_Child: what's that
+   Mother: koala bear
+   Target_Child: what's that
+>> Mother: you [[know]] what that is
+   Target_Child: Babe
+   Mother: Babe
+
+### c1752 (know)
+   Mother: cause if
+   Mother: you don't wanna give up now
+   Mother: cause you really want them to know the language you gotta give it another two or three years and kinda get passed this point where she's saying I don't understand and she looks at me and says ya know what's he saying
+>> Mother: and instead of me saying what he's saying he finds another word to explain what ya [[know]] what he's trying to get across what his point is
+   Investigator: awesome
+   Mother: so at this point he understands I think
+
+### c1754 (know)
+   Target_Child: only I thought they were balloons
+   Mother: no they're not balloons are they
+   Target_Child: what do balloons look like
+>> Mother: you [[know]] what balloons look like Helen
+   Target_Child: I do
+   Target_Child: balloons are just xxx
+
+### c1755 (know)
+   Mother: egg
+   Mother: you think that's egg
+   Mother: it might be egg honey
+>> Mother: <I> <don't> I don't really [[know]] what it is
+   Mother: is it good
+   Mother: yeah
+
+### c1756 (know)
+   Mother: okay
+   Target_Child: yyy
+   Target_Child: yyy Mommy yyy Mommy
+>> Mother: you [[know]] what let Mommy go get your crayon box upstairs
+   Mother: so you can put these in them
+   Mother: okay
+
+### c1758 (know)
+   Participant: i had like a post checkup with him
+   Participant: like like after he was born
+   Participant: and that's the last time i saw him i feel like i should probably
+>> Participant: comeback in i don't [[know]] what you want to call
+   Participant: that type of appointment but
+   Participant: yes
+
+### c1759 (know)
+   Mother: where is he babe
+   Investigator: do you wanna find danny
+   Target_Child: yeah
+>> Investigator: you [[know]] what
+   Investigator: I think danny is right in here
+   Investigator: there's danny
+
+### c1760 (know)
+   Target_Child: make a
+   Target_Child: what are you doing for that
+   Father: www
+>> Target_Child: ya [[know]] what
+   Target_Child: mommy says one more year and she can't carry me
+   Target_Child: I'm still four and I'm still growing
+
+### c1761 (know)
+   Father: it's on nine Abe
+   Target_Child: that's nine
+   Target_Child: boy
+>> Target_Child: you [[know]] what
+   Target_Child: I almost landed in the cushions
+   Father: what
+
+### c1762 (know)
+   Participant: what are they
+   Participant: that's for the a Nathan which one is the eighth eighth eighth which one is the eighth point to the eighth nathan I you see i I see two things
+   Participant: do you see two things
+>> Participant: do you [[know]] what they are
+   Participant: ask for the watch I wait wait wait wait what where's Nathan what do you see me
+   Participant: did you see a watch
+
+### c1763 (know)
+   Mother: hey what kind of juice would you like honey xxx
+   Target_Child: cherry juice
+   Mother: xxx
+>> Mother: well you [[know]] what actually I think Daddy used up the cherry juice
+   Mother: I think
+   Mother: I guess xxx
+
+### c1765 (know)
+   Sibling: and you always say we can watch it after dinner
+   Sibling: and then everyone tries to watch it after dinner and then you say no
+   Sibling: you don't keep your word
+>> Mother: you [[know]] what
+   Mother: not when dinner's unorganized
+   Mother: and when everybody keeps
+
+### c1768 (know)
+   Participant: so she doesn't play with those too much though
+   Participant: okay
+   Participant: mhm
+>> Participant: but yeah she has you [[know]] what take that back
+   Participant: she has stuffed animals
+   Participant: no she just doesn't play with them too much
+
+### c1770 (know)
+   Target_Child: I don't xxx up there xxx
+   Father: do you think you could put the xxx
+   Target_Child: no
+>> Target_Child: I [[know]] what you put in
+   Child: xxx
+   Mother: there's Mavis with the washing out
+
+### c1771 (know)
+   Target_Child: but Betty Janie they said no-no to Emily and Carl
+   Target_Child: they were naughty kids
+   Target_Child: but they didn't do anything wrong today
+>> Mother: you [[know]] what
+   Mother: we're going to do some fun things this afternoon
+   Target_Child: no
+
+### c1772 (know)
+   Target_Child: what's she trying to do Mum
+   Child: 
+   Mother: hi silly
+>> Mother: don't [[know]] what's the matter with you today
+   Child: yyy
+   Child: yyy
+
+### c1778 (know)
+   Target_Child: no
+   Mother: I think you forgot one
+   Target_Child: why why
+>> Mother: actually you [[know]] what
+   Target_Child: huh mom
+   Mother: look this is a ladder
+
+### c1779 (know)
+   Mother: huh
+   Target_Child: that's not where it goes
+   Target_Child: put it there
+>> Mother: you [[know]] what game this could do Charlie
+   Target_Child: no I don't I don't wanna play a game
+   Mother: you don't wanna do any
+
+### c1781 (know)
+   Target_Child: xxx
+   Mother: oh
+   Mother: I'll take that
+>> Mother: you [[know]] what
+   Mother: we're gonna leave this one just for a little while longer
+   Target_Child: take that off
+
+### c1782 (know)
+   Target_Child: the doggy's sorry for that accident
+   Father: she thought the dog was sorry
+   Target_Child: yeah
+>> Target_Child: except [[know]] what
+   Father: what
+   Target_Child: we went to the store
+
+### c1783 (know)
+   Target_Child: that car is crazy
+   Mother: it is kinda crazy
+   Mother: it's a crazy car
+>> Mother: you [[know]] what
+   Mother: I think that this truck is towing this car
+   Mother: I think the truck has the the rope right there and he's towing the car
+
+### c1784 (know)
+   Target_Child: I don't know
+   Mother: you used to pull his tail
+   Mother: on the first day ya got him ya pulled his tail
+>> Mother: ya [[know]] what
+   Mother: guess who's coming here today
+   Target_Child: who
+
+### c1785 (know)
+   Mother: well you didn't have this one
+   Mother: and he said
+   Target_Child: either we didn't have this one
+>> Target_Child: you [[know]] what
+   Target_Child: why don't these ever why don't these eat flesh
+   Mother: this guys eats flesh that's your skin
+
+### c1787 (know)
+   Target_Child: mm
+   Mother: you do
+   Mother: I don't know
+>> Mother: you [[know]] what
+   Mother: Firstname is right there
+   Mother: and she wants us to sit on the couch
+
+### c1790 (know)
+   Target_Child: must
+   Target_Child: must
+   Target_Child: must
+>> Target_Child: you [[know]] what
+   Target_Child: I'm going to get that card
+   Mother: www
+
+### c1791 (know)
+   Mother: well I'll only know that when it's in the bin
+   Mother: because if we think that's a new battery the next time the red light comes on and we replace the batteries we'll be stuck won't we
+   Target_Child: we will
+>> Mother: you [[know]] what a flat battery means don't you
+   Target_Child: yes
+   Target_Child: very flat
+
+### c1794 (know)
+   Mother: what did you say
+   Target_Child: xxx
+   Target_Child: xxx
+>> Mother: I don't [[know]] what that meant
+   Target_Child: xxx
+   Target_Child: mummie
+
+### c1796 (know)
+   Mother: let me see what it says
+   Mother: high lift truck
+   Mother: it lifts things up very high
+>> Mother: you [[know]] what I think they use those at the airport
+   Mother: to put they fill these with everybody's suitcase and then lift it up and put it on the airplane
+   Mother: what do you think of that
+
+### c1797 (know)
+   Target_Child: all the time
+   Investigator: uhhuh
+   Target_Child: and I had a rest
+>> Target_Child: you [[know]] what
+   Target_Child: when we was watching television we wanted to watch our own and we got
+   Target_Child: and we couldn't and we just told them and told them told them what our channels
+
+### c1799 (know)
+   Target_Child: cup
+   Target_Child: bunny bunny
+   Mother: hey
+>> Mother: you [[know]] what's in there
+   Target_Child: elephant
+   Mother: an elephant
+
+### c1800 (know)
+   Mother: ernie does
+   Mother: you don't have rubber ducky but ernie loves his rubber ducky
+   Target_Child: it xxx xxx
+>> Mother: <I> you [[know]] what
+   Mother: I think we're done with the bubbles
+   Mother: I think you've probably digested enough
+
+### c1801 (know)
+   Target_Child: put them in the longboat until we sail xxx put them in the longboat
+   Target_Child: put them in the longboat until we sail put them in the longboat
+   Father: okay and what is a brig now what is a brig
+>> Father: do you [[know]] what a brig is
+   Target_Child: a brig
+   Father: a brig do you know what
+
+### c1802 (know)
+   Participant: no I wasn't listening
+   Participant: Anthony
+   Participant: I said again I said it again car
+>> Participant: [[know]] what I like you
+   Participant: no I wasn't listening Anthony in fact I'm gonna have to turn it off
+   Participant: they all you know what
+
+### c1803 (know)
+   Investigator: mm
+   Mother: is the baby thirsty
+   Mother: does nina need a drink
+>> Investigator: you [[know]] what
+   Investigator: nina has a brother
+   Investigator: I'll go get him too
+
+### c1804 (know)
+   Investigator: maybe
+   Target_Child: it look like he's going to a party
+   Investigator: mhm
+>> Investigator: and do you [[know]] what holiday this might be
+   Target_Child: Halloween
+   Investigator: mhm
+
+### c1805 (know)
+   Target_Child: don't know
+   Investigator: alright
+   Target_Child: I don't count past one hundred
+>> Investigator: okay well you [[know]] what
+   Investigator: that's all good for me
+   Investigator: so guess what
+
+### c1806 (know)
+   Target_Child: hey
+   Adult: yeah it's for the baby
+   Target_Child: yeah but where's the bottle that belong to the baby
+>> Adult: I don't [[know]] what happened to the bottle
+   Target_Child: but where did you all put it
+   Adult: I don't know
+
+### c1807 (know)
+   Mother: is he in the bedroom
+   Mother: I see
+   Mother: Bear is another name we have for Jack
+>> Mother: you [[know]] what
+   Mother: you really talk
+   Mother: Laura likes to talk now don't you
+
+### c1808 (know)
+   Target_Child: he was a big bullfrog was on his back
+   Investigator: a big bullfrog was on his back
+   Target_Child: big one
+>> Target_Child: <a> you [[know]] what
+   Target_Child: this little this teeny girl
+   Target_Child: you know what
+
+### c1810 (know)
+   Target_Child: xxx
+   Mother: wow
+   Target_Child: yyy yyy xxx
+>> Mother: that xxx little teeny one I don't [[know]] what that's from I found that in the drawer I don't know if that goes to anything
+   Mother: look at that look at that
+   Target_Child: xxx
+
+### c1811 (know)
+   Mother: xxx
+   Target_Child: xxx
+   Target_Child: he's breaking a blueberry
+>> Mother: you [[know]] what I think if you're done I'm gonna take away your food because I don't want any extra mess to clean up
+   Mother: and I think you are done aren't you
+   Target_Child: its time to play
+
+### c1812 (know)
+   Mother: 
+   Brother: I can too
+   Mother: sure if you going xxx
+>> Brother: Mom you [[know]] what
+   Brother: I I know my gun is this high high
+   Brother: like this
+
+### c1813 (know)
+   Brother: 
+   Mother: Chi how did your hands get so dirty outside today
+   Target_Child: www I fell on the ground
+>> Target_Child: you [[know]] what
+   Target_Child: I didn't get no booboos
+   Target_Child: look
+
+### c1815 (know)
+   Target_Child: the green shoes
+   Mother: they're at Nola's I bet
+   Mother: let's put these brand new ones on
+>> Mother: because you [[know]] what
+   Mother: the red matches the red on your sweater
+   Mother: the red shoes matches the red design
+
+### c1821 (know)
+   Mother: teacher xxx
+   Target_Child: teacher I wanna teach you
+   Target_Child: I wanna go outside
+>> Mother: you [[know]] what it's raining
+   Mother: it's raining
+   Target_Child: I wanna go outside with my umbrella
+
+### c1822 (know)
+   Target_Child: that dog was called
+   Target_Child: I don't know what his name is called
+   Mother: I don't know his name
+>> Mother: you don't say I don't [[know]] what his name's called
+   Target_Child: woof
+   Target_Child: it's not called woof
+
+### c1823 (know)
+   Mother: did you find any bottles
+   Target_Child: yes
+   Mother: more baby food
+>> Mother: you [[know]] what
+   Mother: I bet it would work a little bit better if we straightened this up just a little bit
+   Mother: I could put xxx
+
+### c1825 (know)
+   Target_Child: no minnows
+   Father: minnows
+   Target_Child: uhhuh
+>> Father: you [[know]] what
+   Target_Child: uhhuh
+   Father: I bet if you used one of those orange fish you could catch something
+
+### c1826 (know)
+   Target_Child: on your head
+   Investigator: oh for goodness sake
+   Investigator: so_that was the story
+>> Target_Child: you [[know]] what
+   Investigator: of Nelligan's pg
+   Investigator: you like that one
+
+### c1827 (know)
+   Father: why don't we take all the wheels off and see what happens
+   Target_Child: okay
+   Father: you know what
+>> Father: yeah you [[know]] what makes that easier
+   Target_Child: what
+   Father: watch this
+
+### c1828 (know)
+   Mother: okay
+   Target_Child: okay
+   Target_Child: you make some shapes daddy
+>> Father: you [[know]] what
+   Mother: hm
+   Father: this is good
+
+### c1829 (know)
+   Mother: let me see this
+   Mother: let me see
+   Mother: there try that
+>> Mother: you [[know]] what it sounds a little different every time you put more or less nuts in it
+   Target_Child: why
+   Target_Child: yyy try one without nuts
+
+### c1830 (know)
+   Investigator: I can put it underneath here and xxx
+   Target_Child: wait what if you take this stuff out
+   Investigator: okay I can do that
+>> Investigator: but you [[know]] what honey
+   Investigator: look if I put this on then it willn't move around move around
+   Investigator: see watch
+
+### c1832 (know)
+   Mother: xxx just nursies
+   Target_Child: yyy no no the nursies are not outside
+   Target_Child: what's in your shirt
+>> Mother: you [[know]] what we're gonna do
+   Mother: we're gonna get ready to go to the beach
+   Mother: and whaddawe hafta do to get ready to go to the beach
+
+### c1833 (know)
+   Teacher: right
+   Teacher: now
+   Child: that xxx
+>> Teacher: do you not [[know]] what it's called
+   Child: a shaker
+   Child: no
+
+### c1834 (know)
+   Mother: left eye
+   Mother: it is
+   Mother: xxx clever girl
+>> Mother: you [[know]] what
+   Mother: we hafta pack our suitcases yet
+   Mother: so what we'll do today
+
+### c1835 (know)
+   Target_Child: I don't even know where the plug was
+   Mother: no
+   Mother: I'm not I'm not accusing you of that darling I'm sorry I didn't mean to sound as if I was blaming you
+>> Mother: I was just curious to [[know]] what had happened
+   Mother: so was it actually working when you got there and just stopped working
+   Target_Child: it I was there for nine minutes and then blll
+
+### c1836 (know)
+   Investigator: mhm
+   Target_Child: and then you put them in a mixer
+   Target_Child: and then you put them in like
+>> Target_Child: I don't [[know]] what it is
+   Target_Child: and then you put it in the oven
+   Target_Child: then you decorate
+
+### c1837 (know)
+   Investigator: and this is really tricky
+   Investigator: what's
+   Target_Child: six
+>> Investigator: do you [[know]] what that x means
+   Investigator: you may not have learned this yet in school yet
+   Investigator: it's called multiplication
+
+### c1838 (know)
+   Target_Child: yeah
+   Target_Child: but you know what there's a there's a special thing to put
+   Target_Child: xxx
+>> Target_Child: you [[know]] what
+   Teacher: what
+   Target_Child: 
+
+### c1840 (know)
+   Target_Child: that
+   Mother: bang
+   Target_Child: no
+>> Mother: you [[know]] what
+   Mother: last night when you were in bed
+   Mother: oh
+
+### c1841 (know)
+   Target_Child: xxx head again
+   Father: here I'll pull up a chair too okay
+   Father: then we can all sit
+>> Father: this book is called The_great_cat_chase you [[know]] what
+   Father: this book doesn't have words in it
+   Father: just pictures
+
+### c1842 (know)
+   Mother: not that one
+   Mother: okay this one
+   Target_Child: ah Mum
+>> Mother: but you [[know]] what
+   Mother: this these things here
+   Target_Child: yeah
+
+### c1843 (know)
+   Father: oh well
+   Father: brother
+   Target_Child: no fair you xxx
+>> Target_Child: you [[know]] what color they forgot in Skittles
+   Father: what
+   Target_Child: one two
+
+### c1844 (know)
+   Target_Child: yeah
+   Mother: here you go
+   Target_Child: go
+>> Investigator: oh haha I [[know]] what you want
+   Mother: where's your paper Eve
+   Target_Child: the table
+
+### c1845 (know)
+   Target_Child: what
+   Investigator: Puppy did not know
+   Target_Child: oh
+>> Target_Child: Puppy did not Puppy did not [[know]] what animals was a skunk
+   Target_Child: John walked down the path
+   Target_Child: he saw his dog and the skunk
+
+### c1848 (know)
+   Mother: his caterpillar xxx tracks slipped off and he suddenly became a
+   Target_Child: train
+   Mother: train
+>> Mother: well you [[know]] what caterpillars change into butterflies so a truck with caterpillar tracks can change into a train
+   Mother: how_about that
+   Target_Child: it turns yyy into a train
+
+### c1849 (know)
+   Target_Child: what about a present
+   Investigator: we're getting there
+   Sibling: candy
+>> Investigator: <you> <know> you [[know]] what
+   Investigator: we're gonna daddy's gonna keep holding the candy
+   Investigator: and then a little later
+
+### c1850 (know)
+   Mother: what_about the giraffe
+   Mother: look at this horse
+   Target_Child: it what's it eat
+>> Mother: well you [[know]] what horses eat
+   Mother: you've been feeding one haven't we
+   Mother: now
+
+### c1851 (know)
+   Target_Child: Becky
+   Investigator: Becky
+   Investigator: what happened
+>> Target_Child: well got two candy bars and [[know]] what else
+   Investigator: you got two candy bars
+   Target_Child: yeah and Ramona didn't get one and Mikey and Cindy had three
+
+### c1852 (know)
+   Target_Child: I gave you a kiss on the head
+   Mother: you gave me a kiss on the head
+   Target_Child: yeah
+>> Mother: you [[know]] what
+   Target_Child: I love you
+   Mother: I love you
+
+### c1853 (know)
+   Investigator: well tell me about when you went to see her
+   Target_Child: well one one way to go my mommy told me I hadta go around Sarah's all by myself
+   Investigator: you hadta go over to Sarah's all by yourself
+>> Target_Child: yeah my mommy told me that because she hadta go to the doctor's so you [[know]] what they have they have one doggie named Charley
+   Investigator: they have one doggie named Charley
+   Target_Child: yeah I walk him around in the house and they always say I bit him he I he always doesn't follow me
+
+### c1854 (know)
+   Mother: shh
+   Target_Child: let me see inside it if you know it's working
+   Mother: Chi come over here
+>> Investigator: you [[know]] what
+   Investigator: okay
+   Investigator: here
+
+### c1855 (know)
+   Participant: big dollar
+   Participant: oh what
+   Participant: are you gonna do with the dollar
+>> Participant: you [[know]] what
+   Participant: I you know what
+   Participant: I think you can have
+
+### c1856 (know)
+   Mother: what could we do with those toys
+   Target_Child: I don't know
+   Mother: do you wanna make a parade
+>> Mother: do you [[know]] what a parade is
+   Mother: what is a parade
+   Mother: you don't know
+
+### c1857 (know)
+   Mother: you okay
+   Mother: here
+   Mother: little bit awkward huh
+>> Mother: [[know]] what
+   Mother: let's put this blankie in the window
+   Mother: sun's shining on you
+
+### c1858 (know)
+   Sister: it's in my bedroom now
+   Sister: do you want to try in sibling_name's bedroom
+   Sister: they not always worked everywhere when it's xxx
+>> Sister: you [[know]] what though
+   Target_Child: momo xxx momo
+   Sister: nobody can go into your bedroom because it's really messy from last night
+
+### c1861 (know)
+   Target_Child: Mommy
+   Mother: just get a baby doll and come out
+   Sibling: Mommy that one goes in there
+>> Sibling: Mommy I [[know]] what that goes
+   Mother: what
+   Sibling: that one goes in there
+
+### c1862 (know)
+   Target_Child: what's that
+   Target_Child: what's that
+   Target_Child: what's that
+>> Investigator: you [[know]] what that is
+   Target_Child: yeah
+   Investigator: what is it
+
+### c1863 (know)
+   Mother: come on
+   Mother: turn around and sit down honey
+   Mother: come on
+>> Mother: you [[know]] what
+   Mother: if you sit down turn around I can hurry up and read this and then you can go outside
+   Target_Child: www
+
+### c1865 (know)
+   Target_Child: can I have water
+   Mother: drink your juice
+   Target_Child: xxx
+>> Mother: I don't [[know]] what you're saying
+   Target_Child: xxx
+   Mother: I don't know
+
+### c1867 (know)
+   Mother: don't you lose Daddy's bits mind
+   Target_Child: no
+   Target_Child: look
+>> Target_Child: xxx you [[know]] what this for
+   Mother: don't you
+   Mother: that's all paint
+
+### c1869 (know)
+   Mother: hm where does this go
+   Target_Child: a yyy
+   Mother: hm I wonder
+>> Mother: you [[know]] what Honey I think that there was a little stick in here and then this went on top of it but I don't know where the stick is oh but here's the little wheel look
+   Mother: it's like little steering wheel see
+   Investigator: xxx
+
+### c1871 (know)
+   Mother: 
+   Mother: he probably has a better idea of how to do it than I have
+   Mother: I mean I done it the last time okay
+>> Mother: I don't [[know]] what I done
+   Investigator: Jane I've done it as many times myself
+   Investigator: and not everybody is as convenient as you
+
+### c1872 (know)
+   Mother: do you know what that is
+   Mother: what is that funny looking thing there
+   Mother: huh
+>> Mother: do you [[know]] what that is over there
+   Mother: it's a taperecorder
+   Mother: you talk into it and after you've stopped Roy'll play it back and it'll sound just like you
+
+### c1873 (know)
+   Mother: Mommy wants to wipe you off just a little because you have orange juice
+   Mother: oh yeah
+   Mother: just a little on your outfit
+>> Mother: okay you [[know]] what
+   Mother: do you wanna get the kitty out of here
+   Mother: xxx there's a xxx
+
+### c1876 (know)
+   Mother: push push
+   Mother: xxx
+   Mother: well done
+>> Mother: you [[know]] what you can do
+   Mother: oh
+   Mother: you could push it in with a pencil maybe
+
+### c1877 (know)
+   Target_Child: Mom this
+   Target_Child: I took it out
+   Mother: okay now you can put a new wheel on it
+>> Mother: ya [[know]] what
+   Mother: maybe this one was a flat tire and you can put a new wheel on it
+   Target_Child: why
+
+### c1878 (know)
+   Father: what
+   Father: always gets
+   Target_Child: his Manglor daddy
+>> Father: and you [[know]] what
+   Father: you're his Manglor daddy
+   Father: I'm not sure I want to be his Manglor daddy
+
+### c1880 (know)
+   Participant: yeah
+   Participant: yeah
+   Participant: pretty good
+>> Participant: you [[know]] what
+   Participant: I think it's time
+   Participant: have you ever been on a subway
+
+### c1882 (know)
+   Mother: what is that
+   Mother: what is that William
+   Mother: dyou know what that is
+>> Mother: do you [[know]] what that is
+   Mother: is that a potty
+   Target_Child: potty
+
+### c1883 (know)
+   Target_Child: ladder
+   Investigator: what's the ladder for
+   Investigator: that's if they wanna clean clean the roof
+>> Investigator: I don't [[know]] what that's for
+   Target_Child: up his ladder
+   Investigator: is he going up the ladder
+
+### c1885 (know)
+   Target_Child: I've done enough already in this thing
+   Mother: whaddo you think
+   Investigator: what is your address
+>> Mother: you [[know]] what
+   Mother: why don't we write the other address
+   Target_Child: we're gonna write it on that
+
+### c1887 (know)
+   Participant: smile telephone
+   Participant: what was that
+   Participant: telephone telephone telephone oh telephone Lisa's gonna go ahead now
+>> Participant: boy I you [[know]] what that is
+   Participant: well Bobby you guys each other out mermaid Mermaid how come I always get these ones that I don't know where they are whoops
+   Participant: sweetie I know where the mermaid boat's boat
+
+### c1888 (know)
+   Target_Child: abc-s
+   Investigator: oh a b c you're right
+   Target_Child: a b and c
+>> Investigator: yeah you [[know]] what
+   Investigator: c is my letter
+   Investigator: that's for my name
+
+### c1889 (know)
+   Mother: remember when Firstname and Firstname that somebody was painting their house next door
+   Mother: there was somebody who came everyday and he climbed up on ladders and painted a house painted their house
+   Mother: hey Firstname look at this
+>> Mother: you [[know]] what that is
+   Target_Child: no
+   Mother: it's a firetruck
+
+### c1890 (know)
+   Target_Child: Oliver
+   Target_Child: an just hear my spaceship
+   Target_Child: that up here
+>> Father: do you [[know]] what's going to happen tomorrow
+   Father: Gwen's going to pick you up at First Stops
+   Target_Child: why
+
+### c1892 (know)
+   Mother: I see lots of Chis
+   Target_Child: 
+   Target_Child: how
+>> Mother: you [[know]] what
+   Mother: if you look in it and turn it it moves
+   Target_Child: what
+
+### c1893 (know)
+   Target_Child: xxx
+   Mother: make it tight
+   Mother: turn it the other direction
+>> Mother: you [[know]] what
+   Target_Child: what
+   Mother: we've gotta get on to another toy
+
+### c1894 (know)
+   Participant: hmm what is that
+   Participant: what is it
+   Participant: hmm neither gone from in there
+>> Participant: do you [[know]] what this is
+   Participant: what is it ball
+   Participant: what is it
+
+### c1895 (know)
+   Father: you have blue ketchup
+   Target_Child: yeah
+   Father: oh that'll be different
+>> Father: you [[know]] what
+   Father: we'll mix a little bit of blue and a little of yellow
+   Father: we can make green and make relish
+
+### c1897 (know)
+   Brother: xxx
+   Brother: that xxx
+   Brother: anyway
+>> Brother: you [[know]] what
+   Mother: what
+   Brother: you know who didn't
+
+### c1900 (know)
+   Target_Child: let's play on the bed
+   Father: let me finish doing the dishes first
+   Father: and then we can
+>> Father: hey you [[know]] what
+   Target_Child: what
+   Father: I don't know what you did today
+
+### c1901 (know)
+   Mother: xxx this is some type of a fox
+   Mother: I believe
+   Mother: it begins with a v
+>> Mother: I don't [[know]] what it is
+   Mother: this is a wolf
+   Mother: remember what the wolf says
+
+### c1903 (know)
+   Investigator: mm
+   Mother: and
+   Mother: I don't know what he thinks that is I don't even know what this I just kind of yyy whether that's
+>> Mother: I don't [[know]] what that is
+   Investigator: well
+   Mother: if it's cheese a cheese slice or bread or
+
+### c1904 (know)
+   Target_Child: 
+   Target_Child: xxx
+   Mother: hamburgerhelper
+>> Mother: you [[know]] what
+   Mother: this is your one of your dad's favorite things
+   Mother: he likes hamburgerhelper
+
+### c1905 (know)
+   Mother: so it's a big surprise for everyone
+   Mother: yes
+   Mother: big surprise
+>> Mother: they don't [[know]] what they're getting
+   Mother: hopefully they'll be very pleased
+   Mother: then they say
+
+### c1906 (know)
+   Mother: squeak squeak you had squish him huh
+   Mother: see what else is with me
+   Mother: you look like boy toys huh ball
+>> Mother: you [[know]] what to do
+   Mother: this is pretty good
+   Mother: isn't right here
+
+### c1908 (know)
+   Target_Child: yeah
+   Mother: how old are you little boy
+   Target_Child: three
+>> Mother: you [[know]] what
+   Mother: you can't a license until you're I don't know sixteen at least
+   Mother: or if your my daughter probably eighteen
+
+### c1909 (know)
+   Participant: what does daddy have a watch
+   Participant: what's that watch
+   Participant: a watch
+>> Participant: you [[know]] what that is watch
+   Participant: oh I see I hold a watch
+   Participant: just a game
+
+### c1911 (know)
+   Mother: what're you sitting on
+   Mother: what is that
+   Mother: what is that William
+>> Mother: dyou [[know]] what that is
+   Mother: do you know what that is
+   Mother: is that a potty
+
+### c1913 (know)
+   Mother: and that's makes enough noise
+   Mother: without a big piano
+   Target_Child: awoh
+>> Target_Child: you [[know]] what
+   Mother: what
+   Target_Child: I xxx
+
+### c1914 (know)
+   Target_Child: but because Teddy won't go to the party will he
+   Mother: no
+   Mother: Teddy's not going to the party
+>> Mother: but you [[know]] what
+   Target_Child: yeah
+   Mother: 
+
+### c1915 (know)
+   Father: ready
+   Father: let me take my shirt off so you can really kill me okay
+   Target_Child: yeah I'm gonna jump on to this
+>> Target_Child: you [[know]] what
+   Father: what honey
+   Target_Child: xxx come together
+
+### c1916 (know)
+   Target_Child: yyy
+   Mother: ah
+   Mother: okay
+>> Mother: oh ya [[know]] what
+   Mother: I gotta sweep up one more little spot
+   Mother: okay right in here
+
+### c1917 (know)
+   Target_Child: yes
+   Mother: and what happened
+   Mother: you tell me what happened
+>> Target_Child: Mummy I was stood on the train and you [[know]] what
+   Mother: you were standing on the train or the platform
+   Mother: or on the track
+
+### c1918 (know)
+   Target_Child: the ladybird's climbing up there
+   Mother: is it
+   Target_Child: yeah
+>> Mother: do you [[know]] what Fraser
+   Mother: I've got something for you to watch
+   Target_Child: what
+
+### c1919 (know)
+   Mother: got the key in there
+   Mother: what_about giraffe
+   Mother: what shall we do with him
+>> Mother: you [[know]] what we could do
+   Mother: we could build a playground for giraffe to play in
+   Target_Child: oh oh oh play oh sand box
+
+### c1920 (know)
+   Target_Child: there's nothing else
+   Target_Child: music
+   Target_Child: he's playing music
+>> Investigator: do you [[know]] what they're playing
+   Target_Child: instrument
+   Investigator: yeah
+
+### c1922 (know)
+   Target_Child: no
+   Father: xxx cheerios
+   Father: oh well I
+>> Father: you [[know]] what
+   Father: I sent them to school with you
+   Father: and they disappeared
+
+### c1923 (know)
+   Father: uhhuh
+   Target_Child: his feet are
+   Target_Child: I know I mean knock knock
+>> Target_Child: I [[know]] what
+   Father: who's there
+   Target_Child: I know what a redhead is
+
+### c1924 (know)
+   Target_Child: xxx yyy yyy plant
+   Mother: yeah that plant
+   Mother: I'm gonna look at that and see if I can figure out what kind of plant that is
+>> Mother: you [[know]] what that might
+   Mother: hm
+   Mother: what is that
+
+### c1925 (know)
+   Mother: get that hair out_of your eyes
+   Mother: come on
+   Target_Child: I can do
+>> Mother: you [[know]] what
+   Mother: d j
+   Target_Child: yeah
+
+### c1928 (know)
+   Target_Child: but I wanna hear my voice
+   Mother: when we're finished with dinner
+   Father: when we're finished with dinner we'll turn it on
+>> Target_Child: and <that> and you [[know]] what
+   Mother: what
+   Target_Child: also we saw a real lamppost
+
+### c1929 (know)
+   Mother: yeah
+   Target_Child: 
+   Target_Child: 
+>> Mother: here you [[know]] what
+   Mother: we'll put them all in here
+   Target_Child: 
+
+### c1930 (know)
+   Target_Child: yeah
+   Target_Child: yeah
+   Target_Child: yeah
+>> Target_Child: [[know]] what I just did to Sarah's plate
+   Target_Child: I just turned it around
+   Target_Child: do it to my
+
+### c1933 (know)
+   Target_Child: un talk
+   Father: to talk in the tape recorder
+   Target_Child: yes
+>> Father: you [[know]] what
+   Father: why don't you take a bath
+   Father: you want to take a bath
+
+### c1934 (know)
+   Target_Child: yeah
+   Target_Child: oh let's get it real hot like this way
+   Target_Child: don't close it
+>> Target_Child: hey you [[know]] what
+   Target_Child: what
+   Target_Child: this is upside down
+
+### c1935 (know)
+   Participant: a wash cloth could be a wash cloth
+   Participant: great
+   Participant: you told me what they all were
+>> Participant: you [[know]] what those all things to take a bath
+   Participant: huh
+   Participant: yeah
+
+### c1939 (know)
+   Mother: I need you to come over here by the table since you're not wearing your backpack
+   Mother: William
+   Mother: what is that William
+>> Mother: do you [[know]] what that is
+   Mother: do you know what that is
+   Mother: what is it
+
+### c1940 (know)
+   Mother: xxx
+   Mother: look mommy has it too
+   Target_Child: no I don't like it
+>> Mother: well I don't [[know]] what to tell you
+   Target_Child: xxx
+   Target_Child: no
+
+### c1941 (know)
+   Participant: Howie wants to answer
+   Participant: are you a mouse I dog I dunno not a mouse
+   Participant: now he's a mouse
+>> Participant: he's honestly you [[know]] what you are
+   Participant: a mouse
+   Participant: what hell
+
+### c1942 (know)
+   Mother: well should we meet this new person
+   Investigator: she's really nice
+   Mother: yeah she's somebody new
+>> Mother: you [[know]] what
+   Mother: since Ryan is moving she's gonna be the one that she's gonna come we're gonna meet her here instead
+   Mother: she doesn't really know anything about what she hasta do
+
+### c1943 (know)
+   Participant: you getting a little sleepy all know i said
+   Participant: like a watch your fingers
+   Participant: good job
+>> Participant: <you> <know> you [[know]] what your food
+   Participant: that's for sure
+   Participant: what should we make to eat for lunch look
+
+### c1948 (know)
+   Mother: who's that
+   Target_Child: I wanna go
+   Mother: xxx man
+>> Mother: you [[know]] what
+   Mother: great grandpa was a sailor
+   Mother: did you know that
+
+### c1949 (know)
+   Mother: think yeah
+   Mother: this is a hard hard day
+   Mother: that's very hard
+>> Mother: do you [[know]] what your schedule would be for the next couple of weeks
+   Mother: we move your sure sure maybe friday okay
+   Mother: it's the same time on friday okay
+
+### c1950 (know)
+   Target_Child: xxx
+   Mother: yeah
+   Target_Child: yeah
+>> Mother: you [[know]] what
+   Mother: do you know
+   Target_Child: yeah
+
+### c1951 (know)
+   Target_Child: yeah
+   Target_Child: xxx
+   Father: are you all sweaty
+>> Target_Child: you [[know]] what
+   Target_Child: ummhm
+   Father: what Mark
+
+### c1953 (know)
+   Father: it's boring
+   Target_Child: there's a fly here
+   Target_Child: yyy
+>> Father: Naima you [[know]] what
+   Father: just forget the fly don't worry about it
+   Target_Child: why
+
+### c1954 (know)
+   Target_Child: go on the bus
+   Target_Child: there's Samara's
+   Target_Child: and you know what you know you know what you can do sometimes
+>> Target_Child: you [[know]] what
+   Mother: do I know what
+   Mother: do I know what what Thomas
+
+### c1956 (know)
+   Target_Child: yyy
+   Mother: I know
+   Mother: alright
+>> Mother: you [[know]] what
+   Mother: just bring it over here
+   Mother: okay
+
+### c1957 (know)
+   Father: that's not very nice is it
+   Target_Child: no
+   Father: I hope he's okay
+>> Father: you [[know]] what
+   Father: we can phone later on if you wanna make sure he's alright
+   Father: would you like to
+
+### c1958 (know)
+   Target_Child: okay at MacDonalds then
+   Target_Child: then right now
+   Mother: huh
+>> Mother: Mark's said <you> <know> you [[know]] what
+
+### c1959 (know)
+   Mother: yes
+   Mother: you've got lots of pencils haven't you
+   Mother: crayons and pencils
+>> Mother: do you [[know]] what these are made from Thomas
+   Target_Child: yeah
+   Mother: wax
+
+### c1961 (know)
+   Target_Child: I know
+   Target_Child: 
+   Investigator: where's she gone
+>> Target_Child: to you [[know]] what
+   Investigator: to the toilet
+   Target_Child: you know what if she's gone in the carriage she will see us if this one engine carriage will see us
+
+### c1963 (know)
+   Target_Child: that's all
+   Target_Child: oh you know my brother he can't ride the motorcycle any more
+   Investigator: what happened
+>> Target_Child: you [[know]] what he planned the when he got when he was riding it that time he when he got off it he put the helmet down and and broke it
+   Investigator: he put the metal down and broke it
+   Target_Child: ah he just throwed it
+
+### c1964 (know)
+   Target_Child: he's gonna he gonna get bath full of dirt
+   Investigator: he's gonna what in the bathtub
+   Target_Child: he's gonna xxx
+>> Investigator: I know you [[know]] what this is
+   Target_Child: xxx
+   Target_Child: hey that's a pumpkin
+
+### c1966 (know)
+   Investigator: 
+   Target_Child: sometimes you just gotta be careful sometimes
+   Target_Child: can't you see that
+>> Target_Child: oh I [[know]] what to make out of this
+   Mother: okay
+   Target_Child: I'm making this into a forest
+
+### c1968 (know)
+   Mother: I think that
+   Mother: no no no no no no
+   Mother: it's time to put your clothes on
+>> Mother: oh you [[know]] what
+   Mother: I think you sink
+   Target_Child: no
+
+### c1969 (know)
+   Mother: oh careful oh careful a whole lot just came out
+   Mother: we don't I don't think Finley needs that many
+   Mother: shall we put them all shall we
+>> Mother: do you [[know]] what
+   Mother: shall we give Finley the last last one last one last one and then they're finished
+   Mother: get one more for Finley
+
+### c1973 (know)
+   Participant: will you get it for money
+   Participant: thank you
+   Participant: we are gonna put the ball away
+>> Participant: and then you [[know]] what we're gonna play
+   Participant: you gonna play pbo you gonna play pickleball pig go you don't want pbo you don't wanna play Pickleball no all right
+   Participant: all right okay
+
+### c1974 (know)
+   Investigator: you doing in there
+>> Investigator: oh you [[know]] what
+   Investigator: we gotta keep this stuff in here
+   Mother: come over here
+
+### c1975 (know)
+   Target_Child: green
+   Mother: green
+   Mother: good girl
+>> Mother: and do you [[know]] what color those are
+   Target_Child: yellow
+   Mother: they're yellow
+
+### c1976 (know)
+   Mother: and on Thursday
+   Mother: don't go so fast
+   Mother: he ate his way through four
+>> Mother: do you [[know]] what those are
+   Target_Child: I want count them
+   Mother: yeah but what are they
+
+### c1977 (know)
+   Investigator: this one k
+   Target_Child: k
+   Investigator: k for key
+>> Target_Child: oo I don't [[know]] what this one is
+   Target_Child: leaf
+   Investigator: leaf
+
+### c1980 (know)
+   Target_Child: no
+   Mother: because I bet she doesn't know
+   Target_Child: I don't wanna
+>> Mother: I bet she doesn't [[know]] what Anne starts with
+   Investigator: I do
+   Mother: do you
+
+### c1981 (know)
+   Target_Child: kefir
+   Adult: kefir
+   Target_Child: you dumb silly goose
+>> Adult: I don't [[know]] what that is
+   Adult: do you have orange juice
+   Target_Child: cookie monster
+
+### c1982 (know)
+   Target_Child: see Mom look
+   Target_Child: we didn't eat all this
+   Sister: hey Mom
+>> Sister: you [[know]] what
+   Sister: I hafta talk to some kids
+   Sister: but I don't yell at them
+
+### c1983 (know)
+   Target_Child: I would just color it
+   Investigator: yeah
+   Investigator: do you know what colors like
+>> Investigator: do you [[know]] what colors you were planning on using on any of the objects in there
+   Target_Child: I don't know
+   Target_Child: I'll just figure out whatever I have
+
+### c1984 (know)
+   Target_Child: l m n o p
+   Target_Child: cat in cat in sing
+   Target_Child: canna canna single
+>> Target_Child: you [[know]] what
+   Investigator: we can try
+   Investigator: wanna try these a few more
+
+### c1985 (know)
+   Mother: he did the wrong place
+   Target_Child: yeah
+   Target_Child: read dis one
+>> Mother: you [[know]] what this is called
+   Target_Child: what
+   Mother: what's that say
+
+### c1986 (know)
+   Mother: not that she doesn't like anything like she xxx
+   Mother: 
+   Mother: she's perfectly fine
+>> Investigator: well you [[know]] what
+   Mother: perfectly entertained
+
+### c1987 (know)
+   Participant: let's put pictures in a little bit i was just seeing if b texted us
+   Participant: do you want anything to eat or drink
+   Participant: do you want a snack
+>> Participant: what this you [[know]] what
+   Participant: before we do pictures before we before we watch anything we have to cleanup okay
+   Participant: pet this before that we gotta cleanup
+
+### c1988 (know)
+   Investigator: you know xxx
+   Investigator: that's brilliant
+   Investigator: that's great
+>> Investigator: you [[know]] what I mean
+   Investigator: two and four months
+   Investigator: you see at two you see Adam
+
+### c1989 (know)
+   Mother: no it doesn't open right there it just opens like this
+   Mother: hey is it gonna open again or do we wanna keep it closed
+   Target_Child: keep it closed
+>> Mother: you [[know]] what mommy likes to do you can put somebody on the bed and then flip them out
+   Mother: you wanna try
+   Target_Child: yeah
+
+### c1990 (know)
+   Mother: I'm glad to have something to drink
+   Mother: mm delicious
+   Target_Child: xxx
+>> Mother: you [[know]] what though
+   Mother: you know what I'd like even better than water
+   Target_Child: milk
+
+### c1991 (know)
+   Teacher: that's very good
+   Teacher: you quack with the mouth is it
+   Teacher: the mouth of a duck is it
+>> Child: you [[know]] what
+   Teacher: the mouth of a duck George
+   Teacher: will I press it down
+
+### c1992 (know)
+   Target_Child: xxx
+   Sister: xxx
+   Sister: xxx
+>> Sister: you [[know]] what
+   Sister: you know how old he is
+   Target_Child: uhuh
+
+### c1996 (know)
+   Mother: is it still going around
+   Target_Child: yeah
+   Target_Child: hey
+>> Target_Child: you [[know]] what
+   Mother: mm what
+   Target_Child: he gots little fings on it what is dat
+
+### c1998 (know)
+   Target_Child: yeah
+   Investigator: yeah
+   Target_Child: this is xxx xxx
+>> Investigator: and do you [[know]] what he's doing
+   Target_Child: what
+   Investigator: I don't know
+
+### c1999 (know)
+   Mother: I think it's the twelfth today
+   Mother: www
+   Investigator: www
+>> Investigator: you [[know]] what kind of script you're doing
+   Mother: you know what it is
+   Target_Child: no
+
+### c2001 (know)
+   Mother: what are those
+   Target_Child: doggie
+   Mother: that's a doggie
+>> Mother: but you [[know]] what
+   Mother: these are the sheep
+   Mother: a dog can help sleeping sheep
+
+### c2006 (know)
+   Father: people break the glass
+   Target_Child: I think if anybody could break could break the glass
+   Father: uhhuh
+>> Target_Child: you [[know]] what
+   Father: what
+   Target_Child: we should fix the glass
+
+### c2007 (know)
+   Target_Child: no Mommy please mommy
+   Mother: awoh
+   Target_Child: xxx
+>> Mother: well you [[know]] what
+   Target_Child: what
+   Mother: he dreams he was in Fair City trying to sneak in see
+
+### c2009 (know)
+   Target_Child: but my dinner
+   Mother: www
+   Father: www
+>> Target_Child: [[know]] what
+   Father: www
+   Target_Child: I saw a ice cooler
+
+### c2010 (know)
+   Mother: when I pick this up I'm gonna let you down so that
+   Mother: won't stick to your knees anymore okay
+   Mother: that sound like a good idea
+>> Mother: you [[know]] what
+   Mother: let's visit and play for a little while
+   Mother: and clean up after
+
+### c2011 (know)
+   Mother: her hair is still pretty wet
+   Mother: see how wet it is
+   Target_Child: Mommy
+>> Mother: oh you [[know]] what
+   Mother: that floor
+   Target_Child: is that
+
+### c2012 (know)
+   Investigator: Trixie bag
+   Investigator: my favorite
+   Investigator: you know you know what's
+>> Investigator: you [[know]] what
+   Investigator: Trixie's crying
+   Investigator: do you want me to tell you why
+
+### c2013 (know)
+   Mother: one time
+   Target_Child: yeah Mot you know what
+   Mother: no
+>> Target_Child: I've been even worse for something you [[know]] what
+   Mother: what
+   Target_Child: I some day you know what something made my spider ring come alive
+
+### c2014 (know)
+   Mother: neither do I
+   Target_Child: I don't know either
+   Mother: we went to
+>> Mother: do you know I don't [[know]] what we did
+   Mother: oh well
+   Target_Child: can you
+
+### c2017 (know)
+   Target_Child: okay
+   Target_Child: y
+   Target_Child: and pudding
+>> Target_Child: I don't [[know]] what that is
+   Investigator: kind of
+   Investigator: do you want to sound it out with me
+
+### c2019 (know)
+   Target_Child: 
+   Target_Child: five hundred
+   Investigator: yeah
+>> Investigator: do you [[know]] what this is
+   Target_Child: one million
+   Investigator: it's one thousand
+
+### c2020 (know)
+   Participant: but I bet but I bet my father would how you doing my car I about you know what never
+   Participant: hey hey jay Jay would you like would you like your move I got it out
+   Participant: it looks yay place off
+>> Participant: hey you [[know]] what I check out
+   Participant: it's really fine
+   Participant: and mine worked out real well
+
+### c2021 (know)
+   Target_Child: it's a new gun
+   Father: oh I know
+   Father: I was just using old in a different sense
+>> Target_Child: hey you [[know]] what
+   Father: what
+   Target_Child: I know how to jump rope
+
+### c2022 (know)
+   Mother: a boot or a stocking
+   Target_Child: stocking
+   Mother: a stocking
+>> Mother: and do you [[know]] what happens with Christmas stockings
+   Target_Child: one
+   Target_Child: forty one
+
+### c2023 (know)
+   Target_Child: I know what
+   Adult: what
+   Target_Child: I don't know
+>> Target_Child: I [[know]] what
+   Adult: what
+   Target_Child: let us put all these
+
+### c2024 (know)
+   Target_Child: a tutu
+   Target_Child: and a hat
+   Target_Child: and this
+>> Target_Child: I don't [[know]] what that is called
+   Investigator: do you ever dress up
+   Target_Child: yeah
+
+### c2025 (know)
+   Target_Child: me
+   Target_Child: I'm here
+   Mother: right
+>> Mother: you [[know]] what
+   Mother: Mama's going to clean all this
+   Mother: and when I'm finished
+
+### c2026 (know)
+   Investigator: you put one on and I'll put one on
+   Investigator: good morning Mr Alligator
+   Target_Child: say a
+>> Target_Child: you [[know]] what
+   Investigator: what
+   Target_Child: a duck Cracker Jack
+
+### c2027 (know)
+   Father: oh xxx
+   Father: oh you're lucky
+   Target_Child: you're lucky
+>> Father: you [[know]] what I'm gonna return this
+   Father: the milk is bad
+   Target_Child: here you go mister sir
+
+### c2029 (know)
+   Father: no in stores
+   Target_Child: I I wanna press this thing so it'll come out
+   Father: okay
+>> Father: now you [[know]] what
+   Father: why don't you do three more and then we'll look at some of the other things on the shelf
+   Target_Child: one more number
+
+### c2030 (know)
+   Target_Child: I dunno
+   Father: can you tell me what forever means
+   Target_Child: I don't I don't know
+>> Father: you don't [[know]] what forever means
+   Target_Child: can you help me put these guys to stay on the xxx
+   Father: yep you hafta put them on careful like this
+
+### c2033 (know)
+   Investigator: your mommy wanted me to bring you home to your house so she could see you
+   Target_Child: no
+   Investigator: she's going to get Ana
+>> Investigator: but you [[know]] what
+   Investigator: maybe next week I could take you to my house
+   Investigator: okay
+
+### c2036 (know)
+   Target_Child: I'm gonna get that one
+   Father: the one that could turn its head
+   Target_Child: yeah
+>> Target_Child: except you [[know]] what
+   Target_Child: except it gots this box
+   Target_Child: and except it gots this box
+
+### c2037 (know)
+   Participant: wait it's hot
+   Participant: that's cold
+   Participant: they're hot
+>> Participant: do you [[know]] what these are called
+   Participant: are what they're called molecules
+   Participant: they're visible
+
+### c2038 (know)
+   Target_Child: xxx
+   Mother: is there a baby in there
+   Mother: op I don't see a xxx
+>> Mother: op you [[know]] what
+   Mother: she's over there
+   Mother: can you go get the baby
+
+### c2039 (know)
+   Target_Child: 
+   Mother: Eleanor
+   Mother: stop cleaning your nose with your sleeve
+>> Mother: if you do it once more do you [[know]] what I'm going to do
+   Mother: put you to bed
+   Mother: I don't like it when you do that
+
+### c2042 (know)
+   Target_Child: make a paper airplane out of this I suppose
+   Target_Child: it willn't go that far
+   Target_Child: that's xxx London Tunnel
+>> Target_Child: and you [[know]] what the Ninja Turtle is doing
+   Target_Child: he's mad because xxx steady
+   Mother: xbxxx what
+
+### c2043 (know)
+   Investigator: beep beep
+   Investigator: are you nearly as big as Daddy
+   Target_Child: just gonna get his ticket
+>> Target_Child: and you [[know]] what
+   Target_Child: why don't you just turn round
+   Mother: oh no
+
+### c2044 (know)
+   Mother: you real hungry
+   Target_Child: yeah but do you think I might need like a towel or something
+   Mother: like the towel
+>> Mother: oh you [[know]] what
+   Mother: I'm sorry honey I'm doing laundry
+   Mother: don't be dripping out here
+
+### c2046 (know)
+   Mother: 
+   Target_Child: that hotdog xxx
+   Mother: that is a hotdog bun
+>> Mother: cname do you [[know]] what I see
+   Mother: I see some bubbles
+   Target_Child: bubble
+
+### c2047 (know)
+   Investigator: what else do you see in the picture
+   Target_Child: I see big leaves
+   Target_Child: and bugs
+>> Investigator: do you [[know]] what kind of bugs those are
+   Target_Child: dragonflies
+   Investigator: mhm
+
+### c2048 (know)
+   Investigator: oh
+   Target_Child: shall I fix it
+   Investigator: 
+>> Investigator: <he> oh you [[know]] what teddy said to me
+   Target_Child: yeah
+   Investigator: he said
+
+### c2050 (know)
+   Target_Child: they're all mixed up
+   Mother: yeah
+   Mother: it is a bit of a mix up that isn't it
+>> Target_Child: I [[know]] what to do
+   Target_Child: I'll cut them in half
+   Mother: cut them half and put them all back together
+
+### c2051 (know)
+   Target_Child: I won't wear it wait
+   Target_Child: yyy yyy yyy yyy yyy yyy yyy yyy yyy yyy yyy yyy
+   Mother: why don't you put it near you then if you don't wear it okay
+>> Mother: you [[know]] what
+   Mother: let's go
+   Mother: why don't you bring those cars and we'll play on the table
+
+### c2052 (know)
+   Mother: chive
+   Target_Child: what
+   Mother: c chives begins with letter c
+>> Mother: you [[know]] what chives are
+   Target_Child: what
+   Target_Child: bushes
+
+### c2054 (know)
+   Target_Child: and I said
+   Target_Child: and I only had one
+   Target_Child: and all the rest of them all of them had two
+>> Target_Child: and you [[know]] what I did
+   Investigator: what
+   Target_Child: he said I don't get no more hotdogs for a wiener roast
+
+### c2055 (know)
+   Father: good
+   Target_Child: zero
+   Target_Child: I need it cut now
+>> Target_Child: do you [[know]] what Spanish means in milk
+   Father: what does it mean
+   Target_Child: it means
+
+### c2056 (know)
+   Investigator: has he got
+   Investigator: take them on
+   Investigator: shh
+>> Mother: you [[know]] what
+   Mother: look what Mama's snail's doing
+   Investigator: ah
+
+### c2059 (know)
+   Sister: bigger han you
+   Target_Child: I got one
+   Sister: isn't it
+>> Target_Child: you [[know]] what
+   Target_Child: there's a lot
+   Sister: xxx did to me
+
+### c2063 (know)
+   Target_Child: eggs
+   Mother: uhhuh
+   Target_Child: eggs
+>> Mother: you [[know]] what cname let's put the bubbles away
+   Mother: can you put the bubbles back where you got them
+   Target_Child: mm
+
+### c2064 (know)
+   Target_Child: honey bears
+   Mother: Alice_in_Wonderland
+   Target_Child: Alice_in_Wonderland bears
+>> Mother: you [[know]] what
+   Target_Child: huh
+   Mother: it was really hot today
+
+### c2066 (know)
+   Target_Child: okay
+   Target_Child: I'm grouchy Bear
+   Target_Child: one sunny morning let me have it the mike one sunny morning a long long time ago there was a bear that grew many bears out of its stomach
+>> Target_Child: when they came out she decided to make a name but she didn't [[know]] what to call all of them
+   Target_Child: so she called them Care Bears because they were so caring
+   Target_Child: and every one cared about them
+
+### c2067 (know)
+   Mother: oh look at your feet from walking around
+   Target_Child: Ann_Marie can't find me
+   Target_Child: Ann_Marie can't
+>> Mother: you [[know]] what
+   Mother: you're getting to be a silly-dilly
+   Mother: get up off of the floor
+
+### c2068 (know)
+   Target_Child: what stands for fooba wooba John girl
+   Target_Child: what
+   Mother: fooba begins with f wooba begins with w and girl begins with g
+>> Target_Child: xxx [[know]] what fooba wooba xxx stand for
+   Mother: we getting kinda sleepy
+   Target_Child: xxx
+
+### c2069 (know)
+   Target_Child: I'm full
+   Mother: you are
+   Target_Child: are we gonna have dessert
+>> Mother: I don't [[know]] what's for dessert
+   Target_Child: xxx
+   Mother: oh
+
+### c2070 (know)
+   Participant: he's under a cushion
+   Participant: no he mean he's car
+   Participant: I feel something falling up my back
+>> Participant: you [[know]] what
+   Participant: oh no
+   Participant: what where's Mar Dick oh where's let's say
+
+### c2072 (know)
+   Target_Child: or Firstname
+   Mother: Firstname
+   Mother: you think Firstname can do dusting
+>> Mother: you [[know]] what
+   Mother: I think dusty causes the dust
+   Mother: 
+
+### c2073 (know)
+   Investigator: how do you make a house
+   Target_Child: ow
+   Target_Child: xxx
+>> Target_Child: you [[know]] what
+   Investigator: make a tree
+   Target_Child: I'm thinking
+
+### c2074 (know)
+   Target_Child: Mark
+   Target_Child: what
+   Target_Child: Laure_Isabelle is littler than you and she can stand anything more scary than that
+>> Target_Child: but you [[know]] what
+   Target_Child: and Jabba_The_Hut is a lot scarier
+   Father: yeah and she stood through that didn't she
+
+### c2077 (know)
+   Mother: oh
+   Mother: I don't know
+   Mother: if you can see doesn't matter
+>> Investigator: well you [[know]] what
+   Mother: he probably wants to be with me
+   Investigator: yeah
+
+### c2078 (know)
+   Mother: pencil's all the way straight
+   Investigator: pencil
+   Mother: airplane's out and chicken
+>> Investigator: do you [[know]] what an airplane does
+   Target_Child: chicken
+   Target_Child: 
+
+### c2079 (know)
+   Mother: there we go
+   Mother: hi sweetie
+   Mother: pretty hair
+>> Mother: you [[know]] what
+   Mother: you need a hair cut
+   Mother: 
+
+### c2080 (know)
+   Father: oh I see it right there
+   Father: you were pretty close
+   Target_Child: I see I see a street
+>> Father: you [[know]] what
+   Father: you bug me buddy
+   Target_Child: I didn't bug you
+
+### c2084 (know)
+   Participant: yeah
+   Participant: broke the door
+   Participant: yeah
+>> Participant: that one doesn't open but you [[know]] what
+   Participant: your lego car door opens
+   Participant: yeah
+
+### c2087 (know)
+   Mother: well you keep it
+   Target_Child: I can keep that birthday present
+   Mother: yeah
+>> Mother: well you [[know]] what Laura
+   Target_Child: yeah
+   Mother: I had the wrong size reel so I can't turn the tape
+
+### c2088 (know)
+   Mother: 
+   Target_Child: my muscles strong right
+   Mother: yeah
+>> Mother: you [[know]] what
+   Mother: ow
+   Target_Child: are all my muscles strong
+
+### c2090 (know)
+   Participant: yeah yeah you probably knows like Panda but some of the other like he wouldn't know otter or some of these other ones unless we like took him to the zoo
+   Participant: he doesn't know moose
+   Participant: yeah like I don't know if they're ones that I wouldn't like
+>> Participant: I don't [[know]] what that is
+   Participant: I think someone said it was a lemur
+   Participant: oh yeah I don't know any of them
+
+### c2091 (know)
+   Participant: what
+   Participant: is that orange
+   Participant: it's not an orange
+>> Participant: you [[know]] what that is
+   Participant: Orange it's an apple apple
+   Participant: what's this
+
+### c2092 (know)
+   Mother: well you better make yourself a sandwich then Ma
+   Target_Child: zzz
+   Target_Child: xxx
+>> Target_Child: you [[know]] what
+   Mother: I don't know what xxx
+   Target_Child: cook supper
+
+### c2093 (know)
+   Grandmother: what did grandma say
+   Target_Child: xxx
+   Grandmother: yeah you gotta get it to open up
+>> Grandmother: you [[know]] what because grandma needs two coins
+   Target_Child: 
+   Grandmother: yes I need two coins
+
+### c2094 (know)
+   Target_Child: I
+   Investigator: anything you need
+   Target_Child: I don't know because I xxx
+>> Target_Child: I don't [[know]] what to say for that
+   Investigator: it's okay
+   Investigator: anything else you want to bake in the future
+
+### c2096 (know)
+   Target_Child: I went back to sleep
+   Target_Child: well actually didn't just got dressed and wait in my room until it was eight o'clock in the morning
+   Investigator: oh
+>> Target_Child: you [[know]] what
+   Investigator: what
+   Target_Child: mm on Saturday I yyy yyy I get up at midnight to watch cartoons cause they start so early
+
+### c2101 (know)
+   Target_Child: yeah
+   Target_Child: hasta be a sharing blanket
+   Sister: hey
+>> Sister: you [[know]] what it could be
+   Target_Child: what
+   Sister: it could be a spare blanket in case we needed it right then
+
+### c2103 (know)
+   Participant: and Winnie the pooh
+   Participant: because we have a Winnie the pooh
+   Participant: xxx something
+>> Participant: don't [[know]] what it
+   Participant: not sure
+   Participant: Drodo is a book I think just the things that we again will she'll probably see in her future time the baby doll trying to feed the baby
+
+### c2104 (know)
+   Target_Child: Peebee_Bear
+   Father: Peebee_Bear
+   Target_Child: Peebee_Bear
+>> Father: I don't [[know]] what Peebee_Bear looks like
+   Target_Child: Peebee_Bear is a bear
+   Father: shall we find a picture of
+
+### c2106 (know)
+   Mother: does the chicken wanna go on the bus too
+   Mother: yeah
+   Mother: chicken one
+>> Mother: you [[know]] what
+   Mother: Ian yeah
+   Mother: I think baby Elliot would like to hear this book
+
+### c2109 (know)
+   Mother: 
+   Mother: ah
+   Target_Child: it's not funny
+>> Mother: you [[know]] what
+   Mother: you know when we're finished
+   Target_Child: yeah
+
+### c2110 (know)
+   Father: why don't we take it all
+   Father: should we take it all apart
+   Target_Child: xxx xxx no Daddy ta ta take xxx apart xxx you put you you
+>> Father: you [[know]] what I think
+   Target_Child: what
+   Father: I think those are tools for taking the tire
+
+### c2111 (know)
+   Father: she's not sad
+   Father: she's happy
+   Father: ha ha
+>> Father: you [[know]] what
+   Father: I think Auntie_Rwww and Eleanor are coming to see you
+   Father: not next week but the week after that
+
+### c2112 (know)
+   Target_Child: is this a pot
+   Target_Child: is this a pot
+   Target_Child: what's this
+>> Target_Child: do you [[know]] what this is
+   Investigator: I don't know
+   Target_Child: xxx
+
+### c2114 (know)
+   Target_Child: just went in the lobby and we waited for our aunt Lynn who's down there
+   Target_Child: and we talked to her
+   Investigator: have you ever been to the doctor's office
+>> Target_Child: you [[know]] what
+   Target_Child: I had the flu and I went in the doctor's office and he gave me some medicine and then he got the flu
+   Target_Child: we did have two collies
+
+### c2115 (know)
+   Target_Child: pocket
+   Mother: oops
+   Target_Child: yyy
+>> Mother: xxx yup but you [[know]] what William
+   Mother: we don't
+   Mother: we don't touch that okay
+
+### c2117 (know)
+   Mother: goodness
+   Mother: should we see if we can turn the page and find out
+   Target_Child: yeah
+>> Mother: you [[know]] what
+   Target_Child: what
+   Mother: oh we missed a page
+
+### c2118 (know)
+   Mother: where's the bee
+   Mother: you see the bee I know there's a crumbs down there
+   Mother: thirty grand
+>> Mother: hey Nick you [[know]] what
+   Mother: let me take this yeah
+   Mother: you'll be busy playing that
+
+### c2119 (know)
+   Investigator: what
+   Target_Child: dat's a handle dat keeps duh water from not coming out
+   Investigator: yeah
+>> Investigator: do you [[know]] what it's called
+   Target_Child: yeah
+   Investigator: what
+
+### c2121 (know)
+   Target_Child: did you see the fish man go home
+   Target_Child: yyy I want go to the fish store
+   Mother: I don't know
+>> Mother: I don't [[know]] what time they close
+   Mother: maybe we could put on our rain coats
+   Target_Child: do you got a rain coat
+
+### c2123 (know)
+   Mother: you don't know
+   Mother: got lots of toys to play with
+   Mother: Christmas presents haven't you
+>> Target_Child: I [[know]] what we could play Mummy
+   Target_Child: you could be the fireman couldn't you
+   Mother: I could be
+
+### c2124 (know)
+   Target_Child: white
+   Mother: white yeah
+   Mother: it's not going to show up on the paper because the paper is white
+>> Mother: o you [[know]] what
+   Mother: you need to use a darker color
+   Mother: that one's too light
+
+### c2125 (know)
+   Target_Child: we'll just call call Pugnot for this guy and but for a while we'll keep him as the the other guy all the Ewoks we had and the Ewoks we lost
+   Target_Child: I'm doing this puzzle well amn't I
+   Target_Child: I'd do the I wanna do this puzzle every day can't I
+>> Target_Child: you [[know]] what
+   Target_Child: I'm going to show and tell on Tuesday
+   Target_Child: next Halloween can we do another Halloween and I wanna be a bear
+
+### c2126 (know)
+   Investigator: eating your toes
+   Target_Child: huh
+   Investigator: there now everybody can eat
+>> Investigator: <you> <are> you [[know]] what
+   Investigator: you are very serious today
+   Investigator: you are very serious today
+
+### c2130 (know)
+   Mother: so I would've thought that maybe he'd play with those a little more
+   Mother: okay
+   Mother: shh
+>> Mother: you [[know]] what
+   Target_Child: 
+   Mother: I know your hungry hold on ha
+
+### c2132 (know)
+   Investigator: soaking up the attention here
+   Target_Child: xxx
+   Target_Child: two xxx
+>> Mother: oh you [[know]] what Child has two different places for her books
+   Mother: I bet she would love to see this book of yours
+   Investigator: she has the hiccoughs now
+
+### c2133 (know)
+   Mother: a part of a lady's leg
+   Target_Child: yes
+   Target_Child: now
+>> Target_Child: you [[know]] what is that sun
+   Target_Child: it don't look like to me
+   Target_Child: now I got it
+
+### c2134 (know)
+   Father: mhm
+   Target_Child: the two fives go in their family
+   Father: uhuh
+>> Target_Child: and you [[know]] what
+   Father: what
+   Target_Child: did you know they live in Pittsburgh
+
+### c2136 (know)
+   Mother: Sarah Daddy's talking to you
+   Target_Child: see that
+   Father: it's a bear
+>> Mother: you [[know]] what that is
+   Target_Child: xxx
+   Father: a bear
+
+### c2137 (know)
+   Participant: it does does it
+   Participant: yeah
+   Participant: sorry
+>> Participant: I [[know]] what the cat is doing
+   Participant: do you smelling it
+   Participant: it's smelling
+
+### c2139 (know)
+   Mother: oh
+   Mother: ow he has got sharp teeth hasn't he
+   Target_Child: I eat people
+>> Mother: do you [[know]] what he reminds me of
+   Mother: that sweetcorn
+   Mother: you know the baby corn
+
+### c2140 (know)
+   Investigator: that's a statue of a man holding a shield
+   Investigator: you know what that is
+   Investigator: a little hammer
+>> Investigator: you [[know]] what he's doing
+   Target_Child: yeah
+   Investigator: what's he doing
+
+### c2141 (know)
+   Participant: oh put glasses glasses glasses I'm done with the book
+   Participant: you he in a bunch otherwise okay
+   Participant: you wanna get up okay
+>> Participant: you [[know]] what we're gonna do
+   Participant: l we're gonna go look at some more pictures
+   Participant: want sit on mommy's side
+
+### c2145 (know)
+   Sister: bran oats
+   Target_Child: no
+   Father: granola
+>> Sister: you [[know]] what
+   Sister: mm
+   Sister: on the commercial they said xxx
+
+### c2147 (know)
+   Target_Child: Kenny went hungry
+   Target_Child: yeah
+   Target_Child: and he said you said
+>> Target_Child: you [[know]] what
+   Target_Child: Kenny cutted some bread
+   Investigator: he did Lily
+
+### c2152 (know)
+   Target_Child: two people
+   Target_Child: but there is this type of chess called nightmare chess where like five people can play
+   Investigator: I've heard of simultaneous matches
+>> Investigator: do you [[know]] what that means
+   Target_Child: no
+   Investigator: can you tell me about the different pieces and how they're suppose to move
+
+### c2157 (know)
+   Mother: yeah
+   Target_Child: yeah
+   Mother: they did
+>> Mother: you [[know]] what I'm thinking is
+   Mother: even if you don't wanna wear the vest I could carry the vest around
+   Mother: for you
+
+### c2158 (know)
+   Participant: but we don't have any kitchen toys at home
+   Participant: so
+   Participant: okay
+>> Participant: she may not [[know]] what to do
+   Participant: okay
+   Participant: do you think there are any items
+
+### c2160 (know)
+   Mother: hmm what's this one
+   Target_Child: orange
+   Mother: good job
+>> Mother: do you [[know]] what this is
+   Mother: I don't know if you've seen it quite like this before
+   Mother: it's a chicken
+
+### c2161 (know)
+   Participant: you know what I just said
+   Participant: just we called this
+   Participant: you what start again
+>> Participant: you [[know]] <what> what
+   Participant: yeah
+   Participant: we picked out everybody gave a name to go to osa and then and I said to osa
+
+### c2162 (know)
+   Mother: yeah green
+   Mother: yeah green
+   Mother: okay
+>> Mother: you [[know]] what
+   Mother: there's a lot of toys to play with
+   Mother: do you wanna play with other toys
+
+### c2163 (know)
+   Mother: what do you need help with honey
+   Target_Child: I need a napkin
+   Mother: oh here's a napkin right here
+>> Mother: you [[know]] what just you use your
+   Mother: don't use your xxx
+   Mother: don't use your other hand just use your other fork
+
+### c2164 (know)
+   Investigator: what was that
+   Investigator: what did she buy you
+   Target_Child: Christmas xxx
+>> Investigator: do you [[know]] what it's called
+   Target_Child: nuh
+   Investigator: do you ever play
+
+### c2165 (know)
+   Target_Child: three little kittens lost their mittens they begin to cry
+   Investigator: oh mother dear
+   Target_Child: what xxx you can't have no pie naughty kittens
+>> Target_Child: know what this is see [[know]] what is it
+   Investigator: what
+   Target_Child: it's the end a the end
+
+### c2166 (know)
+   Mother: when it goes into the space
+   Mother: no
+   Mother: is that nice
+>> Mother: <you> <know> you [[know]] what
+   Target_Child: no
+   Mother: xxx
+
+### c2167 (know)
+   Investigator: others have chosen to play with a toy or to rough house or do a favorite game
+   Mother: okay
+   Target_Child: try I want xxx
+>> Investigator: do you [[know]] what activity you might like to do
+   Mother: no
+   Mother: can you guys go sit down with those please
+
+### c2170 (know)
+   Participant: yeah let's put the banana away
+   Participant: let's put the cloth away too
+   Participant: oh that's nice
+>> Participant: you're lighting them up very nicely I don't [[know]] what that's supposed to be
+   Participant: the building baby
+   Participant: you gonna put the baby in the in the box too
+
+### c2171 (know)
+   Sister: if Jonathon if anything happens to Jonathon all you hafta do is put him down like this and wipe his head and then come back up and he'll stop
+   Sister: and all you hafta do if Ethan gets hurt is just go like that
+   Sister: and if and if Matty gets hurt you just hafta wipe his cheek
+>> Sister: you [[know]] what
+   Sister: I have a feeling that Matty's gonna look like him and and Johnny's gonna look like him
+   Sister: because they both have and these two are gonna really look like each other
+
+### c2172 (know)
+   Mother: are you going to sit there
+   Target_Child: Nicole there
+   Target_Child: Nicole there
+>> Mother: I don't [[know]] what you want Nicole
+   Target_Child: xxx
+   Target_Child: oh no
+
+### c2173 (know)
+   Father: how long until your birthday
+   Target_Child: yeah
+   Father: it comes on December fifteenth
+>> Target_Child: [[know]] what's coming after my birthday
+   Father: what
+   Target_Child: Santa_Claus and Christmas
+
+### c2174 (know)
+   Target_Child: he's at science
+   Target_Child: let's see
+   Target_Child: science
+>> Target_Child: I don't [[know]] what xxx
+   Target_Child: this
+   Target_Child: there's so much stuff on this
+
+### c2178 (know)
+   Mother: hm
+   Investigator: xxx cutting her hair
+   Mother: I wanna cut it and I don't wanna cut it
+>> Mother: I don't know I want it to grow long and then <I> I want her to have curls and then I want it to be short I don't [[know]] what I want
+   Mother: looks alright when I curl it you know
+   Mother: xxx when I don't curl it looks awful
+
+### c2179 (know)
+   Child: what
+   Target_Child: I didn't get one of these
+   Child: I did
+>> Target_Child: you [[know]] what
+   Target_Child: I didn't get one of these
+   Investigator: did you not
+
+### c2180 (know)
+   Father: oh I can't use them
+   Target_Child: you could use Mommy's
+   Target_Child: next time you make me something you should use Mommy's
+>> Father: you [[know]] what
+   Target_Child: what
+   Father: this isn't quite sturdy enough
+
+### c2182 (know)
+   Participant: then people get to go and then and
+   Participant: passed the hand
+   Participant: okay
+>> Participant: you [[know]] what you went through all the things that I had
+   Participant: I brought here for you
+   Participant: now it's time for you to tell your story with your mom
+
+### c2184 (know)
+   Mother: I'm cuddling this one
+   Mother: okay this one looks happy now
+   Target_Child: xxx
+>> Mother: you [[know]] what
+   Mother: maybe we could use these scissors to cut your fingernails
+   Mother: think it would work
+
+### c2185 (know)
+   Mother: is our kitten in here
+   Target_Child: no no no if this is closed if it's closed
+   Target_Child: if it's closed
+>> Mother: you [[know]] what it's almost becoming time to brush teeth Naima
+   Mother: I know this is a fun game but we hafta start thinking about getting ready for bed
+   Mother: oh you can pretend the other is one there you know
+
+### c2186 (know)
+   Mother: 
+   Mother: hi baby
+   Mother: mm come're you want snuggles
+>> Mother: you [[know]] what
+   Mother: I'm gonna just strip you right down so you'll be more comfy
+   Mother: will you like that
+
+### c2187 (know)
+   Mother: ah
+   Target_Child: he's naughty is he
+   Mother: oh
+>> Mother: do you [[know]] what he wished for
+   Target_Child: yeah
+   Mother: he wished that his sunflower would grow really really big
+
+### c2188 (know)
+   Target_Child: what Daddy
+   Target_Child: what did Mommy say
+   Father: she was talking about a type of car
+>> Father: you [[know]] what
+   Father: we needta go fishing this week
+   Target_Child: when Karen comes
+
+### c2191 (know)
+   Target_Child: know what he's doing to his bus
+   Target_Child: he's banging it with holes
+   Target_Child: know what he's banging
+>> Target_Child: [[know]] what it called
+   Target_Child: a bangastick
+   Mother: right
+
+### c2192 (know)
+   Participant: help with
+   Participant: you need help
+   Participant: you need help putting his body together mm hmm
+>> Participant: oh you [[know]] what
+   Participant: move baby
+   Participant: hey look look he's not fitting right
+
+### c2194 (know)
+   Mother: oh good
+   Mother: yeah
+   Mother: oh there that's a little better
+>> Mother: I think though you [[know]] what
+   Child: what
+   Mother: where do you think that goes goes
+
+### c2195 (know)
+   Sibling: smile
+   Investigator: but please stay in this room
+   Investigator: okay
+>> Investigator: you [[know]] what
+   Mother: no no Nathan
+   Investigator: it's not meant to be twisted like a toy please
+
+### c2196 (know)
+   Mother: oh reach for it
+   Mother: reach for it
+   Mother: there you go
+>> Mother: you [[know]] what
+   Mother: let's see what's in here
+   Mother: ooh
+
+### c2197 (know)
+   Mother: red crane
+   Investigator: you can see a crane from your window
+   Mother: because they're building something
+>> Target_Child: and you [[know]] what
+   Target_Child: it's not pretending it's real
+   Investigator: it is a real one
+
+### c2198 (know)
+   Target_Child: this thing
+   Target_Child: Mommy
+   Target_Child: what did you do
+>> Target_Child: if you put it in the fridge you [[know]] what
+   Target_Child: then it'll get all icy
+   Target_Child: do you want it all icy
+
+### c2199 (know)
+   Target_Child: apple
+   Target_Child: xxx pretzels
+   Mother: pretzels
+>> Mother: do you [[know]] what this is
+   Mother: what's that
+   Target_Child: xxx
+
+### c2205 (know)
+   Mother: by corn turkeys by
+   Target_Child: by wagon
+   Mother: turkeys by wagon turkeys by the
+>> Mother: you [[know]] what that is it's called a horn
+   Target_Child: horn
+   Mother: turkeys by
+
+### c2206 (know)
+   Mother: you want this one
+   Target_Child: that
+   Mother: that
+>> Mother: you [[know]] what
+   Mother: you know what we can do
+   Mother: after we get the rest less of the popcorn out of it
+
+### c2207 (know)
+   Target_Child: 
+   Investigator: oh what can you see here
+   Target_Child: a big
+>> Target_Child: I don't [[know]] what that thing is called
+   Investigator: I think it's called
+   Investigator: it's a raddish right
+
+### c2208 (know)
+   Target_Child: minus one
+   Investigator: yes
+   Investigator: good job
+>> Investigator: you [[know]] what
+   Investigator: you did so good
+   Investigator: how about you click another buzzer for me
+
+### c2209 (know)
+   Target_Child: xxx
+   Father: Mark if you could only get one thing for Christmas what would you get
+   Target_Child: well cha_cha that's what they said a guy at one store
+>> Target_Child: and you [[know]] what xxx
+   Target_Child: at at at
+   Target_Child: at one store Dad
+
+### c2212 (know)
+   Target_Child: but mom I don't like these
+   Mother: okay
+   Target_Child: and I and I had a banana last time um last time and then and I had and
+>> Mother: you [[know]] what sh-sh-sh
+   Target_Child: I don't like Reese's Puff's
+   Mother: well I thought you like them
+
+### c2213 (know)
+   Participant: you can turn the knob okay
+   Participant: you have to be really careful of the plug though i that you like those
+   Participant: yes i know that you like plugs
+>> Participant: you [[know]] what
+   Participant: but i smell something in the oven
+   Participant: which i just turned on
+
+### c2215 (know)
+   Father: it's pretty big but I think it'll fit what's his name
+   Target_Child: I don't know
+   Father: do you know what kind of
+>> Father: you [[know]] what kind of dinosaur that is
+   Target_Child: I don't know what name it is
+   Father: oh
+
+### c2216 (know)
+   Mother: oh a puppy and the letter p huh
+   Investigator: xxx not on there you can xxx write on here though that's okay
+   Mother: a_lot_of times if she sees any big signs or something that xxx a_lot_of letters she'll sit there and go a p a b a c an o an m
+>> Mother: like she doesn't even [[know]] what the letters are
+   Target_Child: xxx
+   Mother: oh no you can't draw on the block sweetie only on the paper
+
+### c2217 (know)
+   Target_Child: yeah
+   Father: here you go
+   Target_Child: thank you
+>> Father: you [[know]] what
+   Father: you're welcome
+   Father: she gonna go to sleep in her stroller
+
+### c2220 (know)
+   Target_Child: thankyou
+   Father: do you know what
+   Target_Child: n want it
+>> Father: you [[know]] what
+   Target_Child: play
+   Father: listen
+
+### c2221 (know)
+   Father: but I mean is it like a vocabulary word from fourth grade
+   Target_Child: it was since our student teacher taught us that word Miss Ray used that as a vocabulary word in one of our tests tests
+   Father: well is it this point I xxx
+>> Investigator: you [[know]] what can you read it to me
+   Target_Child: sure
+   Investigator: thanks
+
+### c2222 (know)
+   Mother: let me see
+   Target_Child: see
+   Target_Child: in this book
+>> Mother: you [[know]] what kind of elephant that is
+   Target_Child: no
+   Mother: that's a Asian elephant
+
+### c2224 (know)
+   Mother: you can have a look in the cupboard
+   Mother: yeah
+   Target_Child: but is there some baby things in there
+>> Mother: I don't [[know]] what's in there darling
+   Mother: if there's some baby things in then you can't touch them
+   Mother: okay
+
+### c2225 (know)
+   Target_Child: Mama
+   Target_Child: Mom
+   Mother: come in
+>> Mother: you [[know]] what
+   Mother: it's kinda loud in the room xxx the laundry xxx
+   Mother: why don't we go in this door
+
+### c2229 (know)
+   Investigator: what's after i
+   Target_Child: j
+   Investigator: nice
+>> Investigator: and do you [[know]] what that is
+   Target_Child: juice box
+   Target_Child: k key
+
+### c2230 (know)
+   Target_Child: goat
+   Mother: oh that is a cat
+   Mother: what's this
+>> Mother: you [[know]] what this is June
+   Mother: is this a little boy huh
+   Mother: Bobby Shaftoe's gone to sea
+
+### c2231 (know)
+   Target_Child: don't think being good
+   Mother: don't try and be clever
+   Target_Child: don't try xxx clever
+>> Mother: I don't even [[know]] what that is
+   Target_Child: what
+   Mother: dat one dere
+
+### c2232 (know)
+   Sister: a yard
+   Sister: Tarci know what
+   Sister: they made me look in Scott's yard yard
+>> Sister: [[know]] what they saw under the table
+   Sister: what
+   Sister: a dead mouse
+
+### c2233 (know)
+   Mother: that's a squiggly s isn't it
+   Target_Child: yeah
+   Mother: well done
+>> Mother: and do you [[know]] what
+   Mother: can you see an a down here
+   Mother: can you see a little a
+
+### c2234 (know)
+   Participant: Uhuh uhuh
+   Participant: why'd you kiss her on the chin
+   Participant: but it is all a taller
+>> Participant: you [[know]] what if you don't eat those vegetables
+   Participant: and you turn out to be a little guy
+   Participant: girls won't kiss you because you'd be too little
+
+### c2235 (know)
+   Target_Child: xxx
+   Target_Child: I know how you can dress up like He Man for for Halloween
+   Father: how
+>> Target_Child: <you> <just> <get> you just get are He Man sword you [[know]] what
+   Father: mhm
+   Target_Child: and then you get a belt and then everything you needta be He Man
+
+### c2236 (know)
+   Mother: 
+   Target_Child: mm
+   Target_Child: 
+>> Mother: do you [[know]] what those are called
+   Target_Child: xxx
+   Mother: chips
+
+### c2240 (know)
+   Mother: it does
+   Target_Child: yeah what is it
+   Mother: yeah
+>> Mother: I don't [[know]] what do you think it is
+   Target_Child: a bug
+   Mother: really
+
+### c2241 (know)
+   Investigator: you go to Wheelock
+   Sister: yeah
+   Investigator: oh that's right by my house
+>> Target_Child: [[know]] what know what
+   Father: Roman just calm down okay calm wait till we get a microphone on
+   Target_Child: okay want me okay
+
+### c2242 (know)
+   Investigator: so now we have
+   Target_Child: two mips
+   Investigator: nice
+>> Investigator: do you [[know]] what this is
+   Investigator: this is a dup
+   Target_Child: dup
+
+### c2243 (know)
+   Father: yes you will
+   Target_Child: no I don't
+   Target_Child: I won't want anoder one
+>> Father: you [[know]] what we're almost done if we get done then we can have lunch okay
+   Target_Child: okay
+   Father: what do you want
+
+### c2244 (know)
+   Mother: yeah
+   Mother: okay pick up a blue box
+   Mother: block
+>> Mother: do you [[know]] what color blue is
+   Target_Child: 
+   Mother: yup
+
+### c2246 (know)
+   Mother: okay I put your chair there for you
+   Mother: thank_you did you put it in the trash
+   Sibling: Mama
+>> Mother: oh you [[know]] what
+   Mother: that's Ms Kathy's paper
+   Target_Child: what
+
+### c2249 (know)
+   Investigator: yeah
+   Target_Child: and it was already filled and he hadta get it filled when it got empty
+   Target_Child: and he hadta
+>> Target_Child: you [[know]] what <I> <got> I had pneumonia
+   Investigator: you had pneumonia
+   Target_Child: guess how old I was then
+
+### c2251 (know)
+   Target_Child: crayon
+   Target_Child: crayon
+   Target_Child: crayon
+>> Mother: you [[know]] what
+   Mother: just move around this way
+   Target_Child: move around
+
+### c2254 (know)
+   Participant: that's good
+   Participant: I'm gonna play with mom
+   Participant: you wanna play with me
+>> Participant: you [[know]] what
+   Participant: we're gonna go home pretty soon and play with Anna and Ashley it's it's not not a a light light
+   Participant: it's it's not not light light
+
+### c2256 (know)
+   Target_Child: yeah
+   Brother: Ryan
+   Target_Child: he's a mean guy
+>> Target_Child: and you [[know]] what
+   Target_Child: xxx his mother told Ryan to come home and then after Ryan went home he came back
+   Brother: xxx

@@ -24,6 +24,7 @@ import os
 import textwrap
 
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 import seaborn as sns
 from matplotlib.lines import Line2D
@@ -38,6 +39,8 @@ MODEL_ALPHA = 0.7
 MODEL_DISPLAY_NAMES = {
     "BabyLM-community_BabyLM-2026-Baseline-GPT2-Strict": "babylm-100m-gpt2",
     "BabyLM-community_babylm-baseline-100m-gpt-bert-causal-focus": "babylm-100m-gpt-bert",
+    "meta-llama_Llama-3.1-8B": "llama-3.1-8B",
+    "meta-llama_Llama-3.1-8B-Instruct": "llama-3.1-8B-instruct",
 }
 # eval.py --childes-format writes its outputs with this prefix
 CHILDES_PREFIX = "childes_formatted_"
@@ -179,6 +182,90 @@ def draw_accuracy(ax, results, models, palette, by, order=None):
     ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax.grid(axis="x", visible=False)
     style_axes(ax)
+
+
+def split_half_reliability(results, by="phenomenon", value="correct", n_splits=2000, seed=SEED):
+    """Split-half reliability of each `by` group's score across models: split the group's assertions
+    into two random halves, score every model on each half (mean `value`), correlate the two scores
+    across models (Pearson) and step the correlation up to full length with Spearman-Brown,
+    2r / (1 + r). Repeated over `n_splits` random splits; per (source, group) the median and the 2.5th
+    and 97.5th percentiles over splits, and the share of splits where a half had no spread across
+    models (r undefined, e.g. every model at ceiling). Each source (pairs file) is done separately."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for (source, group), d in results.groupby(["source", by]):
+        x = d.pivot_table(index="model", columns="assertion_id", values=value, aggfunc="mean")
+        m, n = x.shape
+        if m < 3 or n < 2:
+            continue
+        values, present = np.nan_to_num(x.to_numpy(float)), x.notna().to_numpy(float)
+        # one row per split: True for the assertions in half A
+        half_a = np.argsort(rng.random((n_splits, n)), axis=1) < n // 2
+        scores = []
+        for mask in (half_a, ~half_a):
+            scores.append((values @ mask.T) / np.maximum(present @ mask.T, 1))  # models x splits
+        a, b = (s - s.mean(axis=0) for s in scores)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            r = (a * b).sum(axis=0) / np.sqrt((a ** 2).sum(axis=0) * (b ** 2).sum(axis=0))
+            sb = 2 * r / (1 + r)
+        ok = np.isfinite(sb)
+        rows.append({"source": source, by: group, "models": m, "assertions": n, "value": value,
+                     "reliability": np.median(sb[ok]) if ok.any() else np.nan,
+                     "lo": np.percentile(sb[ok], 2.5) if ok.any() else np.nan,
+                     "hi": np.percentile(sb[ok], 97.5) if ok.any() else np.nan,
+                     "half_r": np.median(r[ok]) if ok.any() else np.nan,
+                     "undefined_share": 1 - ok.mean()})
+    return pd.DataFrame(rows)
+
+
+def within_model_halves(d, cells, value, n_splits, rng):
+    """For one model's assertions `d` (one phenomenon, one source): split each cell's assertions
+    (cells = the `cells` columns) into two random halves, stratified so every cell is halved, and
+    return the per-cell mean `value` on each half as two (cells x splits) arrays and the cell labels.
+    Cells with fewer than 2 assertions are dropped."""
+    score = d.groupby(cells + ["assertion_id"])[value].mean()
+    a, b, labels = [], [], []
+    for cell, s in score.groupby(level=cells):
+        v = s.to_numpy(float)
+        k = len(v)
+        if k < 2:
+            continue
+        in_a = np.argsort(rng.random((n_splits, k)), axis=1) < k // 2  # splits x assertions
+        a.append((in_a * v).sum(axis=1) / (k // 2))
+        b.append((~in_a * v).sum(axis=1) / (k - k // 2))
+        labels.append(cell)
+    return np.array(a), np.array(b), labels
+
+
+def within_model_reliability(results, cells, by="phenomenon", value="correct", n_splits=2000, seed=SEED):
+    """Split-half reliability within each model: how consistently a phenomenon's cells (e.g. sentence
+    frame x contrast) come out easy or hard for that model. Per (source, model, `by` group), each
+    cell's assertions are halved at random (`within_model_halves`), the cells' half-A and half-B
+    scores are correlated across cells (Pearson), and stepped up with Spearman-Brown, 2r / (1 + r).
+    Median and 2.5th / 97.5th percentiles over `n_splits` splits, plus the share of splits where r
+    was undefined (every cell scored the same on a half, e.g. all at ceiling). Needs >= 3 cells."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for (source, model, group), d in results.groupby(["source", "model", by]):
+        a, b, labels = within_model_halves(d, cells, value, n_splits, rng)
+        row = {"source": source, "model": model, by: group, "cells": len(labels),
+               "assertions": d["assertion_id"].nunique(), "value": value}
+        if len(labels) < 3:
+            rows.append({**row, "reliability": np.nan, "lo": np.nan, "hi": np.nan, "half_r": np.nan,
+                         "undefined_share": np.nan})
+            continue
+        a, b = a - a.mean(axis=0), b - b.mean(axis=0)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            r = (a * b).sum(axis=0) / np.sqrt((a ** 2).sum(axis=0) * (b ** 2).sum(axis=0))
+            sb = 2 * r / (1 + r)
+        ok = np.isfinite(sb)
+        rows.append({**row,
+                     "reliability": np.median(sb[ok]) if ok.any() else np.nan,
+                     "lo": np.percentile(sb[ok], 2.5) if ok.any() else np.nan,
+                     "hi": np.percentile(sb[ok], 97.5) if ok.any() else np.nan,
+                     "half_r": np.median(r[ok]) if ok.any() else np.nan,
+                     "undefined_share": 1 - ok.mean()})
+    return pd.DataFrame(rows)
 
 
 def plot_accuracy_by_condition(results, models, palette, by, output, figsize, order):

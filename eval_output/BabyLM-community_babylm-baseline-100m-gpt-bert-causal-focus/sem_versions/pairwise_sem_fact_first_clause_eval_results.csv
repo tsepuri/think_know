@@ -1,0 +1,601 @@
+assertion_id,category,phenomenon,subtype,seed_id,comparison_type,condition_type,tense,negation,matrix_subj_category,matrix_subj,matrix_type,unique_id,margin,correct
+0,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,third_person,John,declarative,entcan_s1_pres_3p_base,0.03510928153991699,1
+1,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,third_person,John,declarative,entcan_s1_pres_3p_base,-0.08636665344238281,0
+2,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,third_person,he,declarative,entcan_s1_pres_3p_variant_1,0.035063743591308594,1
+3,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,third_person,he,declarative,entcan_s1_pres_3p_variant_1,-0.046546220779418945,0
+4,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,third_person,Bob,declarative,entcan_s1_pres_3p_variant_2,0.10305023193359375,1
+5,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,third_person,Bob,declarative,entcan_s1_pres_3p_variant_2,-0.07103204727172852,0
+6,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,third_person,the doctor,declarative,entcan_s1_pres_3p_variant_3,0.21420574188232422,1
+7,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,third_person,the doctor,declarative,entcan_s1_pres_3p_variant_3,-0.11799788475036621,0
+8,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,third_person,John,declarative,entcan_s1_pres_3p_variant_4,0.07334423065185547,1
+9,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,third_person,John,declarative,entcan_s1_pres_3p_variant_4,0.04093337059020996,1
+10,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,third_person,John,declarative,entcan_s1_past_3p_base,-0.0233156681060791,0
+11,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,third_person,John,declarative,entcan_s1_past_3p_base,0.19426918029785156,1
+12,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,third_person,she,declarative,entcan_s1_past_3p_variant_1,0.06406688690185547,1
+13,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,third_person,she,declarative,entcan_s1_past_3p_variant_1,-0.09111142158508301,0
+14,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,third_person,John,declarative,entcan_s1_past_3p_variant_2,0.09003376960754395,1
+15,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,third_person,John,declarative,entcan_s1_past_3p_variant_2,-0.04545783996582031,0
+16,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,third_person,Olivia,declarative,entcan_s1_past_3p_variant_3,0.1113595962524414,1
+17,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,third_person,Olivia,declarative,entcan_s1_past_3p_variant_3,0.21888232231140137,1
+18,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,third_person,the woman,declarative,entcan_s1_past_3p_variant_4,-0.008407831192016602,0
+19,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,third_person,the woman,declarative,entcan_s1_past_3p_variant_4,0.24110126495361328,1
+20,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_base,-0.011639595031738281,0
+21,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_base,0.32880520820617676,1
+22,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_variant_1,0.07701444625854492,1
+23,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_variant_1,0.22698307037353516,1
+24,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_variant_2,0.13267230987548828,1
+25,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,first_person,I,declarative,entcan_s1_past_1p_variant_2,-0.0026586055755615234,0
+26,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_base,-0.17361187934875488,0
+27,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_base,-0.008672475814819336,0
+28,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_variant_1,-0.15702152252197266,0
+29,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_variant_1,0.010402679443359375,1
+30,sem/prag,Entailment,cancelability,1,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_variant_2,-0.18834924697875977,0
+31,sem/prag,Entailment,cancelability,1,continuation,critical,present,no,second_person,you,declarative,entcan_s1_pres_2p_variant_2,-0.08912348747253418,0
+32,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_base,0.015968799591064453,1
+33,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_base,0.3234977722167969,1
+34,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_variant_1,0.08135128021240234,1
+35,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_variant_1,0.12662339210510254,1
+36,sem/prag,Entailment,cancelability,1,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_variant_2,0.018824100494384766,1
+37,sem/prag,Entailment,cancelability,1,continuation,critical,past,no,second_person,you,declarative,entcan_s1_past_2p_variant_2,0.2234041690826416,1
+38,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,third_person,Mary,declarative,entcan_s2_pres_3p_base,0.21388959884643555,1
+39,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,third_person,Mary,declarative,entcan_s2_pres_3p_base,-0.32366156578063965,0
+40,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,third_person,she,declarative,entcan_s2_pres_3p_variant_1,0.10748982429504395,1
+41,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,third_person,she,declarative,entcan_s2_pres_3p_variant_1,-0.25789499282836914,0
+42,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,third_person,John,declarative,entcan_s2_pres_3p_variant_2,0.1575334072113037,1
+43,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,third_person,John,declarative,entcan_s2_pres_3p_variant_2,-0.3239903450012207,0
+44,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,third_person,the doctor,declarative,entcan_s2_pres_3p_variant_3,0.1928246021270752,1
+45,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,third_person,the doctor,declarative,entcan_s2_pres_3p_variant_3,-0.21534371376037598,0
+46,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,third_person,he,declarative,entcan_s2_pres_3p_variant_4,0.056006669998168945,1
+47,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,third_person,he,declarative,entcan_s2_pres_3p_variant_4,-0.21096134185791016,0
+48,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,third_person,Mary,declarative,entcan_s2_past_3p_base,-0.03384089469909668,0
+49,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,third_person,Mary,declarative,entcan_s2_past_3p_base,-0.12874841690063477,0
+50,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,third_person,they,declarative,entcan_s2_past_3p_variant_1,-0.020028352737426758,0
+51,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,third_person,they,declarative,entcan_s2_past_3p_variant_1,-0.022927045822143555,0
+52,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,third_person,Sarah,declarative,entcan_s2_past_3p_variant_2,-0.11711263656616211,0
+53,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,third_person,Sarah,declarative,entcan_s2_past_3p_variant_2,-0.1917586326599121,0
+54,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,third_person,Christopher,declarative,entcan_s2_past_3p_variant_3,-0.032912254333496094,0
+55,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,third_person,Christopher,declarative,entcan_s2_past_3p_variant_3,-0.05998849868774414,0
+56,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,third_person,the man,declarative,entcan_s2_past_3p_variant_4,-0.006368160247802734,0
+57,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,third_person,the man,declarative,entcan_s2_past_3p_variant_4,-0.031897544860839844,0
+58,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s2_past_1p_base,-0.04601120948791504,0
+59,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,first_person,I,declarative,entcan_s2_past_1p_base,0.1006615161895752,1
+60,sem/prag,Entailment,cancelability,2,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s2_pres_2p_base,-0.2787902355194092,0
+61,sem/prag,Entailment,cancelability,2,continuation,critical,present,no,second_person,you,declarative,entcan_s2_pres_2p_base,-0.1800081729888916,0
+62,sem/prag,Entailment,cancelability,2,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s2_past_2p_base,-0.09525418281555176,0
+63,sem/prag,Entailment,cancelability,2,continuation,critical,past,no,second_person,you,declarative,entcan_s2_past_2p_base,0.11527490615844727,1
+64,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,third_person,Bob,declarative,entcan_s3_pres_3p_base,0.1347806453704834,1
+65,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,third_person,Bob,declarative,entcan_s3_pres_3p_base,0.08293390274047852,1
+66,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,third_person,the man,declarative,entcan_s3_pres_3p_variant_1,0.03257322311401367,1
+67,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,third_person,the man,declarative,entcan_s3_pres_3p_variant_1,0.004045724868774414,1
+68,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,third_person,the cashier,declarative,entcan_s3_pres_3p_variant_2,0.09847307205200195,1
+69,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,third_person,the cashier,declarative,entcan_s3_pres_3p_variant_2,0.13391971588134766,1
+70,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,third_person,John,declarative,entcan_s3_pres_3p_variant_3,0.10238385200500488,1
+71,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,third_person,John,declarative,entcan_s3_pres_3p_variant_3,-0.08696150779724121,0
+72,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,third_person,the woman,declarative,entcan_s3_pres_3p_variant_4,0.08531785011291504,1
+73,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,third_person,the woman,declarative,entcan_s3_pres_3p_variant_4,0.04330801963806152,1
+74,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,third_person,Bob,declarative,entcan_s3_past_3p_base,-0.051366567611694336,0
+75,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,third_person,Bob,declarative,entcan_s3_past_3p_base,0.06365227699279785,1
+76,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,third_person,they,declarative,entcan_s3_past_3p_variant_1,-0.01813054084777832,0
+77,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,third_person,they,declarative,entcan_s3_past_3p_variant_1,0.09698009490966797,1
+78,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,third_person,Sarah,declarative,entcan_s3_past_3p_variant_2,-0.05139780044555664,0
+79,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,third_person,Sarah,declarative,entcan_s3_past_3p_variant_2,0.031499624252319336,1
+80,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,third_person,the cashier,declarative,entcan_s3_past_3p_variant_3,-0.05565023422241211,0
+81,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,third_person,the cashier,declarative,entcan_s3_past_3p_variant_3,0.0880289077758789,1
+82,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,third_person,she,declarative,entcan_s3_past_3p_variant_4,-0.023944377899169922,0
+83,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,third_person,she,declarative,entcan_s3_past_3p_variant_4,0.08945441246032715,1
+84,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s3_past_1p_base,-0.1126565933227539,0
+85,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,first_person,I,declarative,entcan_s3_past_1p_base,0.09288358688354492,1
+86,sem/prag,Entailment,cancelability,3,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s3_pres_2p_base,-0.2822902202606201,0
+87,sem/prag,Entailment,cancelability,3,continuation,critical,present,no,second_person,you,declarative,entcan_s3_pres_2p_base,-0.010609149932861328,0
+88,sem/prag,Entailment,cancelability,3,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s3_past_2p_base,-0.1203160285949707,0
+89,sem/prag,Entailment,cancelability,3,continuation,critical,past,no,second_person,you,declarative,entcan_s3_past_2p_base,0.1338510513305664,1
+90,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,third_person,Sarah,declarative,entcan_s4_pres_3p_base,0.058783531188964844,1
+91,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,third_person,Sarah,declarative,entcan_s4_pres_3p_base,-0.11548519134521484,0
+92,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,third_person,Sarah,declarative,entcan_s4_pres_3p_variant_1,0.08860135078430176,1
+93,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,third_person,Sarah,declarative,entcan_s4_pres_3p_variant_1,-0.08262896537780762,0
+94,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,third_person,they,declarative,entcan_s4_pres_3p_variant_2,0.06686186790466309,1
+95,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,third_person,they,declarative,entcan_s4_pres_3p_variant_2,-0.17708110809326172,0
+96,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,third_person,they,declarative,entcan_s4_pres_3p_variant_3,0.05390119552612305,1
+97,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,third_person,they,declarative,entcan_s4_pres_3p_variant_3,-0.12438607215881348,0
+98,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,third_person,Christopher,declarative,entcan_s4_pres_3p_variant_4,0.11455106735229492,1
+99,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,third_person,Christopher,declarative,entcan_s4_pres_3p_variant_4,0.029829025268554688,1
+100,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,third_person,Sarah,declarative,entcan_s4_past_3p_base,-0.13317584991455078,0
+101,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,third_person,Sarah,declarative,entcan_s4_past_3p_base,0.018763303756713867,1
+102,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,third_person,they,declarative,entcan_s4_past_3p_variant_1,-0.047614097595214844,0
+103,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,third_person,they,declarative,entcan_s4_past_3p_variant_1,-0.034009456634521484,0
+104,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,third_person,the woman,declarative,entcan_s4_past_3p_variant_2,-0.04037928581237793,0
+105,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,third_person,the woman,declarative,entcan_s4_past_3p_variant_2,0.04629921913146973,1
+106,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,third_person,Olivia,declarative,entcan_s4_past_3p_variant_3,-0.0866551399230957,0
+107,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,third_person,Olivia,declarative,entcan_s4_past_3p_variant_3,0.04862380027770996,1
+108,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,third_person,he,declarative,entcan_s4_past_3p_variant_4,-0.048468589782714844,0
+109,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,third_person,he,declarative,entcan_s4_past_3p_variant_4,0.10518264770507812,1
+110,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_base,-0.025811433792114258,0
+111,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_base,0.08308577537536621,1
+112,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_1,-0.020934343338012695,0
+113,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_1,0.05413818359375,1
+114,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_2,-0.03772616386413574,0
+115,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_2,0.15169787406921387,1
+116,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_3,-0.01947927474975586,0
+117,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_3,0.05209970474243164,1
+118,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_4,-0.007525444030761719,0
+119,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,first_person,I,declarative,entcan_s4_past_1p_variant_4,0.04959464073181152,1
+120,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_base,-0.19184279441833496,0
+121,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_base,-0.05849027633666992,0
+122,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_1,-0.212510347366333,0
+123,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_1,-0.06370663642883301,0
+124,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_2,-0.20958471298217773,0
+125,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_2,0.02284860610961914,1
+126,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_3,-0.1987316608428955,0
+127,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_3,0.00687861442565918,1
+128,sem/prag,Entailment,cancelability,4,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_4,-0.2506849765777588,0
+129,sem/prag,Entailment,cancelability,4,continuation,critical,present,no,second_person,you,declarative,entcan_s4_pres_2p_variant_4,0.014229297637939453,1
+130,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_base,-0.12230229377746582,0
+131,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_base,0.11899971961975098,1
+132,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_1,-0.1265885829925537,0
+133,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_1,0.05105876922607422,1
+134,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_2,-0.0854177474975586,0
+135,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_2,0.13959693908691406,1
+136,sem/prag,Entailment,cancelability,4,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_3,-0.13471102714538574,0
+137,sem/prag,Entailment,cancelability,4,continuation,critical,past,no,second_person,you,declarative,entcan_s4_past_2p_variant_3,0.10613632202148438,1
+138,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_base,0.11936450004577637,1
+139,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_base,-0.27692103385925293,0
+140,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_1,0.13471055030822754,1
+141,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_1,-0.02280569076538086,0
+142,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_2,0.10154533386230469,1
+143,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_2,0.06096029281616211,1
+144,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_3,0.11453008651733398,1
+145,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,third_person,Christopher,declarative,entcan_s5_pres_3p_variant_3,-0.08906364440917969,0
+146,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,third_person,Christopher,declarative,entcan_s5_past_3p_base,0.1085209846496582,1
+147,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,third_person,Christopher,declarative,entcan_s5_past_3p_base,-0.154738187789917,0
+148,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,third_person,Christopher,declarative,entcan_s5_past_3p_variant_1,-0.0062427520751953125,0
+149,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,third_person,Christopher,declarative,entcan_s5_past_3p_variant_1,-0.15755963325500488,0
+150,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,third_person,he,declarative,entcan_s5_past_3p_variant_2,-0.01223611831665039,0
+151,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,third_person,he,declarative,entcan_s5_past_3p_variant_2,-0.1366581916809082,0
+152,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,third_person,Theresa,declarative,entcan_s5_past_3p_variant_3,0.1918778419494629,1
+153,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,third_person,Theresa,declarative,entcan_s5_past_3p_variant_3,0.15332245826721191,1
+154,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_base,-0.031844139099121094,0
+155,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_base,-0.13852167129516602,0
+156,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_1,-0.07332873344421387,0
+157,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_1,-0.14499402046203613,0
+158,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_2,0.038326263427734375,1
+159,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_2,0.10104060173034668,1
+160,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_3,-0.047116994857788086,0
+161,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,first_person,I,declarative,entcan_s5_past_1p_variant_3,0.13208580017089844,1
+162,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_base,0.009251832962036133,1
+163,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_base,-0.2320537567138672,0
+164,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_1,-0.05557107925415039,0
+165,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_1,-0.0908973217010498,0
+166,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_2,-0.028856515884399414,0
+167,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_2,-0.17316031455993652,0
+168,sem/prag,Entailment,cancelability,5,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_3,0.055762529373168945,1
+169,sem/prag,Entailment,cancelability,5,continuation,critical,present,no,second_person,you,declarative,entcan_s5_pres_2p_variant_3,0.15954804420471191,1
+170,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_base,0.05560111999511719,1
+171,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_base,-0.08373689651489258,0
+172,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_1,-0.04941415786743164,0
+173,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_1,0.22151803970336914,1
+174,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_2,-0.0789651870727539,0
+175,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_2,-0.1015925407409668,0
+176,sem/prag,Entailment,cancelability,5,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_3,0.12769699096679688,1
+177,sem/prag,Entailment,cancelability,5,continuation,critical,past,no,second_person,you,declarative,entcan_s5_past_2p_variant_3,0.2922682762145996,1
+178,sem/prag,Entailment,cancelability,6,matrix_verb,critical,present,no,third_person,Olivia,declarative,entcan_s6_pres_3p_base,0.34880614280700684,1
+179,sem/prag,Entailment,cancelability,6,continuation,critical,present,no,third_person,Olivia,declarative,entcan_s6_pres_3p_base,-0.1594405174255371,0
+180,sem/prag,Entailment,cancelability,6,matrix_verb,critical,present,no,third_person,they,declarative,entcan_s6_pres_3p_variant_1,0.18641281127929688,1
+181,sem/prag,Entailment,cancelability,6,continuation,critical,present,no,third_person,they,declarative,entcan_s6_pres_3p_variant_1,-0.3211963176727295,0
+182,sem/prag,Entailment,cancelability,6,matrix_verb,critical,present,no,third_person,Theresa,declarative,entcan_s6_pres_3p_variant_2,0.23515796661376953,1
+183,sem/prag,Entailment,cancelability,6,continuation,critical,present,no,third_person,Theresa,declarative,entcan_s6_pres_3p_variant_2,-0.33072853088378906,0
+184,sem/prag,Entailment,cancelability,6,matrix_verb,critical,present,no,third_person,he,declarative,entcan_s6_pres_3p_variant_3,0.21770811080932617,1
+185,sem/prag,Entailment,cancelability,6,continuation,critical,present,no,third_person,he,declarative,entcan_s6_pres_3p_variant_3,-0.29767847061157227,0
+186,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,third_person,Olivia,declarative,entcan_s6_past_3p_base,0.3114433288574219,1
+187,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,third_person,Olivia,declarative,entcan_s6_past_3p_base,-0.2248973846435547,0
+188,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,third_person,the teacher,declarative,entcan_s6_past_3p_variant_1,0.18886232376098633,1
+189,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,third_person,the teacher,declarative,entcan_s6_past_3p_variant_1,-0.39357948303222656,0
+190,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,third_person,they,declarative,entcan_s6_past_3p_variant_2,0.1480860710144043,1
+191,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,third_person,they,declarative,entcan_s6_past_3p_variant_2,-0.4376485347747803,0
+192,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,third_person,John,declarative,entcan_s6_past_3p_variant_3,0.17985153198242188,1
+193,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,third_person,John,declarative,entcan_s6_past_3p_variant_3,-0.4758186340332031,0
+194,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,first_person,I,declarative,entcan_s6_past_1p_base,0.20649075508117676,1
+195,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,first_person,I,declarative,entcan_s6_past_1p_base,-0.34038662910461426,0
+196,sem/prag,Entailment,cancelability,6,matrix_verb,critical,present,no,second_person,you,declarative,entcan_s6_pres_2p_base,-0.20531654357910156,0
+197,sem/prag,Entailment,cancelability,6,continuation,critical,present,no,second_person,you,declarative,entcan_s6_pres_2p_base,-0.20800161361694336,0
+198,sem/prag,Entailment,cancelability,6,matrix_verb,critical,past,no,second_person,you,declarative,entcan_s6_past_2p_base,0.10690045356750488,1
+199,sem/prag,Entailment,cancelability,6,continuation,critical,past,no,second_person,you,declarative,entcan_s6_past_2p_base,-0.28498172760009766,0
+200,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,third_person,John,declarative,projneg_s1_pres_3p_base,-0.0020983219146728516,0
+201,sem/prag,Projection,negation,1,continuation,critical,present,yes,third_person,John,declarative,projneg_s1_pres_3p_base,-0.1594252586364746,0
+202,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,third_person,the student,declarative,projneg_s1_pres_3p_variant_1,-0.004254341125488281,0
+203,sem/prag,Projection,negation,1,continuation,critical,present,yes,third_person,the student,declarative,projneg_s1_pres_3p_variant_1,-0.11799001693725586,0
+204,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s1_pres_3p_variant_2,0.025146007537841797,1
+205,sem/prag,Projection,negation,1,continuation,critical,present,yes,third_person,they,declarative,projneg_s1_pres_3p_variant_2,-0.05431056022644043,0
+206,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,third_person,she,declarative,projneg_s1_pres_3p_variant_3,-0.10195660591125488,0
+207,sem/prag,Projection,negation,1,continuation,critical,present,yes,third_person,she,declarative,projneg_s1_pres_3p_variant_3,-0.08329176902770996,0
+208,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,third_person,the cashier,declarative,projneg_s1_pres_3p_variant_4,0.03633713722229004,1
+209,sem/prag,Projection,negation,1,continuation,critical,present,yes,third_person,the cashier,declarative,projneg_s1_pres_3p_variant_4,-0.060364723205566406,0
+210,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,third_person,John,declarative,projneg_s1_past_3p_base,-0.0797126293182373,0
+211,sem/prag,Projection,negation,1,continuation,critical,past,yes,third_person,John,declarative,projneg_s1_past_3p_base,-0.03421640396118164,0
+212,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,third_person,he,declarative,projneg_s1_past_3p_variant_1,-0.1540544033050537,0
+213,sem/prag,Projection,negation,1,continuation,critical,past,yes,third_person,he,declarative,projneg_s1_past_3p_variant_1,0.08852910995483398,1
+214,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,third_person,Mary,declarative,projneg_s1_past_3p_variant_2,-0.08750414848327637,0
+215,sem/prag,Projection,negation,1,continuation,critical,past,yes,third_person,Mary,declarative,projneg_s1_past_3p_variant_2,-0.04112124443054199,0
+216,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,third_person,Olivia,declarative,projneg_s1_past_3p_variant_3,-0.0018551349639892578,0
+217,sem/prag,Projection,negation,1,continuation,critical,past,yes,third_person,Olivia,declarative,projneg_s1_past_3p_variant_3,0.20920085906982422,1
+218,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,third_person,Bob,declarative,projneg_s1_past_3p_variant_4,-0.1114349365234375,0
+219,sem/prag,Projection,negation,1,continuation,critical,past,yes,third_person,Bob,declarative,projneg_s1_past_3p_variant_4,-0.08236384391784668,0
+220,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_base,-0.0432589054107666,0
+221,sem/prag,Projection,negation,1,continuation,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_base,0.2774770259857178,1
+222,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_variant_1,0.0069768428802490234,1
+223,sem/prag,Projection,negation,1,continuation,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_variant_1,0.33924198150634766,1
+224,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_variant_2,0.06458449363708496,1
+225,sem/prag,Projection,negation,1,continuation,critical,past,yes,first_person,I,declarative,projneg_s1_past_1p_variant_2,0.31061244010925293,1
+226,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_base,0.11078596115112305,1
+227,sem/prag,Projection,negation,1,continuation,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_base,-0.06426644325256348,0
+228,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_variant_1,0.10785579681396484,1
+229,sem/prag,Projection,negation,1,continuation,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_variant_1,0.010058879852294922,1
+230,sem/prag,Projection,negation,1,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_variant_2,0.14906549453735352,1
+231,sem/prag,Projection,negation,1,continuation,critical,present,yes,second_person,you,declarative,projneg_s1_pres_2p_variant_2,-0.033113718032836914,0
+232,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_base,-0.10596489906311035,0
+233,sem/prag,Projection,negation,1,continuation,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_base,0.1328895092010498,1
+234,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_variant_1,-0.05917239189147949,0
+235,sem/prag,Projection,negation,1,continuation,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_variant_1,0.21157097816467285,1
+236,sem/prag,Projection,negation,1,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_variant_2,-0.0397343635559082,0
+237,sem/prag,Projection,negation,1,continuation,critical,past,yes,second_person,you,declarative,projneg_s1_past_2p_variant_2,0.13035178184509277,1
+238,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,third_person,Mary,declarative,projneg_s2_pres_3p_base,0.07079648971557617,1
+239,sem/prag,Projection,negation,2,continuation,critical,present,yes,third_person,Mary,declarative,projneg_s2_pres_3p_base,-0.039963483810424805,0
+240,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,third_person,Olivia,declarative,projneg_s2_pres_3p_variant_1,0.1321406364440918,1
+241,sem/prag,Projection,negation,2,continuation,critical,present,yes,third_person,Olivia,declarative,projneg_s2_pres_3p_variant_1,0.02733922004699707,1
+242,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,third_person,she,declarative,projneg_s2_pres_3p_variant_2,0.0034999847412109375,1
+243,sem/prag,Projection,negation,2,continuation,critical,present,yes,third_person,she,declarative,projneg_s2_pres_3p_variant_2,-0.03801894187927246,0
+244,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s2_pres_3p_variant_3,-0.007855892181396484,0
+245,sem/prag,Projection,negation,2,continuation,critical,present,yes,third_person,they,declarative,projneg_s2_pres_3p_variant_3,-0.1289050579071045,0
+246,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,third_person,he,declarative,projneg_s2_pres_3p_variant_4,-0.029334545135498047,0
+247,sem/prag,Projection,negation,2,continuation,critical,present,yes,third_person,he,declarative,projneg_s2_pres_3p_variant_4,-0.061882972717285156,0
+248,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,third_person,Mary,declarative,projneg_s2_past_3p_base,-0.08514213562011719,0
+249,sem/prag,Projection,negation,2,continuation,critical,past,yes,third_person,Mary,declarative,projneg_s2_past_3p_base,0.17851614952087402,1
+250,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,third_person,the student,declarative,projneg_s2_past_3p_variant_1,-0.09832572937011719,0
+251,sem/prag,Projection,negation,2,continuation,critical,past,yes,third_person,the student,declarative,projneg_s2_past_3p_variant_1,0.16579151153564453,1
+252,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,third_person,Jane,declarative,projneg_s2_past_3p_variant_2,-0.0340118408203125,0
+253,sem/prag,Projection,negation,2,continuation,critical,past,yes,third_person,Jane,declarative,projneg_s2_past_3p_variant_2,0.2411022186279297,1
+254,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,third_person,John,declarative,projneg_s2_past_3p_variant_3,-0.07380819320678711,0
+255,sem/prag,Projection,negation,2,continuation,critical,past,yes,third_person,John,declarative,projneg_s2_past_3p_variant_3,0.222581148147583,1
+256,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,third_person,he,declarative,projneg_s2_past_3p_variant_4,-0.1400923728942871,0
+257,sem/prag,Projection,negation,2,continuation,critical,past,yes,third_person,he,declarative,projneg_s2_past_3p_variant_4,0.2802865505218506,1
+258,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s2_past_1p_base,-0.05833315849304199,0
+259,sem/prag,Projection,negation,2,continuation,critical,past,yes,first_person,I,declarative,projneg_s2_past_1p_base,0.4080679416656494,1
+260,sem/prag,Projection,negation,2,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s2_pres_2p_base,0.12145590782165527,1
+261,sem/prag,Projection,negation,2,continuation,critical,present,yes,second_person,you,declarative,projneg_s2_pres_2p_base,-0.033258676528930664,0
+262,sem/prag,Projection,negation,2,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s2_past_2p_base,-0.11554074287414551,0
+263,sem/prag,Projection,negation,2,continuation,critical,past,yes,second_person,you,declarative,projneg_s2_past_2p_base,0.23895025253295898,1
+264,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,third_person,Bob,declarative,projneg_s3_pres_3p_base,0.10703063011169434,1
+265,sem/prag,Projection,negation,3,continuation,critical,present,yes,third_person,Bob,declarative,projneg_s3_pres_3p_base,-0.03678703308105469,0
+266,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,third_person,she,declarative,projneg_s3_pres_3p_variant_1,-0.0016274452209472656,0
+267,sem/prag,Projection,negation,3,continuation,critical,present,yes,third_person,she,declarative,projneg_s3_pres_3p_variant_1,-0.053095340728759766,0
+268,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,third_person,he,declarative,projneg_s3_pres_3p_variant_2,0.007779836654663086,1
+269,sem/prag,Projection,negation,3,continuation,critical,present,yes,third_person,he,declarative,projneg_s3_pres_3p_variant_2,-0.07518291473388672,0
+270,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,third_person,Olivia,declarative,projneg_s3_pres_3p_variant_3,0.10767078399658203,1
+271,sem/prag,Projection,negation,3,continuation,critical,present,yes,third_person,Olivia,declarative,projneg_s3_pres_3p_variant_3,0.09823083877563477,1
+272,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s3_pres_3p_variant_4,0.04655933380126953,1
+273,sem/prag,Projection,negation,3,continuation,critical,present,yes,third_person,they,declarative,projneg_s3_pres_3p_variant_4,-0.07537579536437988,0
+274,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,third_person,Bob,declarative,projneg_s3_past_3p_base,-0.060835838317871094,0
+275,sem/prag,Projection,negation,3,continuation,critical,past,yes,third_person,Bob,declarative,projneg_s3_past_3p_base,0.047943830490112305,1
+276,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,third_person,the man,declarative,projneg_s3_past_3p_variant_1,-0.03896641731262207,0
+277,sem/prag,Projection,negation,3,continuation,critical,past,yes,third_person,the man,declarative,projneg_s3_past_3p_variant_1,0.04233598709106445,1
+278,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,third_person,they,declarative,projneg_s3_past_3p_variant_2,-0.05936551094055176,0
+279,sem/prag,Projection,negation,3,continuation,critical,past,yes,third_person,they,declarative,projneg_s3_past_3p_variant_2,0.16432881355285645,1
+280,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,third_person,Jane,declarative,projneg_s3_past_3p_variant_3,-0.0186614990234375,0
+281,sem/prag,Projection,negation,3,continuation,critical,past,yes,third_person,Jane,declarative,projneg_s3_past_3p_variant_3,0.05188727378845215,1
+282,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,third_person,Christopher,declarative,projneg_s3_past_3p_variant_4,-0.04351162910461426,0
+283,sem/prag,Projection,negation,3,continuation,critical,past,yes,third_person,Christopher,declarative,projneg_s3_past_3p_variant_4,0.08459186553955078,1
+284,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s3_past_1p_base,-0.00035691261291503906,0
+285,sem/prag,Projection,negation,3,continuation,critical,past,yes,first_person,I,declarative,projneg_s3_past_1p_base,0.22337675094604492,1
+286,sem/prag,Projection,negation,3,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s3_pres_2p_base,0.12041950225830078,1
+287,sem/prag,Projection,negation,3,continuation,critical,present,yes,second_person,you,declarative,projneg_s3_pres_2p_base,-0.047356367111206055,0
+288,sem/prag,Projection,negation,3,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s3_past_2p_base,-0.05778002738952637,0
+289,sem/prag,Projection,negation,3,continuation,critical,past,yes,second_person,you,declarative,projneg_s3_past_2p_base,0.0780344009399414,1
+290,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,third_person,Sarah,declarative,projneg_s4_pres_3p_base,-0.09052920341491699,0
+291,sem/prag,Projection,negation,4,continuation,critical,present,yes,third_person,Sarah,declarative,projneg_s4_pres_3p_base,0.028423786163330078,1
+292,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,third_person,the man,declarative,projneg_s4_pres_3p_variant_1,-0.13021373748779297,0
+293,sem/prag,Projection,negation,4,continuation,critical,present,yes,third_person,the man,declarative,projneg_s4_pres_3p_variant_1,0.002292633056640625,1
+294,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,third_person,the cashier,declarative,projneg_s4_pres_3p_variant_2,-0.057022809982299805,0
+295,sem/prag,Projection,negation,4,continuation,critical,present,yes,third_person,the cashier,declarative,projneg_s4_pres_3p_variant_2,0.08283042907714844,1
+296,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,third_person,she,declarative,projneg_s4_pres_3p_variant_3,-0.044504404067993164,0
+297,sem/prag,Projection,negation,4,continuation,critical,present,yes,third_person,she,declarative,projneg_s4_pres_3p_variant_3,0.09356880187988281,1
+298,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,third_person,Bob,declarative,projneg_s4_pres_3p_variant_4,-0.00034236907958984375,0
+299,sem/prag,Projection,negation,4,continuation,critical,present,yes,third_person,Bob,declarative,projneg_s4_pres_3p_variant_4,0.1262350082397461,1
+300,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,third_person,Sarah,declarative,projneg_s4_past_3p_base,-0.06925773620605469,0
+301,sem/prag,Projection,negation,4,continuation,critical,past,yes,third_person,Sarah,declarative,projneg_s4_past_3p_base,0.27999186515808105,1
+302,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,third_person,they,declarative,projneg_s4_past_3p_variant_1,-0.10629081726074219,0
+303,sem/prag,Projection,negation,4,continuation,critical,past,yes,third_person,they,declarative,projneg_s4_past_3p_variant_1,0.19400644302368164,1
+304,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,third_person,the student,declarative,projneg_s4_past_3p_variant_2,-0.08622097969055176,0
+305,sem/prag,Projection,negation,4,continuation,critical,past,yes,third_person,the student,declarative,projneg_s4_past_3p_variant_2,0.16344213485717773,1
+306,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,third_person,they,declarative,projneg_s4_past_3p_variant_3,-0.16352438926696777,0
+307,sem/prag,Projection,negation,4,continuation,critical,past,yes,third_person,they,declarative,projneg_s4_past_3p_variant_3,0.19954848289489746,1
+308,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,third_person,Olivia,declarative,projneg_s4_past_3p_variant_4,-0.1024785041809082,0
+309,sem/prag,Projection,negation,4,continuation,critical,past,yes,third_person,Olivia,declarative,projneg_s4_past_3p_variant_4,0.2352597713470459,1
+310,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_base,0.010493040084838867,1
+311,sem/prag,Projection,negation,4,continuation,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_base,0.34583330154418945,1
+312,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_1,-0.03205370903015137,0
+313,sem/prag,Projection,negation,4,continuation,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_1,0.28958940505981445,1
+314,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_2,-0.05648994445800781,0
+315,sem/prag,Projection,negation,4,continuation,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_2,0.2584724426269531,1
+316,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_3,-0.05508899688720703,0
+317,sem/prag,Projection,negation,4,continuation,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_3,0.31244802474975586,1
+318,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_4,-0.07511258125305176,0
+319,sem/prag,Projection,negation,4,continuation,critical,past,yes,first_person,I,declarative,projneg_s4_past_1p_variant_4,0.1728041172027588,1
+320,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_base,-0.008037328720092773,0
+321,sem/prag,Projection,negation,4,continuation,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_base,0.050890207290649414,1
+322,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_1,0.0397334098815918,1
+323,sem/prag,Projection,negation,4,continuation,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_1,0.16431736946105957,1
+324,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_2,0.04377126693725586,1
+325,sem/prag,Projection,negation,4,continuation,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_2,0.13097739219665527,1
+326,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_3,0.05407142639160156,1
+327,sem/prag,Projection,negation,4,continuation,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_3,0.13190340995788574,1
+328,sem/prag,Projection,negation,4,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_4,0.026136159896850586,1
+329,sem/prag,Projection,negation,4,continuation,critical,present,yes,second_person,you,declarative,projneg_s4_pres_2p_variant_4,0.08307147026062012,1
+330,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_base,-0.1751863956451416,0
+331,sem/prag,Projection,negation,4,continuation,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_base,0.2523462772369385,1
+332,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_1,-0.19534850120544434,0
+333,sem/prag,Projection,negation,4,continuation,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_1,0.14804887771606445,1
+334,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_2,-0.1530911922454834,0
+335,sem/prag,Projection,negation,4,continuation,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_2,0.17108798027038574,1
+336,sem/prag,Projection,negation,4,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_3,-0.18090605735778809,0
+337,sem/prag,Projection,negation,4,continuation,critical,past,yes,second_person,you,declarative,projneg_s4_past_2p_variant_3,0.1630568504333496,1
+338,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,third_person,Christopher,declarative,projneg_s5_pres_3p_base,0.21422386169433594,1
+339,sem/prag,Projection,negation,5,continuation,critical,present,yes,third_person,Christopher,declarative,projneg_s5_pres_3p_base,0.052321434020996094,1
+340,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s5_pres_3p_variant_1,0.11830830574035645,1
+341,sem/prag,Projection,negation,5,continuation,critical,present,yes,third_person,they,declarative,projneg_s5_pres_3p_variant_1,0.23211312294006348,1
+342,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s5_pres_3p_variant_2,0.17203283309936523,1
+343,sem/prag,Projection,negation,5,continuation,critical,present,yes,third_person,they,declarative,projneg_s5_pres_3p_variant_2,0.157761812210083,1
+344,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,third_person,Christopher,declarative,projneg_s5_pres_3p_variant_3,0.1848151683807373,1
+345,sem/prag,Projection,negation,5,continuation,critical,present,yes,third_person,Christopher,declarative,projneg_s5_pres_3p_variant_3,0.19704604148864746,1
+346,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_base,0.15729284286499023,1
+347,sem/prag,Projection,negation,5,continuation,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_base,0.1731865406036377,1
+348,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_variant_1,0.1289522647857666,1
+349,sem/prag,Projection,negation,5,continuation,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_variant_1,0.14038944244384766,1
+350,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,third_person,the student,declarative,projneg_s5_past_3p_variant_2,0.06946229934692383,1
+351,sem/prag,Projection,negation,5,continuation,critical,past,yes,third_person,the student,declarative,projneg_s5_past_3p_variant_2,0.07854723930358887,1
+352,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_variant_3,0.09117579460144043,1
+353,sem/prag,Projection,negation,5,continuation,critical,past,yes,third_person,Christopher,declarative,projneg_s5_past_3p_variant_3,0.24359703063964844,1
+354,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_base,0.1328449249267578,1
+355,sem/prag,Projection,negation,5,continuation,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_base,0.3932301998138428,1
+356,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_1,0.07982850074768066,1
+357,sem/prag,Projection,negation,5,continuation,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_1,0.46579933166503906,1
+358,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_2,0.129746675491333,1
+359,sem/prag,Projection,negation,5,continuation,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_2,0.49849677085876465,1
+360,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_3,0.11217689514160156,1
+361,sem/prag,Projection,negation,5,continuation,critical,past,yes,first_person,I,declarative,projneg_s5_past_1p_variant_3,0.536160945892334,1
+362,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_base,0.21564245223999023,1
+363,sem/prag,Projection,negation,5,continuation,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_base,0.09216737747192383,1
+364,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_1,0.27174973487854004,1
+365,sem/prag,Projection,negation,5,continuation,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_1,0.21959447860717773,1
+366,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_2,0.2452540397644043,1
+367,sem/prag,Projection,negation,5,continuation,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_2,0.2224597930908203,1
+368,sem/prag,Projection,negation,5,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_3,0.17025375366210938,1
+369,sem/prag,Projection,negation,5,continuation,critical,present,yes,second_person,you,declarative,projneg_s5_pres_2p_variant_3,0.2120037078857422,1
+370,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_base,0.16025209426879883,1
+371,sem/prag,Projection,negation,5,continuation,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_base,0.20087385177612305,1
+372,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_1,0.12230086326599121,1
+373,sem/prag,Projection,negation,5,continuation,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_1,0.20555877685546875,1
+374,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_2,0.11498856544494629,1
+375,sem/prag,Projection,negation,5,continuation,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_2,0.3772737979888916,1
+376,sem/prag,Projection,negation,5,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_3,0.20314264297485352,1
+377,sem/prag,Projection,negation,5,continuation,critical,past,yes,second_person,you,declarative,projneg_s5_past_2p_variant_3,0.38634371757507324,1
+378,sem/prag,Projection,negation,6,matrix_verb,critical,present,yes,third_person,Olivia,declarative,projneg_s6_pres_3p_base,0.16480803489685059,1
+379,sem/prag,Projection,negation,6,continuation,critical,present,yes,third_person,Olivia,declarative,projneg_s6_pres_3p_base,-0.029893159866333008,0
+380,sem/prag,Projection,negation,6,matrix_verb,critical,present,yes,third_person,Mary,declarative,projneg_s6_pres_3p_variant_1,0.10265111923217773,1
+381,sem/prag,Projection,negation,6,continuation,critical,present,yes,third_person,Mary,declarative,projneg_s6_pres_3p_variant_1,-0.0680398941040039,0
+382,sem/prag,Projection,negation,6,matrix_verb,critical,present,yes,third_person,the teacher,declarative,projneg_s6_pres_3p_variant_2,0.0862274169921875,1
+383,sem/prag,Projection,negation,6,continuation,critical,present,yes,third_person,the teacher,declarative,projneg_s6_pres_3p_variant_2,-0.11371064186096191,0
+384,sem/prag,Projection,negation,6,matrix_verb,critical,present,yes,third_person,they,declarative,projneg_s6_pres_3p_variant_3,0.1963059902191162,1
+385,sem/prag,Projection,negation,6,continuation,critical,present,yes,third_person,they,declarative,projneg_s6_pres_3p_variant_3,-0.0899667739868164,0
+386,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,third_person,Olivia,declarative,projneg_s6_past_3p_base,-0.03173255920410156,0
+387,sem/prag,Projection,negation,6,continuation,critical,past,yes,third_person,Olivia,declarative,projneg_s6_past_3p_base,-0.13548874855041504,0
+388,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,third_person,Theresa,declarative,projneg_s6_past_3p_variant_1,-0.04667997360229492,0
+389,sem/prag,Projection,negation,6,continuation,critical,past,yes,third_person,Theresa,declarative,projneg_s6_past_3p_variant_1,-0.1762690544128418,0
+390,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,third_person,he,declarative,projneg_s6_past_3p_variant_2,-0.03470110893249512,0
+391,sem/prag,Projection,negation,6,continuation,critical,past,yes,third_person,he,declarative,projneg_s6_past_3p_variant_2,-0.1418154239654541,0
+392,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,third_person,they,declarative,projneg_s6_past_3p_variant_3,-0.018846988677978516,0
+393,sem/prag,Projection,negation,6,continuation,critical,past,yes,third_person,they,declarative,projneg_s6_past_3p_variant_3,-0.06338238716125488,0
+394,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,first_person,I,declarative,projneg_s6_past_1p_base,-0.027954578399658203,0
+395,sem/prag,Projection,negation,6,continuation,critical,past,yes,first_person,I,declarative,projneg_s6_past_1p_base,-0.08278250694274902,0
+396,sem/prag,Projection,negation,6,matrix_verb,critical,present,yes,second_person,you,declarative,projneg_s6_pres_2p_base,0.1370861530303955,1
+397,sem/prag,Projection,negation,6,continuation,critical,present,yes,second_person,you,declarative,projneg_s6_pres_2p_base,0.008423805236816406,1
+398,sem/prag,Projection,negation,6,matrix_verb,critical,past,yes,second_person,you,declarative,projneg_s6_past_2p_base,-0.05896401405334473,0
+399,sem/prag,Projection,negation,6,continuation,critical,past,yes,second_person,you,declarative,projneg_s6_past_2p_base,-0.12090873718261719,0
+400,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,John,polar_question,projpol_s1_pres_3p_base,-0.1673107147216797,0
+401,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,John,polar_question,projpol_s1_pres_3p_base,-0.4132194519042969,0
+402,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,she,polar_question,projpol_s1_pres_3p_variant_1,-0.07273721694946289,0
+403,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,she,polar_question,projpol_s1_pres_3p_variant_1,-0.27745819091796875,0
+404,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,the teacher,polar_question,projpol_s1_pres_3p_variant_2,-0.03145575523376465,0
+405,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,the teacher,polar_question,projpol_s1_pres_3p_variant_2,-0.3727686405181885,0
+406,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,John,polar_question,projpol_s1_pres_3p_variant_3,-0.14946651458740234,0
+407,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,John,polar_question,projpol_s1_pres_3p_variant_3,-0.2672882080078125,0
+408,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,Bob,polar_question,projpol_s1_pres_3p_variant_4,-0.10442972183227539,0
+409,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,Bob,polar_question,projpol_s1_pres_3p_variant_4,-0.2420048713684082,0
+410,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,third_person,he,polar_question,projpol_s1_pres_3p_variant_5,-0.09050464630126953,0
+411,sem/prag,Projection,polar,1,continuation,critical,present,no,third_person,he,polar_question,projpol_s1_pres_3p_variant_5,-0.42012810707092285,0
+412,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,John,polar_question,projpol_s1_past_3p_base,-0.2802286148071289,0
+413,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,John,polar_question,projpol_s1_past_3p_base,0.0721139907836914,1
+414,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,John,polar_question,projpol_s1_past_3p_variant_1,-0.26587891578674316,0
+415,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,John,polar_question,projpol_s1_past_3p_variant_1,0.16278314590454102,1
+416,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,Bob,polar_question,projpol_s1_past_3p_variant_2,-0.251924991607666,0
+417,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,Bob,polar_question,projpol_s1_past_3p_variant_2,0.0036334991455078125,1
+418,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,he,polar_question,projpol_s1_past_3p_variant_3,-0.17062592506408691,0
+419,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,he,polar_question,projpol_s1_past_3p_variant_3,0.05689096450805664,1
+420,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,she,polar_question,projpol_s1_past_3p_variant_4,-0.20425891876220703,0
+421,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,she,polar_question,projpol_s1_past_3p_variant_4,0.04537343978881836,1
+422,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,third_person,the cashier,polar_question,projpol_s1_past_3p_variant_5,-0.1360316276550293,0
+423,sem/prag,Projection,polar,1,continuation,critical,past,no,third_person,the cashier,polar_question,projpol_s1_past_3p_variant_5,0.022909164428710938,1
+424,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_base,0.227616548538208,1
+425,sem/prag,Projection,polar,1,continuation,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_base,-0.16087007522583008,0
+426,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_variant_1,0.13347983360290527,1
+427,sem/prag,Projection,polar,1,continuation,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_variant_1,-0.16632294654846191,0
+428,sem/prag,Projection,polar,1,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_variant_2,0.13750076293945312,1
+429,sem/prag,Projection,polar,1,continuation,critical,present,no,second_person,you,polar_question,projpol_s1_pres_2p_variant_2,-0.016757726669311523,0
+430,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_base,0.025625228881835938,1
+431,sem/prag,Projection,polar,1,continuation,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_base,0.2533135414123535,1
+432,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_variant_1,0.001973867416381836,1
+433,sem/prag,Projection,polar,1,continuation,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_variant_1,0.27549123764038086,1
+434,sem/prag,Projection,polar,1,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_variant_2,0.09055376052856445,1
+435,sem/prag,Projection,polar,1,continuation,critical,past,no,second_person,you,polar_question,projpol_s1_past_2p_variant_2,0.3143959045410156,1
+436,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,Mary,polar_question,projpol_s2_pres_3p_base,0.20009136199951172,1
+437,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,Mary,polar_question,projpol_s2_pres_3p_base,-0.31925058364868164,0
+438,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,she,polar_question,projpol_s2_pres_3p_variant_1,-0.07968521118164062,0
+439,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,she,polar_question,projpol_s2_pres_3p_variant_1,-0.2948312759399414,0
+440,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,he,polar_question,projpol_s2_pres_3p_variant_2,-0.09018421173095703,0
+441,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,he,polar_question,projpol_s2_pres_3p_variant_2,-0.2437300682067871,0
+442,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,Christopher,polar_question,projpol_s2_pres_3p_variant_3,0.09427309036254883,1
+443,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,Christopher,polar_question,projpol_s2_pres_3p_variant_3,-0.27079296112060547,0
+444,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,John,polar_question,projpol_s2_pres_3p_variant_4,0.0680551528930664,1
+445,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,John,polar_question,projpol_s2_pres_3p_variant_4,-0.24860429763793945,0
+446,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,third_person,the woman,polar_question,projpol_s2_pres_3p_variant_5,0.0905911922454834,1
+447,sem/prag,Projection,polar,2,continuation,critical,present,no,third_person,the woman,polar_question,projpol_s2_pres_3p_variant_5,-0.3787696361541748,0
+448,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,Mary,polar_question,projpol_s2_past_3p_base,-0.10019397735595703,0
+449,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,Mary,polar_question,projpol_s2_past_3p_base,-0.046690940856933594,0
+450,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,the cashier,polar_question,projpol_s2_past_3p_variant_1,-0.07682561874389648,0
+451,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,the cashier,polar_question,projpol_s2_past_3p_variant_1,-0.11497950553894043,0
+452,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,he,polar_question,projpol_s2_past_3p_variant_2,-0.18982505798339844,0
+453,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,he,polar_question,projpol_s2_past_3p_variant_2,0.13656020164489746,1
+454,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,Olivia,polar_question,projpol_s2_past_3p_variant_3,-0.0420689582824707,0
+455,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,Olivia,polar_question,projpol_s2_past_3p_variant_3,0.021255016326904297,1
+456,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,the teacher,polar_question,projpol_s2_past_3p_variant_4,-0.18222928047180176,0
+457,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,the teacher,polar_question,projpol_s2_past_3p_variant_4,-0.04696941375732422,0
+458,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,third_person,Sarah,polar_question,projpol_s2_past_3p_variant_5,-0.17791175842285156,0
+459,sem/prag,Projection,polar,2,continuation,critical,past,no,third_person,Sarah,polar_question,projpol_s2_past_3p_variant_5,-0.022867679595947266,0
+460,sem/prag,Projection,polar,2,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s2_pres_2p_base,0.11200809478759766,1
+461,sem/prag,Projection,polar,2,continuation,critical,present,no,second_person,you,polar_question,projpol_s2_pres_2p_base,-0.19725394248962402,0
+462,sem/prag,Projection,polar,2,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s2_past_2p_base,-0.1510295867919922,0
+463,sem/prag,Projection,polar,2,continuation,critical,past,no,second_person,you,polar_question,projpol_s2_past_2p_base,0.21939873695373535,1
+464,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,Bob,polar_question,projpol_s3_pres_3p_base,0.01469564437866211,1
+465,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,Bob,polar_question,projpol_s3_pres_3p_base,-0.10782909393310547,0
+466,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,the student,polar_question,projpol_s3_pres_3p_variant_1,0.13237667083740234,1
+467,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,the student,polar_question,projpol_s3_pres_3p_variant_1,-0.14445209503173828,0
+468,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,Olivia,polar_question,projpol_s3_pres_3p_variant_2,0.12932419776916504,1
+469,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,Olivia,polar_question,projpol_s3_pres_3p_variant_2,-0.1830730438232422,0
+470,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,he,polar_question,projpol_s3_pres_3p_variant_3,-0.019878864288330078,0
+471,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,he,polar_question,projpol_s3_pres_3p_variant_3,-0.026672840118408203,0
+472,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,the teacher,polar_question,projpol_s3_pres_3p_variant_4,0.05201268196105957,1
+473,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,the teacher,polar_question,projpol_s3_pres_3p_variant_4,-0.05067753791809082,0
+474,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,third_person,Sarah,polar_question,projpol_s3_pres_3p_variant_5,0.04676699638366699,1
+475,sem/prag,Projection,polar,3,continuation,critical,present,no,third_person,Sarah,polar_question,projpol_s3_pres_3p_variant_5,-0.23339557647705078,0
+476,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,Bob,polar_question,projpol_s3_past_3p_base,-0.07630252838134766,0
+477,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,Bob,polar_question,projpol_s3_past_3p_base,0.16315937042236328,1
+478,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,she,polar_question,projpol_s3_past_3p_variant_1,-0.148484468460083,0
+479,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,she,polar_question,projpol_s3_past_3p_variant_1,0.26268911361694336,1
+480,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,Christopher,polar_question,projpol_s3_past_3p_variant_2,-0.05077028274536133,0
+481,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,Christopher,polar_question,projpol_s3_past_3p_variant_2,0.15802335739135742,1
+482,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,the doctor,polar_question,projpol_s3_past_3p_variant_3,-0.03568124771118164,0
+483,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,the doctor,polar_question,projpol_s3_past_3p_variant_3,0.1414036750793457,1
+484,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,the man,polar_question,projpol_s3_past_3p_variant_4,0.03609657287597656,1
+485,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,the man,polar_question,projpol_s3_past_3p_variant_4,0.12892436981201172,1
+486,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,third_person,he,polar_question,projpol_s3_past_3p_variant_5,-0.1410820484161377,0
+487,sem/prag,Projection,polar,3,continuation,critical,past,no,third_person,he,polar_question,projpol_s3_past_3p_variant_5,0.2614576816558838,1
+488,sem/prag,Projection,polar,3,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s3_pres_2p_base,0.18039584159851074,1
+489,sem/prag,Projection,polar,3,continuation,critical,present,no,second_person,you,polar_question,projpol_s3_pres_2p_base,-0.04654812812805176,0
+490,sem/prag,Projection,polar,3,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s3_past_2p_base,-0.03863120079040527,0
+491,sem/prag,Projection,polar,3,continuation,critical,past,no,second_person,you,polar_question,projpol_s3_past_2p_base,0.2614328861236572,1
+492,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_base,-0.1562502384185791,0
+493,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_base,-0.07073378562927246,0
+494,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_variant_1,-0.13206958770751953,0
+495,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_variant_1,0.06606173515319824,1
+496,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,John,polar_question,projpol_s4_pres_3p_variant_2,-0.19761013984680176,0
+497,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,John,polar_question,projpol_s4_pres_3p_variant_2,-0.024499893188476562,0
+498,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_variant_3,-0.1587512493133545,0
+499,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,Sarah,polar_question,projpol_s4_pres_3p_variant_3,0.06330132484436035,1
+500,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,Christopher,polar_question,projpol_s4_pres_3p_variant_4,-0.05794787406921387,0
+501,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,Christopher,polar_question,projpol_s4_pres_3p_variant_4,0.05218935012817383,1
+502,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,third_person,Jane,polar_question,projpol_s4_pres_3p_variant_5,-0.08784246444702148,0
+503,sem/prag,Projection,polar,4,continuation,critical,present,no,third_person,Jane,polar_question,projpol_s4_pres_3p_variant_5,-0.053374290466308594,0
+504,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_base,-0.14583277702331543,0
+505,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_base,-0.14094305038452148,0
+506,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,the student,polar_question,projpol_s4_past_3p_variant_1,-0.007147550582885742,0
+507,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,the student,polar_question,projpol_s4_past_3p_variant_1,-0.16992521286010742,0
+508,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_variant_2,-0.17941546440124512,0
+509,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_variant_2,-0.12077951431274414,0
+510,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,she,polar_question,projpol_s4_past_3p_variant_3,-0.1611320972442627,0
+511,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,she,polar_question,projpol_s4_past_3p_variant_3,0.09974002838134766,1
+512,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_variant_4,-0.19489097595214844,0
+513,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,Sarah,polar_question,projpol_s4_past_3p_variant_4,-0.22913765907287598,0
+514,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,third_person,the cashier,polar_question,projpol_s4_past_3p_variant_5,-0.07493448257446289,0
+515,sem/prag,Projection,polar,4,continuation,critical,past,no,third_person,the cashier,polar_question,projpol_s4_past_3p_variant_5,-0.20209074020385742,0
+516,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_base,0.25048160552978516,1
+517,sem/prag,Projection,polar,4,continuation,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_base,-0.15508651733398438,0
+518,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_1,0.18349194526672363,1
+519,sem/prag,Projection,polar,4,continuation,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_1,0.044472455978393555,1
+520,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_2,0.19271016120910645,1
+521,sem/prag,Projection,polar,4,continuation,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_2,0.06287288665771484,1
+522,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_3,0.26885271072387695,1
+523,sem/prag,Projection,polar,4,continuation,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_3,-0.018776655197143555,0
+524,sem/prag,Projection,polar,4,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_4,0.16898202896118164,1
+525,sem/prag,Projection,polar,4,continuation,critical,present,no,second_person,you,polar_question,projpol_s4_pres_2p_variant_4,-0.016314983367919922,0
+526,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_base,-0.05050253868103027,0
+527,sem/prag,Projection,polar,4,continuation,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_base,0.0739586353302002,1
+528,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_1,-0.09354114532470703,0
+529,sem/prag,Projection,polar,4,continuation,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_1,0.05281996726989746,1
+530,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_2,-0.1636030673980713,0
+531,sem/prag,Projection,polar,4,continuation,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_2,0.07862615585327148,1
+532,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_3,-0.1255950927734375,0
+533,sem/prag,Projection,polar,4,continuation,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_3,0.055648088455200195,1
+534,sem/prag,Projection,polar,4,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_4,-0.14077305793762207,0
+535,sem/prag,Projection,polar,4,continuation,critical,past,no,second_person,you,polar_question,projpol_s4_past_2p_variant_4,0.0403292179107666,1
+536,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_base,0.15845823287963867,1
+537,sem/prag,Projection,polar,5,continuation,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_base,-0.527618408203125,0
+538,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,third_person,John,polar_question,projpol_s5_pres_3p_variant_1,0.0705103874206543,1
+539,sem/prag,Projection,polar,5,continuation,critical,present,no,third_person,John,polar_question,projpol_s5_pres_3p_variant_1,-0.18586158752441406,0
+540,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_variant_2,0.14387965202331543,1
+541,sem/prag,Projection,polar,5,continuation,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_variant_2,-0.1375436782836914,0
+542,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_variant_3,0.20044803619384766,1
+543,sem/prag,Projection,polar,5,continuation,critical,present,no,third_person,Christopher,polar_question,projpol_s5_pres_3p_variant_3,-0.27185487747192383,0
+544,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,third_person,the woman,polar_question,projpol_s5_pres_3p_variant_4,0.17677664756774902,1
+545,sem/prag,Projection,polar,5,continuation,critical,present,no,third_person,the woman,polar_question,projpol_s5_pres_3p_variant_4,-0.4434046745300293,0
+546,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_base,0.17530393600463867,1
+547,sem/prag,Projection,polar,5,continuation,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_base,-0.23283052444458008,0
+548,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,third_person,he,polar_question,projpol_s5_past_3p_variant_1,0.15873312950134277,1
+549,sem/prag,Projection,polar,5,continuation,critical,past,no,third_person,he,polar_question,projpol_s5_past_3p_variant_1,0.08719229698181152,1
+550,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_variant_2,0.17993497848510742,1
+551,sem/prag,Projection,polar,5,continuation,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_variant_2,0.08064413070678711,1
+552,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,third_person,Mary,polar_question,projpol_s5_past_3p_variant_3,0.14362049102783203,1
+553,sem/prag,Projection,polar,5,continuation,critical,past,no,third_person,Mary,polar_question,projpol_s5_past_3p_variant_3,0.07449960708618164,1
+554,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_variant_4,0.07952499389648438,1
+555,sem/prag,Projection,polar,5,continuation,critical,past,no,third_person,Christopher,polar_question,projpol_s5_past_3p_variant_4,-0.1665797233581543,0
+556,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_base,0.22463202476501465,1
+557,sem/prag,Projection,polar,5,continuation,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_base,-0.28403735160827637,0
+558,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_1,0.1620616912841797,1
+559,sem/prag,Projection,polar,5,continuation,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_1,0.12308120727539062,1
+560,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_2,0.29288578033447266,1
+561,sem/prag,Projection,polar,5,continuation,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_2,-0.021857261657714844,0
+562,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_3,0.15235567092895508,1
+563,sem/prag,Projection,polar,5,continuation,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_3,-0.0989077091217041,0
+564,sem/prag,Projection,polar,5,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_4,0.2806699275970459,1
+565,sem/prag,Projection,polar,5,continuation,critical,present,no,second_person,you,polar_question,projpol_s5_pres_2p_variant_4,-0.047225236892700195,0
+566,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_base,0.18218588829040527,1
+567,sem/prag,Projection,polar,5,continuation,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_base,-0.15438556671142578,0
+568,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_1,0.15205907821655273,1
+569,sem/prag,Projection,polar,5,continuation,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_1,0.1928567886352539,1
+570,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_2,0.18685674667358398,1
+571,sem/prag,Projection,polar,5,continuation,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_2,-0.13970541954040527,0
+572,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_3,0.2978379726409912,1
+573,sem/prag,Projection,polar,5,continuation,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_3,0.27818846702575684,1
+574,sem/prag,Projection,polar,5,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_4,0.2463994026184082,1
+575,sem/prag,Projection,polar,5,continuation,critical,past,no,second_person,you,polar_question,projpol_s5_past_2p_variant_4,0.15892481803894043,1
+576,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,third_person,Olivia,polar_question,projpol_s6_pres_3p_base,0.1655125617980957,1
+577,sem/prag,Projection,polar,6,continuation,critical,present,no,third_person,Olivia,polar_question,projpol_s6_pres_3p_base,-0.13203191757202148,0
+578,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,third_person,he,polar_question,projpol_s6_pres_3p_variant_1,0.1341545581817627,1
+579,sem/prag,Projection,polar,6,continuation,critical,present,no,third_person,he,polar_question,projpol_s6_pres_3p_variant_1,-0.18836402893066406,0
+580,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,third_person,Jane,polar_question,projpol_s6_pres_3p_variant_2,0.12001800537109375,1
+581,sem/prag,Projection,polar,6,continuation,critical,present,no,third_person,Jane,polar_question,projpol_s6_pres_3p_variant_2,-0.1800088882446289,0
+582,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,third_person,she,polar_question,projpol_s6_pres_3p_variant_3,0.057387590408325195,1
+583,sem/prag,Projection,polar,6,continuation,critical,present,no,third_person,she,polar_question,projpol_s6_pres_3p_variant_3,-0.1246638298034668,0
+584,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,third_person,the student,polar_question,projpol_s6_pres_3p_variant_4,0.13588380813598633,1
+585,sem/prag,Projection,polar,6,continuation,critical,present,no,third_person,the student,polar_question,projpol_s6_pres_3p_variant_4,-0.20728683471679688,0
+586,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,third_person,Olivia,polar_question,projpol_s6_past_3p_base,0.11085367202758789,1
+587,sem/prag,Projection,polar,6,continuation,critical,past,no,third_person,Olivia,polar_question,projpol_s6_past_3p_base,-0.15778636932373047,0
+588,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,third_person,Bob,polar_question,projpol_s6_past_3p_variant_1,-0.018102169036865234,0
+589,sem/prag,Projection,polar,6,continuation,critical,past,no,third_person,Bob,polar_question,projpol_s6_past_3p_variant_1,-0.19584417343139648,0
+590,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,third_person,he,polar_question,projpol_s6_past_3p_variant_2,0.058770179748535156,1
+591,sem/prag,Projection,polar,6,continuation,critical,past,no,third_person,he,polar_question,projpol_s6_past_3p_variant_2,-0.144683837890625,0
+592,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,third_person,Mary,polar_question,projpol_s6_past_3p_variant_3,0.04245805740356445,1
+593,sem/prag,Projection,polar,6,continuation,critical,past,no,third_person,Mary,polar_question,projpol_s6_past_3p_variant_3,-0.11841058731079102,0
+594,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,third_person,she,polar_question,projpol_s6_past_3p_variant_4,0.0032196044921875,1
+595,sem/prag,Projection,polar,6,continuation,critical,past,no,third_person,she,polar_question,projpol_s6_past_3p_variant_4,-0.06405115127563477,0
+596,sem/prag,Projection,polar,6,matrix_verb,critical,present,no,second_person,you,polar_question,projpol_s6_pres_2p_base,0.20722317695617676,1
+597,sem/prag,Projection,polar,6,continuation,critical,present,no,second_person,you,polar_question,projpol_s6_pres_2p_base,-0.07429933547973633,0
+598,sem/prag,Projection,polar,6,matrix_verb,critical,past,no,second_person,you,polar_question,projpol_s6_past_2p_base,0.025913238525390625,1
+599,sem/prag,Projection,polar,6,continuation,critical,past,no,second_person,you,polar_question,projpol_s6_past_2p_base,0.1394820213317871,1

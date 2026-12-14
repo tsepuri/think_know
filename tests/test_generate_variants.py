@@ -56,3 +56,33 @@ def test_generated_sentences_are_unique():
     persons = gv.Vocabulary(vocab, sentences)
     assert gv._repeats_person([{"sentence": "A: Did Olivia hide Olivia's keys?"}], persons)
     assert not gv._repeats_person(sentences.to_dict("records"), persons)
+
+
+PERSON_VOCAB = pd.DataFrame({
+    "word": ["John", "Mary", "the teacher"], "slot": ["person"] * 3, "gender": ["M", "F", "any"],
+    "requires": [""] * 3, "notes": [""] * 3,
+})
+
+
+def _followup_row(sentence, **kw):
+    return {"tense": "present", "matrix_subj_category": "third_person", "matrix_subj": "John", "sentence": sentence, **kw}
+
+
+def test_agree_followup_tense_and_reply():
+    """A past row's follow-up goes past, and B's reply tracks A's subject's person and gender."""
+    rows = [_followup_row("A: Mary knows that it is raining. B: No, he doesn't.", matrix_subj="Mary")]
+    vocab = gv.Vocabulary(PERSON_VOCAB, pd.DataFrame(rows))
+    agree = lambda s, **kw: gv.agree_followup(_followup_row(s, **kw), vocab)["sentence"]
+    assert agree("John thought it was raining, and it is not raining.", tense="past") == "John thought it was raining, and it was not raining."
+    assert agree("John didn't know the keys were in the car. They are in the car.", tense="past") == "John didn't know the keys were in the car. They were in the car."
+    assert agree(rows[0]["sentence"], matrix_subj="Mary") == "A: Mary knows that it is raining. B: No, she doesn't."
+    assert agree("A: you know that it is raining. B: No, he doesn't.", matrix_subj="you", matrix_subj_category="second_person") == "A: You know that it is raining. B: No, I don't."
+    assert agree("A: The teacher knows that it is raining. B: No, he doesn't.", matrix_subj="the teacher") == "A: The teacher knows that it is raining. B: No, they don't."
+    assert agree("A: John knows that it is raining. B: No, it isn't.") == "A: John knows that it is raining. B: No, it isn't."
+
+
+def test_negated_matrix_changes_person_and_tense():
+    """Negated declaratives agree on do-support."""
+    import utils
+    assert utils.change_person("John doesn't know it is raining.", "John", "know", "third_person", "first_person", "present", "declarative", "yes") == ("I don't know it is raining.", "I")
+    assert utils.change_tense("John doesn't know it is raining.", "John", "know", "third_person", "present", "past", "declarative", "yes") == "John didn't know it was raining."

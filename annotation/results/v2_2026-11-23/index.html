@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Think/Know Annotation</title>
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #ffffff; --ink: #1d1c1a; --muted: #6b6963; --line: #e2e0da;
+    --accent: #2a78d6; --accent-soft: rgba(42, 120, 214, 0.12); --mark: rgba(237, 161, 0, 0.35); --child: #1baf7a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --card: #201f1c; --ink: #eceae4; --muted: #9c9a93; --line: #34332f;
+      --accent: #5b9be6; --accent-soft: rgba(91, 155, 230, 0.18); --mark: rgba(237, 161, 0, 0.4); --child: #3cc794;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-top: 14px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: 8px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+  .turn { display: grid; grid-template-columns: 130px 1fr; gap: 10px; padding: 3px 6px; border-radius: 6px; }
+  .turn .who { color: var(--muted); font-size: 13px; text-align: right; padding-top: 1px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .turn.child .who { color: var(--child); }
+  .turn.far { opacity: .55; }
+  .turn.target { background: var(--accent-soft); font-size: 17px; padding: 8px 6px; margin: 4px 0; }
+  .turn.target .who { font-weight: 600; }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 2px; font-weight: 600; }
+  .more { display: flex; gap: 8px; margin: 4px 0 4px 146px; }
+  button { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 7px; padding: 6px 12px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.small { font-size: 12px; padding: 2px 8px; color: var(--muted); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button:disabled { opacity: .45; cursor: default; }
+  .labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
+  .label { text-align: left; padding: 8px 10px; display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+  .label .key { color: var(--muted); font-family: ui-monospace, monospace; font-size: 13px; padding-top: 1px; }
+  .label .name { font-weight: 600; }
+  .label .ex { color: var(--muted); font-size: 12.5px; grid-column: 2; }
+  .label.on { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+  .group-head { display: flex; gap: 8px; align-items: baseline; margin: 0 0 8px; }
+  .group-head h2 { font-size: 15px; margin: 0; }
+  .group + .group { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+  textarea { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 6px 8px; min-height: 38px; resize: vertical; }
+  input[type=number] { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 5px 6px; width: 70px; }
+  input[type=text] { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 7px 10px; width: 220px; }
+  details summary { cursor: pointer; font-weight: 600; }
+  details li { margin: 4px 0; }
+  .spacer { flex: 1; }
+  .hidden { display: none; }
+  .past { max-height: 420px; overflow-y: auto; margin-top: 10px; border-top: 1px solid var(--line); }
+  .past-row { display: grid; grid-template-columns: 42px 48px 1fr 260px; gap: 8px; padding: 6px 4px; border-bottom: 1px solid var(--line); cursor: pointer; font-size: 14px; }
+  .past-row:hover { background: var(--accent-soft); }
+  .past-row.current { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+  .past-row .lab { font-weight: 600; text-align: right; }
+  select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 4px 8px; }
+  @media (max-width: 600px) { .past-row { grid-template-columns: 36px 1fr; } .past-row .lemma { display: none; } .past-row .lab { grid-column: 2; text-align: left; } }
+  @media (max-width: 600px) {
+    .turn { grid-template-columns: 1fr; gap: 0; }
+    .turn .who { text-align: left; }
+    .more { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>What does <em>think</em> / <em>know</em> take?</h1>
+      <div class="muted">For the highlighted verb in child-directed and child speech from CHILDES, label how its own clause is used and what it takes as a complement.</div>
+    </div>
+    <div class="muted" id="who"></div>
+  </header>
+
+  <section class="card" id="login">
+    <p>Enter a short annotator ID (e.g. your initials). Use the same ID every time so you can pick up where you left off.</p>
+    <div class="row">
+      <input type="text" id="name" placeholder="annotator ID" autocomplete="off">
+      <button class="primary" id="start">Start</button>
+    </div>
+  </section>
+
+  <div id="work" class="hidden">
+    <details class="card" id="guide">
+      <summary>Guidelines</summary>
+      <ul>
+        <li>Label the <b>highlighted</b> verb only. Transcripts have no punctuation; the end mark (. ? !) comes from the transcriber's utterance type. Every item needs <b>two</b> labels before you can save: a <b>matrix type</b> and an <b>embedded clause</b>.</li>
+        <li><b>Matrix type</b> is how the verb's own clause is used:
+          <ul>
+            <li><b>Declarative</b>: a plain statement (<i>I think it's raining</i>, <i>I don't know</i>, <i>let me think</i>).</li>
+            <li><b>Polar question</b>: the verb itself is asked about with a yes/no question (<i>do you think it's raining?</i>, <i>did you know that dogs bark?</i>, <i>do you know what this is?</i>, <i>you know where the salt is?</i>). A tag <i>you know?</i> is a <b>Parenthetical</b>, not a polar question, and a bare <i>you know</i> is not a polar question either.</li>
+            <li><b>Matrix wh-question</b>: a wh-word has been extracted out of the verb's complement, so it sits to the left of the verb (<i>what do you think [__ is in there]?</i>, <i>where do you think [it went __]?</i>, <i>how do you know [he did it __]?</i>, <i>what do you think?</i>). Use this whatever the verb, whether or not the extraction sounds natural.</li>
+            <li><b>Imperative</b>: a command (<i>think about it</i>, <i>think!</i>).</li>
+            <li><b>Parenthetical</b>: the verb comments on another clause in the same utterance rather than taking it as a complement (<i>it's broken I think</i>, <i>it's big you know</i>, <i>it's big, you know?</i>, <i>it's you know big</i>, <i>so I think</i>). Label the clause it comments on as the embedded clause, or <b>None</b> if there isn't one in the utterance (a lone <i>you know?</i>).</li>
+            <li><b>“You know what”</b>: the verb plus a bare wh-word that sets up what the speaker says next, as in <i>guess what</i> (<i>you know what? I saw a dog</i>, <i>know what?</i>, <i>I know who, it's my friend</i>). This includes <b>interrupted</b> utterances of the same form (<i>you know what +/</i>, <i>I know what +//</i>). The wh-word is part of the set-up, so the embedded clause is usually <b>None</b>.</li>
+            <li><b>Unclear</b>: garbled or unintelligible, or not a mental-state use.</li>
+          </ul></li>
+        <li><b>Embedded clause</b> is what the verb takes <b>to its right</b> in the same utterance (for a parenthetical, the clause it comments on):
+          <ul>
+            <li><b>None</b>: nothing follows (<i>I know!</i>, a lone <i>you know?</i>, <i>let me think</i>, a bare <i>I don't know</i> answering a question, <i>what do you think?</i>).</li>
+            <li><b>Declarative</b>: <i>I think [it's raining]</i>, <i>you know [that I love you]</i>, and the gapped clause of a matrix wh-question (<i>what do you think [__ is in there]?</i>).</li>
+            <li><b>Interrogative</b>: embedded questions: wh-clauses (<i>know [what that is]</i>), <i>if/whether</i> clauses, wh-phrases (<i>know [which one]</i>), wh-infinitives (<i>know [how to swim]</i>) and bare wh-words (<i>I don't know [why]</i>). A wh-word deeper inside a declarative (<i>think [you know what this is]</i>) does not make it interrogative.</li>
+            <li><b>“So”</b>: <i>so</i> standing in for a clause (<i>I think so</i>, <i>I don't think so</i>, <i>I know so</i>).</li>
+            <li><b>Infinitive</b>, <b>Noun phrase</b>, <b>Prepositional phrase</b>: <i>didn't think [to ask]</i>, <i>I know [her]</i>, <i>think [about it]</i>.</li>
+          </ul></li>
+        <li>Use the surrounding turns only to work out what the speaker meant (e.g. whether a bare “I don't know” is answering a question).</li>
+        <li>If the speaker restarts (<i>you think why do you think it's broken</i>), label the highlighted token by what it actually takes before the restart; for a token cut off with nothing after it, use embedded <b>None</b>.</li>
+        <li>Tick <b>unsure</b> whenever you hesitate, and leave a note if something is odd.</li>
+        <li><b>Old-scheme labels</b> (at the bottom) lists what you gave each item under the earlier single-label scheme. You won't be served those items again as new ones; updating them is optional: click a row to open the item and label it under the new scheme.</li>
+        <li>Keys: <b>1–7</b> pick the matrix type, <b>a s d f g h j k</b> pick the embedded clause, <b>u</b> toggles unsure, <b>Enter</b> saves and moves on, <b>←</b> / <b>→</b> step back and forward through your saved labels, <b>↩ Back to new items</b> returns to labelling new items from wherever you are, and typing a number in <b>go to #</b> then Enter opens that one. Open <b>My labels</b> to jump to any item you've done and change it.</li>
+      </ul>
+    </details>
+
+    <section class="card">
+      <div class="row" style="margin-top:0">
+        <span class="muted" id="meta"></span>
+        <span class="spacer"></span>
+        <span class="muted" id="count"></span>
+      </div>
+      <div class="bar"><div id="bar"></div></div>
+      <div style="margin-top:12px">
+        <div class="more"><button class="small" id="earlier">+ earlier turns</button></div>
+        <div id="dialogue"></div>
+        <div class="more"><button class="small" id="later">+ later turns</button></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="group">
+        <div class="group-head"><h2>Matrix type</h2><span class="muted">keys 1–7</span></div>
+        <div class="labels" id="matrixLabels"></div>
+      </div>
+      <div class="group">
+        <div class="group-head"><h2>Embedded clause</h2><span class="muted">keys a s d f g h j k</span></div>
+        <div class="labels" id="embeddedLabels"></div>
+      </div>
+      <div class="row">
+        <label><input type="checkbox" id="unsure"> unsure</label>
+        <span class="spacer"></span>
+        <label class="muted">go to # <input type="number" id="goto" min="1" placeholder="n" title="Open your saved label with this number"></label>
+        <button id="resume" class="hidden" title="Leave the saved or old-scheme item you're looking at and go back to labelling new items">↩ Back to new items</button>
+        <button id="back">← Back</button>
+        <button id="forward">Forward →</button>
+        <button class="primary" id="save" disabled>Save &amp; next ↵</button>
+      </div>
+      <div class="row"><textarea id="notes" placeholder="Notes (optional)"></textarea></div>
+    </section>
+
+    <details class="card" id="pastPanel">
+      <summary>My labels (<span id="pastCount">0</span>)</summary>
+      <div class="row">
+        <select id="pastFilter"><option value="">all matrix types</option></select>
+        <select id="pastFilterE"><option value="">all embedded clauses</option></select>
+        <label><input type="checkbox" id="pastUnsure"> only unsure</label>
+        <span class="spacer"></span>
+        <span class="muted">click a row to open and relabel it</span>
+      </div>
+      <div class="past" id="pastList"></div>
+    </details>
+
+    <details class="card" id="oldPanel">
+      <summary>Old-scheme labels (<span id="oldCount">0</span>)</summary>
+      <div class="row">
+        <select id="oldFilter"><option value="">all old labels</option></select>
+        <label><input type="checkbox" id="oldTodo"> only ones not yet relabelled</label>
+        <span class="spacer"></span>
+        <span class="muted">read-only · click a row to open the item and label it under the new scheme</span>
+      </div>
+      <div class="past" id="oldList"></div>
+    </details>
+  </div>
+
+  <section class="card hidden" id="done">
+    <p><b>All done — thank you!</b> Every item available to you has been labelled.</p>
+    <button id="review">← Review my labels</button>
+  </section>
+</main>
+
+<script>
+const MATRIX = [
+  ["declarative", "Declarative", "I think it's raining · I don't know · let me think"],
+  ["polar_question", "Polar question", "do you think it's raining? · do you know what this is? · you know where the salt is?"],
+  ["matrix_wh_question", "Matrix wh-question", "what do you think [__ is in there]? · how do you know [he did it __]?"],
+  ["imperative", "Imperative", "think about it · think!"],
+  ["parenthetical", "Parenthetical", "it's broken I think · it's big, you know? · it's you know big"],
+  ["you_know_what", "“You know what”", "you know what? I saw a dog · I know who, it's my friend · you know what +/"],
+  ["unclear", "Unclear / can't tell", "garbled, unintelligible, or not a mental-state use"],
+];
+const EMBEDDED = [
+  ["none", "None", "I know! · a lone you know? · let me think · what do you think?"],
+  ["declarative", "Declarative clause", "I think [it's raining] · you know [that I love you]"],
+  ["interrogative", "Interrogative clause", "know [what that is] · [if it's done] · [which one] · [how to swim] · don't know [why]"],
+  ["so", "“So”", "I think [so] · I don't think [so] · I know [so]"],
+  ["infinitival", "Infinitive", "didn't think [to ask] · would know [to look there]"],
+  ["NP", "Noun phrase", "I know [her] · you know [the song]"],
+  ["PP", "Prepositional phrase", "think [about it] · know [about trains]"],
+  ["unclear", "Unclear / can't tell", "garbled or cut off so you can't tell"],
+];
+const MKEYS = ["1", "2", "3", "4", "5", "6", "7"];
+const EKEYS = ["a", "s", "d", "f", "g", "h", "j", "k"];
+const END = { question: "?", declarative: ".", imperative_emphatic: "!", "trail off": "…", "trail off question": "…?", interruption: " +/", "interruption question": " +/?", "self interruption": " +//", "self interruption question": " +//?" };
+
+const $ = (id) => document.getElementById(id);
+// history: this annotator's saved labels in order (from the server); pos: index into it of the
+// item on screen, or null for a new item
+let oldHistory = [];
+let browsing = false; // looking at a saved or old-scheme item rather than the next new one
+const OLD_NAMES = { declarative: "Declarative", interrogative: "Interrogative", infinitival: "Infinitive", NP: "Noun phrase", PP: "Prepositional phrase", ellipsis: "Ellipsis", factive_island: "Matrix wh-question", parenthetical: "Parenthetical", unclear: "Unclear" };
+let annotator = "", item = null, matrix = null, embedded = null, shownAt = 0, history = [], pos = null, before = 4, after = 2;
+const MNAMES = Object.fromEntries(MATRIX.map(([v, name]) => [v, name]));
+const ENAMES = Object.fromEntries(EMBEDDED.map(([v, name]) => [v, name]));
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+
+async function api(path, body) {
+  const res = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  if (!res.ok) throw new Error((await res.json()).error || res.statusText);
+  return res.json();
+}
+
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function line(speaker, html, cls) {
+  const child = /child/i.test(speaker) ? " child" : "";
+  return `<div class="turn ${cls}${child}"><div class="who" title="${esc(speaker)}">${esc(speaker.replace(/_/g, " "))}</div><div>${html}</div></div>`;
+}
+
+function render() {
+  const turns = item.context;
+  const earlier = turns.filter((t) => t.offset < 0 && -t.offset <= before);
+  const later = turns.filter((t) => t.offset > 0 && t.offset <= after);
+  const gloss = (t) => (t.gloss ? esc(t.gloss) + (END[t.type] || "") : `<span class="muted">(no words transcribed)</span>`);
+  const far = (t) => (Math.abs(t.offset) > 2 ? "far" : "");
+  const words = item.words.map((w, i) => (i === item.target ? `<mark>${esc(w)}</mark>` : esc(w))).join(" ") + (END[item.type] || "");
+  $("dialogue").innerHTML = [
+    ...earlier.map((t) => line(t.speaker, gloss(t), far(t))),
+    line(item.speaker || "?", words, "target"),
+    ...later.map((t) => line(t.speaker, gloss(t), far(t))),
+  ].join("");
+  $("earlier").disabled = !turns.some((t) => t.offset < 0 && -t.offset > before);
+  $("later").disabled = !turns.some((t) => t.offset > after);
+}
+
+function show(data) {
+  const p = data.progress;
+  $("count").textContent = `${p.done} labelled${p.oldOnly ? ` (+${p.oldOnly} old-scheme only)` : ""} · reliability set ${p.doneOverlap}/${p.totalOverlap}`;
+  $("bar").style.width = `${Math.min(100, (100 * p.doneOverlap) / p.totalOverlap)}%`;
+  if (!data.item) { $("work").classList.add("hidden"); $("done").classList.remove("hidden"); return; }
+  $("done").classList.add("hidden"); $("work").classList.remove("hidden");
+  item = data.item; before = 4; after = 2;
+  const prev = item.previous;
+  matrix = prev ? prev.matrix || null : null;
+  embedded = prev ? prev.embedded || null : null;
+  $("unsure").checked = prev ? prev.unsure : false;
+  $("notes").value = prev ? prev.notes : "";
+  $("meta").textContent = [item.lemma, item.age_years != null ? `child age ${item.age_years}y` : null, pos !== null ? `saved label ${pos + 1} of ${history.length}` : null].filter(Boolean).join(" · ");
+  $("back").disabled = history.length === 0 || pos === 0;
+  $("forward").disabled = pos === null;
+  $("resume").classList.toggle("hidden", !browsing);
+  $("goto").max = history.length;
+  $("goto").value = pos === null ? "" : pos + 1;
+  $("save").textContent = pos === null ? "Save & next ↵" : "Save changes ↵";
+  render(); paintLabels(); paintPast(); paintOld(); shownAt = Date.now();
+  window.scrollTo({ top: 0 });
+}
+
+function buttons(defs, keys, on) {
+  return defs.map(([v, name, ex], i) =>
+    `<button class="label${on === v ? " on" : ""}" data-v="${v}"><span class="key">${keys[i]}</span><span class="name">${name}</span><span class="ex">${esc(ex)}</span></button>`).join("");
+}
+
+function paintLabels() {
+  $("matrixLabels").innerHTML = buttons(MATRIX, MKEYS, matrix);
+  $("embeddedLabels").innerHTML = buttons(EMBEDDED, EKEYS, embedded);
+  $("save").disabled = !(matrix && embedded);
+  $("save").title = matrix && embedded ? "" : "Pick a matrix type and an embedded clause";
+  if (pos !== null) $("save").textContent = "Save changes ↵";
+}
+
+const who = () => `annotator=${encodeURIComponent(annotator)}`;
+
+async function loadHistory() {
+  history = (await api(`/api/history?${who()}`)).history;
+  $("pastCount").textContent = history.length;
+}
+
+function snippet(h) {
+  return h.words.map((w, i) => (i === h.target ? `<mark>${esc(w)}</mark>` : esc(w))).join(" ");
+}
+
+async function loadOld() {
+  oldHistory = (await api(`/api/history_v1?${who()}`)).history;
+  $("oldCount").textContent = oldHistory.length;
+  $("oldPanel").classList.toggle("hidden", oldHistory.length === 0);
+  const used = [...new Set(oldHistory.map((h) => h.label))];
+  $("oldFilter").innerHTML = `<option value="">all old labels</option>` + used.map((v) => `<option value="${v}">${esc(OLD_NAMES[v] || v)}</option>`).join("");
+}
+
+function paintOld() {
+  if (!$("oldPanel").open) return;
+  const want = $("oldFilter").value, todo = $("oldTodo").checked;
+  const redone = new Map(history.map((h) => [h.item, h]));
+  const rows = oldHistory.filter((h) => (!want || h.label === want) && (!todo || !redone.has(h.item)));
+  $("oldList").innerHTML = rows.map((h, n) => {
+    const now = redone.get(h.item);
+    return `<div class="past-row${item && item.item === h.item ? " current" : ""}" data-item="${esc(h.item)}"><span class="muted">${n + 1}</span><span class="muted lemma">${h.lemma}</span>` +
+      `<span>${snippet(h)}${h.notes ? ` <span class="muted">“${esc(h.notes)}”</span>` : ""}</span><span class="lab">${esc(OLD_NAMES[h.label] || h.label)}${h.polar ? " · polar" : ""}${h.unsure ? " · unsure" : ""}` +
+      `<br><span class="muted" style="font-weight:400">${now ? `now: ${esc(MNAMES[now.matrix] || now.matrix)} + ${esc(ENAMES[now.embedded] || now.embedded)}` : "not relabelled yet"}</span></span></div>`;
+  }).join("") || `<p class="muted">Nothing here.</p>`;
+}
+
+async function openItem(id) {
+  const i = history.findIndex((h) => h.item === id);
+  if (i >= 0) return openSaved(i);
+  pos = null; browsing = true;
+  show(await api(`/api/item?${who()}&item=${encodeURIComponent(id)}`));
+}
+
+function paintPast() {
+  if (!$("pastPanel").open) return;
+  const wantM = $("pastFilter").value, wantE = $("pastFilterE").value, unsureOnly = $("pastUnsure").checked;
+  const rows = history.map((h, i) => [h, i]).filter(([h]) => (!wantM || h.matrix === wantM) && (!wantE || h.embedded === wantE) && (!unsureOnly || h.unsure));
+  $("pastList").innerHTML = rows.reverse().map(([h, i]) =>
+    `<div class="past-row${i === pos ? " current" : ""}" data-i="${i}"><span class="muted">${i + 1}</span><span class="muted lemma">${h.lemma}</span>` +
+    `<span>${snippet(h)}</span><span class="lab">${esc(MNAMES[h.matrix] || h.matrix)} + ${esc(ENAMES[h.embedded] || h.embedded)}${h.unsure ? " · unsure" : ""}</span></div>`).join("")
+    || `<p class="muted">Nothing here yet.</p>`;
+}
+
+async function next() { pos = null; browsing = false; show(await api(`/api/next?${who()}`)); }
+
+async function openSaved(i) {
+  pos = i; browsing = true;
+  show(await api(`/api/item?${who()}&item=${encodeURIComponent(history[i].item)}`));
+}
+
+async function save() {
+  if (!matrix || !embedded || !item) return;
+  $("save").disabled = true;
+  try {
+    await api("/api/annotate", { annotator, item: item.item, matrix, embedded, unsure: $("unsure").checked, notes: $("notes").value, ms: Date.now() - shownAt });
+    await loadHistory();
+    await forward();
+  } catch (e) { alert("Could not save: " + e.message); $("save").disabled = false; }
+}
+
+async function back() {
+  if (!history.length || pos === 0) return;
+  await openSaved(pos === null ? history.length - 1 : pos - 1);
+}
+
+// from a saved label to the one after it, or past the last one to a new item
+async function forward() {
+  if (pos !== null && pos < history.length - 1) await openSaved(pos + 1);
+  else await next();
+}
+
+async function start() {
+  annotator = $("name").value.trim().toLowerCase().replace(/[^a-z0-9_.-]/g, "");
+  if (!annotator) return;
+  store("annotator", annotator);
+  $("login").classList.add("hidden");
+  $("who").innerHTML = `annotator <b>${esc(annotator)}</b> · <a href="#" id="switch">switch</a>`;
+  $("switch").onclick = (e) => { e.preventDefault(); store("annotator", ""); location.reload(); };
+  if (!recall("seenGuide")) { $("guide").open = true; store("seenGuide", "1"); }
+  await loadHistory();
+  await loadOld();
+  await next();
+}
+
+$("matrixLabels").onclick = (e) => { const b = e.target.closest(".label"); if (b) { matrix = b.dataset.v; paintLabels(); } };
+$("embeddedLabels").onclick = (e) => { const b = e.target.closest(".label"); if (b) { embedded = b.dataset.v; paintLabels(); } };
+$("save").onclick = save;
+$("back").onclick = back;
+$("resume").onclick = next;
+$("forward").onclick = forward;
+$("goto").onkeydown = (e) => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  const n = Number($("goto").value);
+  if (Number.isInteger(n) && n >= 1 && n <= history.length) openSaved(n - 1);
+  else alert(history.length ? `Pick a number from 1 to ${history.length}.` : "No saved labels yet.");
+};
+$("review").onclick = back;
+$("pastFilter").innerHTML += MATRIX.map(([v, name]) => `<option value="${v}">${esc(name)}</option>`).join("");
+$("pastFilterE").innerHTML += EMBEDDED.map(([v, name]) => `<option value="${v}">${esc(name)}</option>`).join("");
+$("pastFilterE").onchange = paintPast;
+$("oldPanel").ontoggle = paintOld;
+$("oldFilter").onchange = paintOld;
+$("oldTodo").onchange = paintOld;
+$("oldList").onclick = (e) => { const r = e.target.closest(".past-row"); if (r) openItem(r.dataset.item); };
+$("pastPanel").ontoggle = paintPast;
+$("pastFilter").onchange = paintPast;
+$("pastUnsure").onchange = paintPast;
+$("pastList").onclick = (e) => { const r = e.target.closest(".past-row"); if (r) openSaved(Number(r.dataset.i)); };
+$("earlier").onclick = () => { before += 3; render(); };
+$("later").onclick = () => { after += 3; render(); };
+$("start").onclick = start;
+$("name").onkeydown = (e) => { if (e.key === "Enter") start(); };
+$("name").value = new URLSearchParams(location.search).get("annotator") || recall("annotator");
+if ($("name").value) start();
+
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT" && e.target.type !== "checkbox") return;
+  if (!item || $("work").classList.contains("hidden") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.tagName === "TEXTAREA") { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); save(); } return; }
+  const m = MKEYS.indexOf(e.key), k = EKEYS.indexOf(e.key);
+  if (m >= 0) { matrix = MATRIX[m][0]; paintLabels(); }
+  else if (k >= 0) { embedded = EMBEDDED[k][0]; paintLabels(); }
+  else if (e.key === "u") $("unsure").checked = !$("unsure").checked;
+  else if (e.key === "Enter") { e.preventDefault(); save(); }
+  else if (e.key === "ArrowLeft") back();
+  else if (e.key === "ArrowRight" && pos !== null) forward();
+});
+</script>
+</body>
+</html>

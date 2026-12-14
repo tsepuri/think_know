@@ -14,3 +14,4 @@ eval_summary-*.json
 *npy
 cache/
 SKILLS.md
+annotation/data/annotations.jsonl

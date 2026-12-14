@@ -6,6 +6,7 @@ app = marimo.App(width="medium")
 
 @app.cell
 def _():
+    import json
     import re
     import sys
 
@@ -22,7 +23,7 @@ def _():
     import utils
     from scripts import childes as ch
 
-    return ROOT, ch, mo, np, nx, pd, plt, profanity, re, spacy, utils
+    return ROOT, ch, json, mo, np, pd, plt, profanity, re, spacy, utils
 
 
 @app.cell
@@ -44,9 +45,8 @@ def _(ROOT, ch, spacy):
     THRESHOLD = 10
     utterances = ch.load_utterances(CACHE)
     token_tags = ch.load_token_tags(CACHE)
-    nlp = spacy.load("en_core_web_md", exclude=["ner"])
     vectors = spacy.load("en_core_web_lg", exclude=["tok2vec", "tagger", "parser", "attribute_ruler", "lemmatizer", "ner", "senter"])
-    return CACHE, THRESHOLD, nlp, token_tags, utterances, vectors
+    return CACHE, THRESHOLD, token_tags, utterances, vectors
 
 
 @app.cell
@@ -270,186 +270,33 @@ def _(mo):
     `polar` marks a verb heading a yes/no question: an auxiliary before its subject and no
     matrix wh-word (*do you know where it is?*; not *you know what?*, which has no inversion).
 
-    Cross-check: spaCy (`en_core_web_md`) runs the same rules on its own parse of each
-    utterance (parsed once, cached as a DocBin). CHILDES glosses have no punctuation, so its
-    input ends in `?` for question-type utterances and `.` otherwise, and `i` is capitalized.
-    Its known-answer check uses the benchmark's think/know single sentences, which carry
-    `embedded_type` labels with the same names and have no CHILDES parse. Benchmark `none`
-    includes parentheticals, which the rules split into `left_clause` by design.
+    Labels: for think/know, a 2-of-3 vote of %gra, CAIT (a RoBERTa-large biaffine parser trained on
+    UD_English-CHILDES, `scripts/cait_parse.py`) and Qwen on declarative / interrogative / other, with
+    CAIT's label where there is no majority (`ch.majority_verbs`); other mental verbs keep %gra's
+    labels. How the parsers compare with each other, with gold trees and with the hand annotations,
+    the post hoc fixes, and why this pipeline was chosen are in `notebooks/childes_parsers.py`.
     """)
     return
 
 
 @app.cell
-def _(ROOT, ch, nlp, pd, utils):
-    _s = pd.read_csv(ROOT / "benchmark" / "data" / "sentences_with_variants.csv")
-    _s = _s[_s.matrix_verb.isin(["think", "know"]) & (_s.paradigm == "single_sentence")].drop_duplicates("sentence")
-    _texts = [
-        ch.parser_input(utils.normative_to_childes_formatting(x).rstrip(" .?"), "question" if x.endswith("?") else "declarative")
-        for x in _s.sentence
-    ]
-    _verbs, _ = ch.classify_texts(_texts, nlp)
-    _verbs = _verbs[_verbs.lemma.isin(["think", "know"])]
-    _pred = _verbs.drop_duplicates("text_index").set_index("text_index").category.reindex(range(len(_s))).fillna("no verb found")
-    benchmark_check = pd.crosstab(_s.embedded_type.rename("benchmark label").to_numpy(), _pred.rename("classifier").to_numpy())
-    benchmark_check.index.name, benchmark_check.columns.name = "benchmark label", "classifier"
-    benchmark_check
-    return
-
-
-@app.cell
-def _(CACHE, ch, nlp, utterances):
+def _(CACHE, ch, pd, utterances):
+    # the post hoc pipeline (post_hoc=True, the default): retraced words dropped, discourse know
+    # what/who, uninverted polar questions; it is compared with the original pipeline in notebooks/childes_parsers.py
     target_tokens = ch.load_target_tokens(CACHE)
-    verbs = ch.classify_gra_utterances(target_tokens, utterances)
-    verbs = verbs.assign(speaker=verbs.speaker_role.eq("Target_Child").map({True: "target child", False: "other speakers"}))
-    think_know = verbs[verbs.lemma.isin(["think", "know"])]
-    spacy_verbs = ch.classify_utterances(utterances, nlp, CACHE / "childes_mental_verb_docs.spacy")
-    return spacy_verbs, target_tokens, think_know, verbs
-
-
-@app.cell
-def _(mo):
-    mo.md(r"""
-    ### Accuracy against gold trees
-
-    [UD_English-CHILDES](https://github.com/UniversalDependencies/UD_English-CHILDES) has hand-checked
-    UD trees for ~48k CHILDES utterances (copied from the
-    [CAIT toolkit](https://github.com/fpadovani/CAIT-Toolkit) repo into `cache/ud_english_childes/`,
-    with CAIT's own predictions on the test split). The reference label is the rules applied to the
-    gold tree, so this measures parse errors, not rule errors. %gra and spaCy are matched to gold
-    sentences by corpus and gloss and scored on all three splits. CAIT (a RoBERTa-large biaffine
-    parser trained on the train split) is scored on test only, against %gra on the same sentences.
-    """)
-    return
-
-
-@app.cell
-def _(CACHE, ch, pd, spacy_verbs, utterances, verbs):
-    _dir = CACHE / "ud_english_childes"
-    _splits = {s: ch.read_conllu(_dir / f"en_childes-ud-{s}.conllu") for s in ("train", "dev", "test")}
-    _cait = ch.classify_conllu(ch.read_conllu(_dir / "supar_childes_roberta_test.conllu"), _splits["test"])
-
-
-    def _childes_db(classified, sentences):
-        # classified childes-db verbs, keyed like classify_conllu rows of `sentences`
-        ids = ch.gold_utterance_ids(sentences, utterances).rename("id").reset_index()
-        return classified.assign(k=classified.groupby(["id", "lemma"]).cumcount()).merge(ids, on="id")
-
-
-    _all = [s for split in _splits.values() for s in split]
-    _rows = {}
-    for _scope, _lemmas in [("think+know", ["think", "know"]), ("all verbs", list(ch.TARGET_FORMS))]:
-        _keep = lambda d: d[d.lemma.isin(_lemmas)]
-        _gold_all, _gold_test = _keep(ch.classify_conllu(_all)), _keep(ch.classify_conllu(_splits["test"]))
-        _rows[("all splits", "%gra", _scope)] = ch.gold_accuracy(_gold_all, _childes_db(verbs, _all))
-        _rows[("all splits", "spaCy md", _scope)] = ch.gold_accuracy(_gold_all, _childes_db(spacy_verbs, _all))
-        _rows[("test", "%gra", _scope)] = ch.gold_accuracy(_gold_test, _childes_db(verbs, _splits["test"]))
-        _rows[("test", "CAIT", _scope)] = ch.gold_accuracy(_gold_test, _cait)
-    pd.DataFrame(_rows).T.rename_axis(["gold", "parse", "verbs"]).astype({"n": int, "n_clausal": int}).round(3)
-    return
-
-
-@app.cell
-def _(mo):
-    mo.md(r"""
-    ### %gra vs. spaCy
-
-    Matching each utterance's $k$-th token of each verb across the two parses. Agreement is reported
-    over all matched tokens, over those that either parse calls declarative or interrogative, and
-    over those both do; the crosstab (think and know; rows %gra, columns spaCy) covers the middle set.
-    """)
-    return
-
-
-@app.cell
-def _(pd, spacy_verbs, verbs):
-    _k = lambda v: v.assign(k=v.groupby(["id", "lemma"]).cumcount())
-    matched = _k(verbs).merge(_k(spacy_verbs)[["id", "lemma", "k", "category", "detail"]], on=["id", "lemma", "k"], suffixes=("_gra", "_spacy"))
-    _clausal = ["declarative", "interrogative"]
-    _either = matched.category_gra.isin(_clausal) | matched.category_spacy.isin(_clausal)
-    _both = matched.category_gra.isin(_clausal) & matched.category_spacy.isin(_clausal)
-    _agree = matched.category_gra == matched.category_spacy
-    _tk = matched.lemma.isin(["think", "know"])
-    print(f"{len(matched):,} matched verb tokens; categories agree on {_agree.mean():.1%}")
-    print(f"either parse clausal: {_either.sum():,} tokens, agree on {_agree[_either].mean():.1%}")
-    print(f"both parses clausal: {_both.sum():,} tokens, agree on {_agree[_both].mean():.1%}")
-    _x = matched[_either & _tk]
-    pd.crosstab([_x.lemma, _x.category_gra.rename("%gra")], _x.category_spacy.rename("spaCy"))
-    return (matched,)
-
-
-@app.cell
-def _(ch, matched, utterances):
-    # think/know tokens where either parse says declarative or interrogative and the two disagree,
-    # up to 10 per (%gra category, spaCy category) pair
-    _clausal = ["declarative", "interrogative"]
-    disagreements = matched[
-        matched.lemma.isin(["think", "know"])
-        & (matched.category_gra != matched.category_spacy)
-        & (matched.category_gra.isin(_clausal) | matched.category_spacy.isin(_clausal))
-    ]
-    _sample = disagreements.sample(frac=1, random_state=0).groupby(["lemma", "category_gra", "category_spacy"]).head(10)
-    ch.with_context(_sample, utterances).sort_values(["lemma", "category_gra", "category_spacy"])[
-        ["id", "lemma", "category_gra", "detail_gra", "category_spacy", "detail_spacy", "context"]
-    ]
-    return (disagreements,)
-
-
-@app.cell
-def _(ch, mo, nlp, nx, pd, plt, spacy_verbs, target_tokens, utterances, verbs):
-    def _draw(ax, words, title):
-        """Dependency tree of (index, word, head index or None, relation) tuples: x by word order,
-        y by depth, mental verbs in orange."""
-        ax.set_title(title, fontsize=10)
-        ax.axis("off")
-        if not words:
-            ax.text(0.5, 0.5, "no parse", ha="center", va="center", color="#8a8984", transform=ax.transAxes)
-            return
-        graph = nx.DiGraph()
-        graph.add_nodes_from(i for i, *_ in words)
-        graph.add_edges_from((h, i, {"rel": r}) for i, _, h, r in words if h is not None)
-        order = {i: n for n, (i, *_) in enumerate(sorted(words))}
-        depth = {i: len(nx.ancestors(graph, i)) for i in graph}
-        pos = {i: (order[i], -depth[i]) for i in graph}
-        lemmas = {f for fs in ch.TARGET_FORMS.values() for f in fs}
-        colors = ["#eb6834" if w in lemmas else "#cde2fb" for _, w, *_ in sorted(words)]
-        nx.draw_networkx_nodes(graph, pos, nodelist=[i for i, *_ in sorted(words)], node_color=colors, node_size=500, ax=ax)
-        nx.draw_networkx_labels(graph, pos, labels={i: w for i, w, *_ in words}, font_size=8, ax=ax)
-        nx.draw_networkx_edges(graph, pos, arrows=True, arrowsize=10, node_size=500, edge_color="#8a8984", ax=ax)
-        nx.draw_networkx_edge_labels(graph, pos, edge_labels=nx.get_edge_attributes(graph, "rel"), font_size=7, font_color="#52514e", ax=ax)
-
-
-    def compare_parses(utterance_id):
-        """%gra and spaCy trees of one utterance side by side, with each parse's classification of its mental verbs."""
-        rows = target_tokens[(target_tokens.utterance_id == utterance_id) & target_tokens.gra_index.notna()]
-        gra = [(t.i, t.lower_, t.head.i if t.head is not None else None, t.dep_) for t in ch.gra_tree(rows).values()]
-        gloss, kind = utterances.loc[utterances.id == utterance_id, ["gloss", "type"]].iloc[0]
-        doc = nlp(ch.parser_input(gloss, kind))
-        spacy_words = [(t.i, t.lower_, None if t.head == t else t.head.i, t.dep_) for t in doc if not t.is_punct]
-        fig, (left, right) = plt.subplots(1, 2, figsize=(16, 4.5))
-        _draw(left, gra, "%gra")
-        _draw(right, spacy_words, "spaCy")
-        fig.tight_layout()
-        classified = pd.concat({"%gra": verbs[verbs.id == utterance_id], "spaCy": spacy_verbs[spacy_verbs.id == utterance_id]}, names=["parse"])
-        return mo.vstack([mo.md(f"**{gloss}** ({kind})"), fig, classified[["lemma", "form", "category", "detail", "polar"]]])
-
-    return (compare_parses,)
-
-
-@app.cell
-def _(disagreements, mo):
-    utterance_picker = mo.ui.dropdown(
-        options={f"{r.id}: {r.text}"[:120]: r.id for r in disagreements.drop_duplicates("id").head(300).itertuples()},
-        label="disagreement to inspect",
-    )
-    utterance_picker
-    return (utterance_picker,)
-
-
-@app.cell
-def _(compare_parses, utterance_picker):
-    compare_parses(utterance_picker.value) if utterance_picker.value else None
-    return
+    _speaker = lambda v: v.assign(speaker=v.speaker_role.eq("Target_Child").map({True: "target child", False: "other speakers"}))
+    gra_verbs = _speaker(ch.classify_gra_utterances(target_tokens, utterances))
+    gra_think_know = gra_verbs[gra_verbs.lemma.isin(["think", "know"])]
+    cait_parses = pd.read_parquet(CACHE / "childes_mental_verb_cait.parquet")
+    # other spellings %mor tags as the verb (fink, knowed, thinked) count for CAIT too, in their own utterances
+    cait_verbs = ch.classify_cait(cait_parses, utterances, variants=ch.variant_targets(gra_verbs))
+    qwen_labels = ch.load_qwen_labels(CACHE)
+    # think/know labels used from here on: a 2-of-3 vote of %gra, CAIT and Qwen on the clausal decision,
+    # CAIT's label with no majority (ch.majority_verbs; see "Labels for the ablation" in notebooks/childes_parsers.py). Other
+    # mental verbs keep %gra's labels. gra_verbs / gra_think_know and cait_verbs are the parsers alone.
+    think_know = ch.majority_verbs(gra_verbs, cait_verbs, qwen_labels)
+    verbs = pd.concat([gra_verbs[~gra_verbs.lemma.isin(["think", "know"])], think_know], ignore_index=True)
+    return think_know, verbs
 
 
 @app.cell
@@ -761,6 +608,453 @@ def _(
 
 @app.cell
 def _(mo):
+    mo.md(r"""
+    **Matched removal.** Remove the same number $n$ of think + declarative and know + interrogative uses,
+    and track each verb's interrogative share of its clausal complements, $I / (D + I)$. $n$ runs up to
+    know's $I_k$, the smaller of the two counts.
+    """)
+    return
+
+
+@app.cell
+def _(category_counts, np, pd):
+    _know, _think = category_counts.loc["know"], category_counts.loc["think"]
+    _n = np.linspace(0, min(_know.interrogative, _think.declarative), 41)
+    matched_removal = pd.DataFrame({
+        "n_removed": _n,
+        "fraction_of_know_interrog": _n / _know.interrogative,
+        "fraction_of_think_decl": _n / _think.declarative,
+        "know_p_interrog": (_know.interrogative - _n) / (_know.declarative + _know.interrogative - _n),
+        "think_p_interrog": _think.interrogative / (_think.declarative - _n + _think.interrogative),
+    })
+    matched_removal
+    return (matched_removal,)
+
+
+@app.cell
+def _(CACHE, category_counts, matched_removal, plt, utils):
+    _blue, _orange = "#2a78d6", "#eb6834"
+    _fig, (_by_n, _by_frac) = plt.subplots(1, 2, figsize=(10, 3.8), sharey=True)
+    for _ax, _x, _xlabel in [
+        (_by_n, matched_removal.n_removed, "uses removed from each (n)"),
+        (_by_frac, matched_removal.fraction_of_know_interrog, "fraction of know + interrogative uses removed"),
+    ]:
+        _ax.plot(_x, matched_removal.know_p_interrog, color=_blue, lw=2, label="know (interrogatives removed)")
+        _ax.plot(_x, matched_removal.think_p_interrog, color=_orange, lw=2, label="think (declaratives removed)")
+        _ax.set(xlabel=_xlabel, ylim=(0, 1))
+        _ax.spines[["top", "right"]].set_visible(False)
+    _by_n.xaxis.set_major_formatter(lambda v, _: f"{v:,.0f}")
+    _by_n.set_ylabel("interrogative share of clausal complements")
+    _by_n.legend(frameon=False, fontsize=8)
+    _top = _by_frac.secondary_xaxis("top", functions=(
+        lambda f: f * category_counts.loc["know", "interrogative"] / category_counts.loc["think", "declarative"],
+        lambda g: g * category_counts.loc["think", "declarative"] / category_counts.loc["know", "interrogative"],
+    ))
+    _top.set_xlabel("fraction of think + declarative uses removed", fontsize=9)
+    _fig.suptitle("matched removal of think + declarative and know + interrogative", fontsize=10)
+    _fig.tight_layout()
+    utils.save_figure(_fig, str(CACHE / "figures" / "childes_matched_removal.png"))
+    return
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    ## Ablation planning
+
+    How many uses each planned manipulation changes, on the CHILDES think/know counts above (all
+    speakers, post hoc pipeline). $D$, $I$, $N$ are a verb's declarative, interrogative and total
+    counts; the interrogative share is $I / (D + I)$.
+
+    1. **Remove** $n_1 = I_k - D_k$ know + interrogative uses (know's share falls to 50%) and the same
+       number of think + declarative uses, so the two verbs stay equally frequent.
+       *Control:* remove $n_1$ random know uses and $n_1$ random think uses.
+    2. **Relabel** $n_2$ think + declarative uses as interrogative, until think's share equals know's:
+       $n_2 = p_k (D_t + I_t) - I_t$.
+    3. **Relabel** $n_3$ know + interrogative uses as declarative, until know's share equals think's:
+       $n_3 = I_k - p_t (D_k + I_k)$.
+
+    **2 and 3 in parallel** (bottom left): relabel $n_t$ think declaratives and $n_k$ know
+    interrogatives so both verbs meet at a common share $p$: $n_t = p\,(D_t + I_t) - I_t$,
+    $n_k = I_k - p\,(D_k + I_k)$ (`ch.parallel_relabelling`). Every $p$ between the two observed
+    shares is an option; the ends are options 3 and 2. Two are marked: both at 50%, and the same
+    number for each verb (`ch.parallel_relabelling_even`, about 29%).
+
+    **Datasets.** `scripts/ablate_augment_dataset.py` writes each of these as an edited copy of the
+    utterances (`cache/ablations/`), from the majority labels by default (`--parser gra` or `--parser cait` for one parser alone):
+    `--mode remove` (option 1), `--mode relabel50`, `--mode relabel_even`, and `--mode
+    relabel_grammatical`, the lowest common share reachable with grammatical know edits only
+    (every such know interrogative, about 59%; green, bottom left). A declarative becomes
+    interrogative by replacing *that* with *whether* or inserting *whether* before the clause; an
+    interrogative becomes declarative by replacing its wh-word or *if/whether* with *that*.
+    Grammatical swaps (*I don't know if he's here* → *that he's here*, adverbial *where/when/why/how*)
+    are used first, then the rest, which lose an argument (*I know what you did* → *I know that you
+    did*); `--any-opener` picks interrogatives at random instead. *Controls*: `--control` removes
+    random know and think uses (option 1), or relabels the same numbers of declaratives and
+    interrogatives chosen at random from both verbs (options 2 + 3).
+
+    Relabelling can match the interrogative *share of clausal complements*, but not each category's
+    share of *all* uses: think takes a clausal complement in a larger share of its uses than know
+    does, and relabelling leaves that share unchanged (bottom right).
+    """)
+    return
+
+
+@app.cell
+def _(category_counts, ch):
+    ablation_plan = ch.ablation_options(category_counts)
+    ablation_plan.style.format({
+        **{c: "{:,.0f}" for c in ["uses_changed", "know_total", "think_total"]},
+        **{c: "{:.1%}" for c in ablation_plan.columns if c not in ("uses_changed", "know_total", "think_total")},
+    }, na_rep="")
+    return (ablation_plan,)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    **Why removal alone can't make the two verbs alike.** For both verbs to reach a common
+    interrogative share $p$, know must lose $I_k - D_k\,p/(1-p)$ interrogatives and think
+    $D_t - I_t\,(1-p)/p$ declaratives. $p$ must lie between think's share and know's, and the total
+    removed is smallest at either end, i.e. by ablating one verb alone (*Removing from both verbs at
+    once*, right). Either end means
+    deleting almost all of one category: nearly every know + interrogative use, or nearly every
+    think + declarative use. Option 1 stops at know at 50%, where think's share has barely moved.
+    """)
+    return
+
+
+@app.cell
+def _(
+    CACHE,
+    ablation_plan,
+    ablation_summaries,
+    category_counts,
+    ch,
+    json,
+    matched_removal,
+    np,
+    plt,
+    utils,
+):
+    _blue, _orange, _muted = "#2a78d6", "#eb6834", "#52514e"
+    _know, _think = category_counts.loc["know"], category_counts.loc["think"]
+    _share = lambda v: v.interrogative / (v.declarative + v.interrogative)
+    _p_k, _p_t = _share(_know), _share(_think)
+    _plan = ablation_plan
+    _n1, _n2, _n3 = _plan.uses_changed.iloc[1:4]
+    _comma = lambda v, _: f"{v:,.0f}"
+    _fig, ((_opt1, _relabel), (_parallel, _shares)) = plt.subplots(2, 2, figsize=(11, 8))
+
+    # option 1: matched removal (the sweep above), up to and past n1
+    _opt1.plot(matched_removal.n_removed, matched_removal.know_p_interrog, color=_blue, lw=2, label="know, interrogatives removed")
+    _opt1.plot(matched_removal.n_removed, matched_removal.think_p_interrog, color=_orange, lw=2, label="think, declaratives removed")
+    _opt1.axvline(_n1, color=_muted, lw=1, ls=":")
+    for _v, _c in ((_plan.know_p_interrog.iloc[1], _blue), (_plan.think_p_interrog.iloc[1], _orange)):
+        _opt1.plot(_n1, _v, "o", color=_c, ms=5)
+        _opt1.annotate(f"{_v:.1%}", (_n1, _v), xytext=(-8, 6), textcoords="offset points", ha="right", color=_c, fontsize=8)
+    _opt1.annotate(f"option 1: n = {_n1:,.0f}\n({_plan.share_of_verb_uses.iloc[1]:.0%} of know's uses)", (_n1, 0.85), xytext=(6, 0), textcoords="offset points", color=_muted, fontsize=8)
+    _opt1.set(xlabel="uses removed from each verb", ylabel="interrogative share of clausal complements", ylim=(0, 1), title="option 1: remove know interrog. + think decl.")
+    _opt1.xaxis.set_major_formatter(_comma)
+    _opt1.legend(frameon=False, fontsize=8, loc="upper right", bbox_to_anchor=(1, 0.75))
+
+    # options 2 and 3: relabel until the shares meet
+    _x2 = np.linspace(0, _think.declarative, 200)
+    _x3 = np.linspace(0, _know.interrogative, 200)
+    _relabel.plot(_x2, (_think.interrogative + _x2) / (_think.declarative + _think.interrogative), color=_orange, lw=2, label="option 2: think decl. -> interrog.")
+    _relabel.plot(_x3, (_know.interrogative - _x3) / (_know.declarative + _know.interrogative), color=_blue, lw=2, label="option 3: know interrog. -> decl.")
+    _relabel.axhline(_p_k, color=_blue, lw=1, ls="--")
+    _relabel.axhline(_p_t, color=_orange, lw=1, ls="--")
+    for _n, _v, _c, _name, _row in ((_n2, _p_k, _orange, "2", 2), (_n3, _p_t, _blue, "3", 3)):
+        _relabel.plot(_n, _v, "o", color=_c, ms=5)
+        _relabel.annotate(f"{_name}: {_n:,.0f} ({_plan.share_of_category.iloc[_row]:.0%} of the category,\n{_plan.share_of_verb_uses.iloc[_row]:.0%} of the verb's uses)",
+                          (_n, _v), xytext=(-150, 10) if _name == "2" else (8, 14), textcoords="offset points", color=_c, fontsize=8)
+    _relabel.set(xlabel="uses relabelled", ylabel="interrogative share of clausal complements", ylim=(0, 1), title="options 2 and 3: relabel until the shares match")
+    _relabel.xaxis.set_major_formatter(_comma)
+    _relabel.legend(frameon=False, fontsize=8, loc="center right")
+
+    # options 2 and 3 together: relabel both verbs until they meet at a common share p
+    _r = ch.parallel_relabelling(category_counts, np.linspace(_p_t, _p_k, 300))
+    _even = ch.parallel_relabelling_even(category_counts)
+    _parallel.plot(_r.target_p_interrog, _r.think_decl_relabelled, color=_orange, lw=2, label="think: decl. -> interrog.")
+    _parallel.plot(_r.target_p_interrog, _r.know_interrog_relabelled, color=_blue, lw=2, label="know: interrog. -> decl.")
+    _parallel.plot(_r.target_p_interrog, _r.total_relabelled, color=_muted, lw=1.5, ls="--", label="total relabelled")
+    _half, _eq = ch.parallel_relabelling(category_counts, [0.5, _even]).iloc
+    _parallel.axvline(0.5, color=_muted, lw=1.2)
+    for _y, _c in ((_half.think_decl_relabelled, _orange), (_half.know_interrog_relabelled, _blue), (_half.total_relabelled, _muted)):
+        _parallel.plot(0.5, _y, "o", color=_c, ms=5)
+    _parallel.annotate(f"both 50%: think {_half.think_decl_relabelled:,.0f},\nknow {_half.know_interrog_relabelled:,.0f}",
+                       (0.5, _half.think_decl_relabelled), xytext=(6, -24), textcoords="offset points", fontsize=8)
+    _parallel.axvline(_even, color=_muted, lw=1, ls=":")
+    # the lowest common share reachable with grammatical know edits only (scripts/ablate_augment_dataset.py --mode relabel_grammatical)
+    _gram = json.loads((CACHE / "ablations" / "relabel_grammatical_majority_seed0" / "summary.json").read_text())
+    _p_gram = _gram["target_p_interrog"]
+    _parallel.axvspan(0, _p_gram, color=_muted, alpha=0.07, lw=0)
+    _parallel.annotate("shaded: some know edits ungrammatical", (_p_gram, 0), xytext=(0.58, 0.015), textcoords="axes fraction",
+                       ha="center", va="bottom", color=_muted, fontsize=7)
+    _parallel.axvline(_p_gram, color="#1baf7a", lw=1.4, ls="--")
+    _parallel.plot(_p_gram, _gram["think_decl_to_interrog"], "o", color="#1baf7a", ms=5)
+    _parallel.annotate(f"grammatical only: both {_p_gram:.1%}\nthink {_gram['think_decl_to_interrog']:,}, know {_gram['know_interrog_to_decl']:,}",
+                       (_p_gram, _gram["know_interrog_to_decl"]), xytext=(0.985, 0.4), textcoords="axes fraction", ha="right", color="#1baf7a", fontsize=8,
+                       arrowprops={"arrowstyle": "->", "color": "#1baf7a", "lw": 0.8})
+    _parallel.plot(_even, _eq.think_decl_relabelled, "o", color=_muted, ms=5)
+    _parallel.annotate(f"same number: {_eq.think_decl_relabelled:,.0f} each\n(both {_even:.1%})", (_even, _eq.think_decl_relabelled),
+                       xytext=(6, -26), textcoords="offset points", fontsize=8)
+    _parallel.set(xlim=(0, _p_k * 1.04), ylim=(0, max(_r.total_relabelled) * 1.12), xlabel="common interrogative share p (think and know)",
+                  ylabel="uses relabelled", title="options 2 + 3 in parallel: relabel both until they meet")
+    _parallel.xaxis.set_major_formatter(lambda v, _: f"{v:.0%}")
+    _parallel.yaxis.set_major_formatter(_comma)
+    _parallel.legend(frameon=False, fontsize=8, loc="upper left")
+
+    # share of all uses by category: observed, option 1, and the combined options 2 + 3 we build datasets for
+    _states = {"observed": "original", "option 1: remove": "remove", "2 + 3: grammatical only": "relabel_grammatical",
+               "2 + 3: both at 50%": "relabel50", "2 + 3: same number": "relabel_even"}
+    _y = np.arange(len(_states))
+    for _off, _verb, _c in ((-0.2, "know", _blue), (0.2, "think", _orange)):
+        _after = [ablation_summaries[_v]["after"][_verb] for _v in _states.values()]
+        _d = np.array([_a["declarative"] / _a["total"] for _a in _after])
+        _i = np.array([_a["interrogative"] / _a["total"] for _a in _after])
+        _shares.barh(_y + _off, _d, 0.38, color=_c, alpha=0.45, label=f"{_verb}: declarative")
+        _shares.barh(_y + _off, _i, 0.38, left=_d, color=_c, label=f"{_verb}: interrogative")
+        for _yy, _a in zip(_y + _off, _after):
+            _shares.annotate(f"{_a['p_interrog_of_clausal']:.0%} interrog.", (min(1, (_a["declarative"] + _a["interrogative"]) / _a["total"]), _yy),
+                             xytext=(3, 0), textcoords="offset points", va="center", fontsize=7, color=_c)
+    _shares.set(yticks=_y, yticklabels=list(_states), xlim=(0, 1), xlabel="share of the verb's uses (rest: NP, ellipsis, ...)",
+                title="clausal complements as a share of all uses (datasets)")
+    _shares.invert_yaxis()
+    _shares.legend(frameon=False, fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=4)
+    for _ax in (_opt1, _relabel, _parallel, _shares):
+        _ax.spines[["top", "right"]].set_visible(False)
+        _ax.title.set_size(10)
+    _fig.tight_layout()
+    utils.save_figure(_fig, str(CACHE / "figures" / "childes_ablation_planning.png"))
+    return
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    ### Grammaticality of the relabelled datasets
+
+    The relabel modes of `scripts/ablate_augment_dataset.py` edit the transcript text. A think
+    declarative becomes interrogative by inserting *whether* (or replacing *that* with it): *you think
+    he's a cowboy* → *you think whether he's a cowboy*, well formed though odd for an anti-rogative
+    verb. A know interrogative becomes declarative by replacing its wh-word or *if/whether* with
+    *that*. That keeps the sentence grammatical only when the replaced word is a complementizer
+    (*if/whether*) or an adverbial *where/when/why/how* (with *how* not followed by a degree word):
+    *I don't know if he's here* → *I don't know that he's here*. There are only about 5,300 such
+    utterances, so the rest of each target is filled with edits that break the sentence:
+
+    | kind | before | after | what breaks |
+    |---|---|---|---|
+    | argument wh-word (`wh_object`, `wh_clause`) | *do you know what that is* | *do you know that that is* | the clause loses an argument |
+    | | *he still doesn't know what's going on* | *he still doesn't know that's going on* | the clause loses its subject |
+    | *where* as the predicate | *I don't know where your piggy is* | *I don't know that your piggy is* | the copula has no predicate |
+    | degree *how* | *do you know how old you are* | *do you know that old you are* | a degree phrase |
+    | wh + noun (`wh_noun_phrase`) | *I don't know what kind of a bird* | *I don't know that kind of a bird* | a noun phrase, not a clause |
+    | *how to* (`wh_object`, `wh_infinitive`) | *I know how to make my name* | *I know that to make my name* | |
+    | bare wh-word (`wh_bare`) | *I don't know why* | *I don't know that* | grammatical, but *that* is a pronoun object |
+
+    Grammatical edits are used first; the `_anyopener` versions pick know interrogatives at random
+    instead. The tables below are read from each dataset's `changed.csv`.
+    """)
+    return
+
+
+@app.cell
+def _(CACHE, mo, pd):
+    _dirs = sorted((CACHE / "ablations").glob("relabel*_majority_seed0"))
+    relabel_edits = pd.concat([pd.read_csv(_d / "changed.csv").assign(version=_d.name.removesuffix("_majority_seed0")) for _d in _dirs], ignore_index=True)
+    _to_decl = relabel_edits[relabel_edits.new_category == "declarative"]
+    _by_version = _to_decl.groupby("version").agg(interrog_to_decl=("id", "size"), grammatical=("grammatical", "sum"))
+    _by_version["ungrammatical"] = _by_version.interrog_to_decl - _by_version.grammatical
+    _by_version["share_ungrammatical"] = _by_version.ungrammatical / _by_version.interrog_to_decl
+    _by_version["decl_to_interrog"] = relabel_edits[relabel_edits.new_category == "interrogative"].groupby("version").size()
+    _ungrammatical = _to_decl[~_to_decl.grammatical]
+    _by_kind = pd.crosstab(_ungrammatical.version, _ungrammatical.detail)
+    _even = relabel_edits[relabel_edits.version == "relabel_even"]
+    _examples = pd.concat([
+        _even[(_even.new_category == "declarative") & ~_even.grammatical].groupby("detail", group_keys=False).apply(lambda g: g.sample(min(len(g), 3), random_state=0)),
+        _even[(_even.new_category == "declarative") & _even.grammatical].sample(4, random_state=0),
+        _even[_even.new_category == "interrogative"].sample(4, random_state=0),
+    ])[["lemma", "detail", "new_category", "grammatical", "old_gloss", "new_gloss"]]
+    mo.vstack([
+        mo.md("**Interrogative → declarative edits per dataset** (the declarative → interrogative edits are all grammatical)"),
+        _by_version.style.format({"share_ungrammatical": "{:.0%}", "interrog_to_decl": "{:,}", "grammatical": "{:,}", "ungrammatical": "{:,}", "decl_to_interrog": "{:,}"}),
+        mo.md("**Ungrammatical edits by the interrogative's detail**"),
+        _by_kind,
+        mo.md("**Examples from `relabel_even`** (ungrammatical by kind, then grammatical, then think declarative → interrogative)"),
+        mo.ui.table(_examples, page_size=25, selection=None, show_column_summaries=False, wrapped_columns=["old_gloss", "new_gloss"]),
+    ])
+    return
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    ### All dataset versions
+
+    Every edited copy of the corpus in `cache/ablations/`, read from its `summary.json`
+    (`scripts/ablate_augment_dataset.py`, majority labels: `*_majority_seed0`): what it removes or relabels, how many of the
+    know edits are ungrammatical, and each verb's interrogative share of clausal complements after.
+    `original` is the unchanged corpus written the same way. Every `utterances.parquet` is ordered by
+    transcript and position in it.
+    The experimental versions are marked on the figures above: option 1 (`remove`, top left), and
+    `relabel50`, `relabel_even` and `relabel_grammatical` (bottom left: both at 50%, the same number for
+    each, and grammatical only). The `_anyopener` versions reach the same shares with more
+    ungrammatical edits; the `_control` versions make the same numbers of changes at random.
+    """)
+    return
+
+
+@app.cell
+def _(CACHE, json, mo, np, pd):
+    ablation_summaries = {_p.parent.name.removesuffix("_majority_seed0"): json.loads(_p.read_text())
+                          for _p in sorted((CACHE / "ablations").glob("*_majority_seed0/summary.json"))}
+
+
+    def _describe(s):
+        if s["mode"] == "original":
+            return "none (the corpus as is)", 0, 0, 0
+        if s["mode"] == "remove":
+            _what = "random know + think utterances" if s["control"] else "know interrog. + think decl. utterances"
+            return f"remove {_what}", s["removed_per_verb"], s["removed_per_verb"], 0
+        _what = "random decl. + interrog. (both verbs)" if s["control"] else "think decl. -> interrog., know interrog. -> decl."
+        return f"relabel {_what}", s["think_decl_to_interrog"], s["know_interrog_to_decl"], s["ungrammatical_edits"]
+
+
+    _rows = []
+    for _name, _s in ablation_summaries.items():
+        _change, _think, _know, _ungrammatical = _describe(_s)
+        _before = _s["before"]
+        _rows.append({
+            "dataset": _name, "change": _change, "control": _s["control"],
+            "utterances changed": _think + _know, "% of utterances": (_think + _know) / _s["utterances_before"],
+            "think uses changed": _think, "% of think uses": _think / _before["think"]["total"],
+            "know uses changed": _know, "% of know uses": _know / _before["know"]["total"],
+            "ungrammatical edits": _ungrammatical, "% of edits ungrammatical": _ungrammatical / (_think + _know) if _think + _know else 0.0,
+            "target share": _s.get("target_p_interrog", np.nan),
+            "know interrog. share": _s["after"]["know"]["p_interrog_of_clausal"], "think interrog. share": _s["after"]["think"]["p_interrog_of_clausal"],
+            "utterances": _s["utterances_after"],
+        })
+    ablation_datasets = pd.DataFrame(_rows)
+    _pct = lambda v: "" if pd.isna(v) else f"{v:.2%}"
+    _count = lambda v: f"{v:,}"
+    mo.ui.table(
+        ablation_datasets, selection=None, show_column_summaries=False, page_size=20, wrapped_columns=["change"],
+        format_mapping={**{c: _pct for c in ablation_datasets.columns if "%" in c or "share" in c},
+                        **{c: _count for c in ("utterances changed", "think uses changed", "know uses changed", "ungrammatical edits", "utterances")}},
+    )
+    return (ablation_summaries,)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    ### Removing from both verbs at once
+
+    Any removal plan takes $x$ know + interrogative and $y$ think + declarative uses. The two verbs'
+    interrogative shares are equal along one curve in the $(x, y)$ plane (left, black; each point
+    on it is a common share $p$, from `ch.equalizing_removal`). A schedule is a path from $(0, 0)$,
+    and the right amount is where the path first meets the curve (`ch.removal_crossings`):
+
+    - **same number from each** ($y = x$, option 1's schedule): know's share falls quickly while
+      think's barely rises, so they meet only once know has lost almost all its interrogatives;
+    - **same fraction of each category** ($y/D_t = x/I_k$): the shares meet higher, but by then
+      most of think's declaratives are gone too.
+
+    On the right, the same curve as counts against the common share $p$, like the relabelling plot
+    above: what each verb loses to meet at $p$, with the two schedules' meeting points and 50% marked.
+    """)
+    return
+
+
+@app.cell
+def _(category_counts, ch):
+    removal_crossings = ch.removal_crossings(category_counts)
+    removal_crossings.style.format({
+        "know_interrog_removed": "{:,.0f}", "think_decl_removed": "{:,.0f}",
+        **{c: "{:.1%}" for c in removal_crossings.columns if c.startswith(("share", "p_"))},
+    })
+    return (removal_crossings,)
+
+
+@app.cell
+def _(
+    CACHE,
+    ablation_plan,
+    category_counts,
+    ch,
+    np,
+    plt,
+    removal_crossings,
+    utils,
+):
+    _blue, _orange, _muted, _ink = "#2a78d6", "#eb6834", "#52514e", "#1d1c1a"
+    _know, _think = category_counts.loc["know"], category_counts.loc["think"]
+    _share = lambda v: v.interrogative / (v.declarative + v.interrogative)
+    _comma = lambda v, _: f"{v:,.0f}"
+    _fig, (_plane, _needed) = plt.subplots(1, 2, figsize=(11, 4.6))
+
+    # the (x, y) plane: equal-share curve and the two schedules
+    _curve = ch.equalizing_removal(category_counts, np.geomspace(_share(_think), _share(_know), 400))
+    _plane.plot(_curve.know_interrog_removed, _curve.think_decl_removed, color=_ink, lw=2, label="equal interrogative shares")
+    _x = np.linspace(0, _know.interrogative, 200)
+    _paths = {"same number": (_x, _x, "-"), "same fraction": (_x, _x * _think.declarative / _know.interrogative, "--")}
+    for _name, (_px, _py, _ls) in _paths.items():
+        _keep = _py <= _think.declarative
+        _plane.plot(_px[_keep], _py[_keep], color=_muted, lw=1.5, ls=_ls, label=f"schedule: {_name}")
+    for _name, _row in removal_crossings.iterrows():
+        _plane.plot(_row.know_interrog_removed, _row.think_decl_removed, "o", color=_ink, ms=6)
+        _plane.annotate(f"{_name}: {_row.know_interrog_removed:,.0f} know, {_row.think_decl_removed:,.0f} think\nboth at {_row.p_interrog:.1%}",
+                        (_row.know_interrog_removed, _row.think_decl_removed), xytext=(0.25, 0.76) if _name == "same fraction" else (0.5, 0.1),
+                        textcoords="axes fraction", fontsize=8, arrowprops={"arrowstyle": "->", "color": _ink, "lw": 0.8})
+    _n1 = ablation_plan.uses_changed.iloc[1]
+    _plane.plot(_n1, _n1, "s", color=_blue, ms=5)
+    _plane.annotate(f"option 1 ({_n1:,.0f} each)", (_n1, _n1), xytext=(-8, 6), textcoords="offset points", ha="right", color=_blue, fontsize=8)
+    for _p, _label in ((0.5, "50%"), (0.05, "5%")):
+        _pt = ch.equalizing_removal(category_counts, [_p]).iloc[0]
+        _plane.plot(_pt.know_interrog_removed, _pt.think_decl_removed, ".", color=_muted)
+        _plane.annotate(f"p = {_label}", (_pt.know_interrog_removed, _pt.think_decl_removed), xytext=(4, -10), textcoords="offset points", color=_muted, fontsize=7)
+    _plane.set(xlabel="know + interrogative uses removed (x)", ylabel="think + declarative uses removed (y)",
+               xlim=(0, _know.interrogative * 1.02), ylim=(0, _think.declarative * 1.02), title="where removal plans reach equal shares")
+    _plane.xaxis.set_major_locator(plt.MaxNLocator(5))
+    _plane.xaxis.set_major_formatter(_comma)
+    _plane.yaxis.set_major_formatter(_comma)
+    _plane.legend(frameon=False, fontsize=8, loc="center left", bbox_to_anchor=(0, 0.55))
+
+    # removal: how many uses each verb must lose to meet at a common share p
+    _r = ch.equalizing_removal(category_counts, np.linspace(_share(_think), _share(_know), 400))
+    _needed.plot(_r.target_p_interrog, _r.think_decl_removed, color=_orange, lw=2, label="think: declaratives removed")
+    _needed.plot(_r.target_p_interrog, _r.know_interrog_removed, color=_blue, lw=2, label="know: interrogatives removed")
+    _needed.plot(_r.target_p_interrog, _r.total_removed, color=_muted, lw=1.5, ls="--", label="total removed")
+    _half = ch.equalizing_removal(category_counts, [0.5]).iloc[0]
+    _needed.axvline(0.5, color=_muted, lw=1.2)
+    for _y, _c in ((_half.think_decl_removed, _orange), (_half.know_interrog_removed, _blue), (_half.total_removed, _muted)):
+        _needed.plot(0.5, _y, "o", color=_c, ms=5)
+    _needed.annotate(f"both 50%: know {_half.know_interrog_removed:,.0f} ({_half.share_of_know_removed:.0%} of its uses),\n"
+                     f"think {_half.think_decl_removed:,.0f} ({_half.share_of_think_removed:.0%} of its uses)",
+                     (0.5, _half.know_interrog_removed), xytext=(0.3, 0.05), textcoords="axes fraction", fontsize=8,
+                     arrowprops={"arrowstyle": "->", "color": _muted, "lw": 0.8})
+    for _name, _row in removal_crossings.iterrows():
+        _needed.axvline(_row.p_interrog, color=_ink, lw=1, ls=":")
+        _needed.plot(_row.p_interrog, _row.know_interrog_removed, "o", color=_ink, ms=5)
+        _needed.annotate(f"{_name}: both {_row.p_interrog:.1%}", (_row.p_interrog, 0), xytext=(3, 4), textcoords="offset points", rotation=90, fontsize=7)
+    _needed.set(xlim=(0, _share(_know) * 1.04), ylim=(0, _r.total_removed.max() * 1.12), xlabel="common interrogative share p (think and know)",
+                ylabel="uses removed", title="removal: what each verb loses to meet at p")
+    _needed.xaxis.set_major_formatter(lambda v, _: f"{v:.0%}")
+    _needed.yaxis.set_major_formatter(_comma)
+    _needed.legend(frameon=False, fontsize=8, loc="center right", bbox_to_anchor=(1, 0.42))
+    for _ax in (_plane, _needed):
+        _ax.spines[["top", "right"]].set_visible(False)
+        _ax.title.set_size(10)
+    _fig.tight_layout()
+    utils.save_figure(_fig, str(CACHE / "figures" / "childes_simultaneous_removal.png"))
+    return
+
+
+@app.cell
+def _(mo):
     mo.md("""
     ## Samples for manual review
 
@@ -775,173 +1069,8 @@ def _(ch, think_know, utterances):
     return
 
 
-@app.cell
-def _(mo):
-    mo.md(r"""
-    ## Browse mental-verb tokens
-
-    Every mental-verb token, with its %gra and spaCy classifications side by side. Rows where the two
-    disagree are red, and rows only one parser has (e.g. %gra skipped an unparsed utterance) are
-    yellow. Filters left empty match everything. A random sample of the matches is shown, with the
-    context turns from the same transcript (speaker codes as in the transcript, the token's own turn
-    in brackets). Select a row to see both parse trees and its full context.
-    """)
-    return
-
-
-@app.cell
-def _(np, spacy_verbs, utterances, verbs):
-    _k = lambda v: v.assign(k=v.groupby(["id", "lemma"]).cumcount())[["id", "lemma", "k", "form", "category", "detail", "polar"]]
-    browse = _k(verbs).merge(_k(spacy_verbs), on=["id", "lemma", "k"], how="outer", suffixes=("_gra", "_spacy"))
-    browse["form"] = browse.form_gra.fillna(browse.form_spacy)
-    browse["match"] = np.select(
-        [browse.category_spacy.isna(), browse.category_gra.isna(), browse.category_gra == browse.category_spacy],
-        ["%gra only", "spaCy only", "agree"], "disagree",
-    )
-    browse = browse.merge(utterances[["id", "gloss", "type", "speaker_code", "speaker_role", "corpus_name", "collection_name", "target_child_age", "transcript_id", "utterance_order"]], on="id")
-    browse["age_years"] = (browse.target_child_age / 365.25).round(1)
-    return (browse,)
-
-
-@app.cell
-def _(browse, ch, mo):
-    _categories = list(ch.CATEGORIES)
-    browse_lemma = mo.ui.multiselect(sorted(ch.TARGET_FORMS), value=["think", "know"], label="verb")
-    browse_gra = mo.ui.multiselect(_categories, label="%gra category")
-    browse_spacy = mo.ui.multiselect(_categories, label="spaCy category")
-    browse_match = mo.ui.dropdown(["any", "disagree", "agree", "%gra only", "spaCy only"], value="any", label="parsers")
-    browse_polar = mo.ui.dropdown(["any", "polar", "not polar"], value="any", label="polar question (%gra)")
-    browse_role = mo.ui.multiselect(browse.speaker_role.value_counts().index.tolist(), label="speaker role")
-    browse_corpus = mo.ui.multiselect(sorted(browse.corpus_name.dropna().unique()), label="corpus")
-    browse_collection = mo.ui.multiselect(sorted(browse.collection_name.dropna().unique()), label="collection")
-    browse_age = mo.ui.range_slider(0, 12, step=0.5, value=[0, 12], label="target-child age (years; 12 = 12+)", show_value=True)
-    browse_search = mo.ui.text(placeholder="regex, e.g. ^do you", label="utterance matches")
-    browse_window = mo.ui.slider(0, 10, value=2, label="context turns either side", show_value=True)
-    browse_n = mo.ui.slider(10, 500, step=10, value=100, label="rows shown", show_value=True)
-    browse_seed = mo.ui.number(0, 1_000_000, value=0, label="sample seed")
-    mo.vstack([
-        mo.hstack([browse_lemma, browse_gra, browse_spacy, browse_match, browse_polar], wrap=True, justify="start"),
-        mo.hstack([browse_role, browse_corpus, browse_collection, browse_age], wrap=True, justify="start"),
-        mo.hstack([browse_search, browse_window, browse_n, browse_seed], wrap=True, justify="start"),
-    ])
-    return (
-        browse_age,
-        browse_collection,
-        browse_corpus,
-        browse_gra,
-        browse_lemma,
-        browse_match,
-        browse_n,
-        browse_polar,
-        browse_role,
-        browse_search,
-        browse_seed,
-        browse_spacy,
-        browse_window,
-    )
-
-
-@app.cell
-def _(
-    browse,
-    browse_age,
-    browse_collection,
-    browse_corpus,
-    browse_gra,
-    browse_lemma,
-    browse_match,
-    browse_n,
-    browse_polar,
-    browse_role,
-    browse_search,
-    browse_seed,
-    browse_spacy,
-    browse_window,
-    ch,
-    mo,
-    pd,
-    re,
-    utterances,
-):
-    _keep = pd.Series(True, index=browse.index)
-    for _column, _ui in [("lemma", browse_lemma), ("category_gra", browse_gra), ("category_spacy", browse_spacy),
-                         ("speaker_role", browse_role), ("corpus_name", browse_corpus), ("collection_name", browse_collection)]:
-        if _ui.value:
-            _keep &= browse[_column].isin(_ui.value)
-    if browse_match.value != "any":
-        _keep &= browse.match == browse_match.value
-    if browse_polar.value != "any":
-        _keep &= browse.polar_gra.eq(browse_polar.value == "polar")
-    _low, _high = browse_age.value
-    if (_low, _high) != (0, 12):
-        _keep &= (browse.age_years >= _low) & ((browse.age_years <= _high) | (_high == 12))
-    _error = None
-    if browse_search.value:
-        try:
-            _keep &= browse.gloss.str.contains(browse_search.value, flags=re.IGNORECASE, regex=True, na=False)
-        except re.error as e:
-            _error = f"bad regex: {e}"
-    _matches = browse[_keep]
-    browse_shown = ch.with_context(
-        _matches.sample(min(browse_n.value, len(_matches)), random_state=int(browse_seed.value)).reset_index(drop=True),
-        utterances, window=browse_window.value,
-    )
-    _columns = ["lemma", "form", "category_gra", "detail_gra", "category_spacy", "detail_spacy", "match", "polar_gra",
-                "speaker_code", "speaker_role", "corpus_name", "age_years", "context"]
-
-
-    def _style(row_id, column, value):
-        match = browse_shown.match.iloc[int(row_id)]
-        if match == "disagree":
-            return {"backgroundColor": "rgba(227, 73, 72, 0.16)", "fontWeight": "bold" if column.startswith("category") else "normal"}
-        if match != "agree":
-            return {"backgroundColor": "rgba(237, 161, 0, 0.16)"}
-        return {}
-
-
-    browse_table = mo.ui.table(
-        browse_shown[_columns], selection="single", style_cell=_style, wrapped_columns=["context"],
-        page_size=20, show_column_summaries=False,
-        label=f"{len(_matches):,} matching tokens ({(_matches.match == 'disagree').mean():.0%} %gra/spaCy disagreements); showing {len(browse_shown)}",
-    )
-    mo.vstack([mo.md(f"**{_error}**") if _error else mo.md(""), browse_table])
-    return browse_shown, browse_table
-
-
-@app.cell
-def _(
-    browse_shown,
-    browse_table,
-    browse_window,
-    compare_parses,
-    mo,
-    re,
-    utterances,
-):
-    if browse_table.value is None or len(browse_table.value) == 0:
-        _out = mo.md("*Select a row above to see its parses and context.*")
-    else:
-        _row = browse_shown.loc[browse_table.value.index[0]]
-        _window = max(browse_window.value, 3)
-        _turns = utterances[(utterances.transcript_id == _row.transcript_id)
-                            & utterances.utterance_order.between(_row.utterance_order - _window, _row.utterance_order + _window)].sort_values("utterance_order")
-        _lines = []
-        for _t in _turns.itertuples():
-            _text = f"{_t.speaker_code}: {_t.gloss}"
-            if _t.id == _row.id:
-                _text = "**" + re.sub(rf"(?<!\S){re.escape(_row.form)}(?!\S)", lambda m: f"<mark>{m.group(0)}</mark>", _text) + "**"
-            _lines.append(f"- {_text}")
-        _age = "unknown" if _row.age_years != _row.age_years else f"{_row.age_years} years"
-        _out = mo.vstack([
-            mo.md(
-                f"**{_row.lemma}** · %gra `{_row.category_gra}/{_row.detail_gra}` · spaCy `{_row.category_spacy}/{_row.detail_spacy}` · {_row.match}\n\n"
-                f"{_row.corpus_name} ({_row.collection_name}) · {_row.speaker_code} ({_row.speaker_role}) · target child {_age} · "
-                f"{_row.type} · utterance {_row.id}\n\n" + "\n".join(_lines)
-            ),
-            compare_parses(int(_row.id)),
-        ])
-    _out
-    return
+if __name__ == "__main__":
+    app.run()
 
 
 if __name__ == "__main__":

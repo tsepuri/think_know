@@ -1,0 +1,3998 @@
+### b0000 (think)
+   Target_Child: maybe it's a tent or a sleeping bag
+   Mother: it could be
+   Target_Child: or maybe a whole xxx of xxx-ies
+>> Mother: I don't [[think]] so
+   Mother: I don't think so
+   Mother: let's see
+
+### b0001 (know)
+   Investigator: yeah of course
+   Target_Child: my mom taught me
+   Target_Child: is it control z or
+>> Mother: I don't [[know]] what you're trying to say
+   Target_Child: control z for cop
+   Target_Child: I know
+
+### b0002 (know)
+   Mother: and the duck
+   Mother: have you got the fish in yet
+   Target_Child: oh
+>> Mother: you [[know]] if you put it here in front of you
+   Mother: it would be a lot easier
+   Mother: if you put it there in front of you
+
+### b0003 (know)
+   Mother: and he said
+   Mother: you know what
+   Mother: I'd really like to kick him
+>> Mother: I mean you [[know]] I
+   Mother: I kind of frowned
+   Mother: and he said
+
+### b0004 (think)
+   Mother: I was a little underwhelmed by it but
+   Investigator: really
+   Target_Child: you're my yyy yyy yyy yyy
+>> Mother: well I was expecting I've never been to one before and I was [[thinking]] like you walk into a room and there are literally all around you and on your head and on your hands
+   Target_Child: yyy yyy yyy yyy
+   Mother: it's like you know it's like a big you know long it was in a greenhouse like a big like sort of three connected rooms and there maybe fifty butterflies
+
+### b0005 (think)
+   Investigator: mkay
+   Investigator: wait a minute
+   Target_Child: wanna do da let the kitty in
+>> Investigator: no I don't [[think]] I'm gonna let the kitty in
+   Target_Child: I do wanna let the kitty in
+   Investigator: well she's not even trying to get in
+
+### b0006 (know)
+   Target_Child: oh no no
+   Mother: did you know that
+   Target_Child: I_know
+>> Mother: you [[knew]] that
+   Father: 
+   Father: can you say hand
+
+### b0007 (know)
+   Target_Child: and went some
+   Target_Child: and made his room look like it was a lab
+   Target_Child: there were mice in it
+>> Target_Child: and he didn't [[know]]
+   Target_Child: and an octopus was in there too
+   Investigator: where'd the octopus come from
+
+### b0008 (think)
+   Mother: maybe a tiny drop more
+   Mother: stop
+   Target_Child: how good is it
+>> Mother: that one darling and I [[think]]
+   Target_Child: no
+   Mother: yeah
+
+### b0009 (know)
+   Target_Child: help me put everything back on how it was
+   Target_Child: help me
+   Target_Child: help
+>> Mother: I don't [[know]] how it was
+   Target_Child: okay
+   Target_Child: I know how it was
+
+### b0010 (think)
+   Target_Child: I sit
+   Target_Child: I put that
+   Target_Child: where that lid gone now
+>> Mother: you're probably sitting on it I should [[think]]
+   Mother: no you're not
+   Mother: no you're not
+
+### b0011 (think)
+   Mother: he comes off once in a while these little fingers okay
+   Mother: shocked about this whole thing
+   Mother: what I'm gonna do now is I'm gonna clear away the toys
+>> Mother: and I'm gonna bring out a wind chime that's from the couch I'm gonna ask you to keep from touching just now leave her one thing I don't [[think]] she's quite get the idea how it works I'm gonna put these away okaye
+   Mother: she somewhat but not really any a long time
+   Mother: no there's a lot of stuff on there
+
+### b0012 (know)
+   Target_Child: and you put the space helmet on
+   Mother: Chi
+   Mother: you know what this is called
+>> Mother: you [[know]] what this is called
+   Target_Child: a seal
+   Mother: it's kind of like a seal
+
+### b0013 (know)
+   Mother: which is I think is what they say every morning when they feed the babies
+   Mother: because that wasn't something we were saying
+   Mother: it's funny like I asked her nanny one time like do you what do you say to them while you change their diaper because everytime I change Rosie's diaper she keeps saying this same thing over and over and she goes is she saying I know I know I know and I'm like yeah and she said that's because they get so they don't wanna have their diaper changed and so she said I just sit there and say I know
+>> Mother: I [[know]] you don't like it
+   Mother: I know
+   Mother: she's got this little southern accent
+
+### b0014 (know)
+   Mother: can you find a puppy book
+   Mother: where is the puppy book
+   Mother: where did it go
+>> Mother: you don't [[know]]
+   Mother: look in your toy box
+   Mother: look in your toy box sweetheart
+
+### b0015 (think)
+   Mother: shall we go and get him now then
+   Target_Child: crash
+   Mother: he's crashed
+>> Mother: I [[think]] they've all crashed this morning
+   Target_Child: crash
+   Target_Child: oh no
+
+### b0016 (think)
+   Target_Child: 
+   Mother: right Sis
+   Sister: everything's sticking
+>> Mother: do you [[think]] so
+   Mother: watch this
+   Mother: wanna see someping
+
+### b0017 (know)
+   Target_Child: ah
+   Visitor: xxx
+   Mother: pardon me
+>> Visitor: do ya [[know]] what I'm gonna hafta pick up the tank and deliver
+   Mother: okay
+   Visitor: alright
+
+### b0018 (know)
+   Child: I'm the one who knows it
+   Child: I have that song at home
+   Child: I have that I have that tape
+>> Child: you don't [[know]] how it goes that's all
+   Child: it's called Three_Amigos you guys
+   Child: okay you guys sit down and I'll tell you a_lot_of stories
+
+### b0019 (think)
+   Target_Child: yeah I a I want lot of play dough and soon I'm get it all
+   Investigator: yeah
+   Target_Child: an some more
+>> Investigator: oh I [[think]] we should just use this much
+   Target_Child: a a a make a motorcycle
+   Investigator: make a motorcycle
+
+### b0020 (know)
+   Mother: Washington state
+   Mother: Oregon
+   Investigator: does she know the names are written on there or does she think you know them all
+>> Mother: oh she probably thinks I [[know]] xxx she probably thinks Mama's really smart
+   Target_Child: this this this this this this yyy
+   Mother: Honey do you think the words are written here or do you think Mommy's just super smart and knows all her states
+
+### b0021 (know)
+   Mother: well never mind what I'll hafta do is make sure I don't take any more money out of the machine
+   Mother: because if I do I won't have any left
+   Mother: right
+>> Mother: I was hoping it didn't [[know]] and it was giving me an extra forty pounds
+   Target_Child: beep beep
+   Mother: oh thank you what's this
+
+### b0022 (think)
+   Mother: yeah You want this
+   Investigator: you call her attention to things like
+   Investigator: look at the boy look at the girl
+>> Investigator: Do you [[think]] she knows the difference when you say words like that
+   Mother: no That picture no no she might relate better to baby
+   Mother: a_lot_of times I call things baby or We have a Richard Scarry book that has a baby bunny we just call him the baby
+
+### b0023 (think)
+   Mother: you better get him a napkin
+   Target_Child: that is a
+   Mother: the ones we have at home are usually round
+>> Mother: I [[think]]
+   Mother: this is a waffle
+   Mother: do you remember we have waffles sometimes
+
+### b0024 (think)
+   Participant: and then they say
+   Participant: bye-bye Paul and Judy are waving
+   Participant: bye-bye I gotcha gotcha
+>> Participant: I [[think]] it's getting hot
+   Participant: and I think it's almost time for your lunch
+   Participant: you getting hungry
+
+### b0025 (know)
+   Mother: one two two
+   Mother: you lost your attention
+   Mother: twelve last one last one yeah
+>> Mother: isn't that nice doggy it's the one where he [[know]]
+   Mother: so he says over and over Owen we're all set with that
+   Mother: we're all done with all those doggies I'm very surprised
+
+### b0026 (know)
+   Mother: what's he sposta be
+   Mother: do you know
+   Mother: what do you think he's sposta be
+>> Target_Child: don't [[know]]
+   Target_Child: they don't xxx can he
+   Target_Child: have he got two ladies
+
+### b0027 (know)
+   Investigator: yeah
+   Investigator: oh that's a good idea
+   Investigator: I didn't notice that
+>> Target_Child: I just noticed that ya [[know]]
+   Target_Child: and it's and it's xxx
+   Investigator: mhm
+
+### b0028 (think)
+   Mother: we'll try
+   Mother: when you've finished we'll try standing on one leg
+   Mother: to see if that you can do it
+>> Mother: I [[think]] Eleanor can do it
+   Mother: oh
+   Mother: what's that
+
+### b0029 (know)
+   Mother: I do not know
+   Mother: do you wanna try to put more on here
+   Mother: uhoh
+>> Mother: you know Ryan does not [[know]] about the trip we have coming up this summer when Grandma and Grandpa come
+   Target_Child: to go shopping
+   Mother: where
+
+### b0030 (think)
+   Target_Child: we go up
+   Target_Child: this
+   Mother: what are we going to write on here
+>> Mother: I [[think]] what we can use
+   Mother: is a pink pen because Awww likes pink
+   Mother: doesn't she
+
+### b0031 (think)
+   Adult: is she too big
+   Target_Child: yeah
+   Target_Child: locked in
+>> Adult: I [[think]] we need a baby
+   Target_Child: bed time
+   Adult: bed time
+
+### b0032 (know)
+   Target_Child: show me how to put dese together
+   Mother: I thought you were putting them together
+   Target_Child: how do they go together
+>> Target_Child: I don't [[know]] how to put dem together
+   Target_Child: how
+   Target_Child: I can't
+
+### b0033 (think)
+   Target_Child: I wish Jason hadn't gone to his grandmother's
+   Father: is he at his grandmother's
+   Target_Child: yeah
+>> Father: he'll be home later today I [[think]]
+   Target_Child: yeah
+   Father: what are we going to do this afternoon
+
+### b0034 (know)
+   Target_Child: 
+   Mother: that's his balloon yep
+   Mother: he climbed up the lamp post untied the balloon and ran off with it to the bus stop
+>> Mother: but the conductor [[knew]] the rules
+   Mother: no dogs he said
+   Mother: no large packages and no balloons
+
+### b0035 (think)
+   Target_Child: Mummy it's not a song
+   Target_Child: it's just a word
+   Target_Child: Mummy it's not a song
+>> Mother: sorry I [[thought]] you were singing
+   Target_Child: it's not even a song
+   Target_Child: it's just a little word
+
+### b0036 (know)
+   Participant: good boy
+   Participant: let's see what this next one is
+   Participant: what's this picture
+>> Participant: you [[know]] this
+   Participant: what's this xxx
+   Participant: what's that
+
+### b0037 (think)
+   Target_Child: xxx xxx
+   Mother: did you break it or is the chicken blowing bubbles
+   Target_Child: chicken
+>> Mother: I don't [[think]] chickens blow bubbles
+   Mother: they don't have lips
+   Mother: they have beaks that go voc
+
+### b0038 (know)
+   Mother: because we talk about noses and feet
+   Mother: a lot for some reason
+   Mother: 
+>> Mother: and I think she [[knows]] the word for dog
+   Mother: but we didn't play with the dog
+   Mother: today but we have dogs at home
+
+### b0039 (know)
+   Investigator: I wouldn't mind having a dog
+   Investigator: but the thing out to work you know
+   Mother: I don't feel it's right
+>> Investigator: I [[know]]
+   Investigator: that's true
+   Mother: but if you looks at a hamster or snake you couldn't get much love from them really could you
+
+### b0040 (think)
+   Target_Child: the elephant
+   Target_Child: more elephant
+   Mother: no
+>> Mother: I [[think]] there's only one elephant in there
+   Mother: there's a giraffe
+   Target_Child: broken legs
+
+### b0041 (think)
+   Target_Child: if Timon talked he won't bite ya
+   Father: right
+   Target_Child: but
+>> Father: why do you [[think]] that is
+   Target_Child: if they play they won't bite ya
+   Father: right
+
+### b0042 (think)
+   Grandmother: oh down by the sea where the bed is
+   Grandmother: that's a funny place to find a bed
+   Grandmother: isn't it in your town
+>> Mother: well I [[think]] Mary was planning on making a hotel with the beds
+   Mother: could you turn the light on though
+   Grandmother: we've got all sorts of other things for sort of wandered into the town which is a bit
+
+### b0043 (know)
+   Participant: yeah
+   Participant: I remember when I was small
+   Participant: not like you
+>> Participant: and I didn't [[know]] how I take two steps
+   Participant: and then fell down and fell my bottom on the ground
+   Participant: and my dad dad is there kitty there
+
+### b0044 (know)
+   Target_Child: it was just his xxx
+   Target_Child: he's
+   Sister: no
+>> Sister: I think I [[know]] who needs an other overalls on
+   Sister: I think that's his problem
+   Sister: your other overalls are right honey
+
+### b0045 (think)
+   Mother: want a bit of Daddy's chocolate
+   Target_Child: mhm
+   Mother: it's funny that
+>> Mother: I [[thought]] you might
+   Mother: shall I get it down
+   Mother: because he put it out of your reach I noticed
+
+### b0046 (think)
+   Mother: what are they
+   Target_Child: squirrels and cow
+   Mother: well
+>> Mother: squirrels tend to hide so do you [[think]] the squirrels should go on top of the farm
+   Target_Child: yes
+   Mother: look
+
+### b0047 (think)
+   Father: mm
+   Father: too much work
+   Father: Dada
+>> Father: I [[think]]
+   Father: work
+   Father: that's Daddy's for work
+
+### b0048 (know)
+   Mother: what's that
+   Target_Child: I don't know
+   Target_Child: Mummy
+>> Target_Child: I don't [[know]]
+   Mother: looks like magic doesn't it
+   Target_Child: it's magic
+
+### b0049 (think)
+   Target_Child: Caroline
+   Investigator: yeah
+   Investigator: do you want me to tickle again
+>> Mother: I don't [[think]] she'll wanna tickle your dirty feet
+   Investigator: they're not that dirty are they
+   Mother: look at your bruises
+
+### b0050 (think)
+   Target_Child: 
+   Target_Child: not worry
+   Mother: don't worry shoes
+>> Mother: I don't [[think]] they're really worrying are they
+   Target_Child: no no
+   Mother: no
+
+### b0051 (know)
+   Investigator: oh
+   Target_Child: so
+   Target_Child: but I was born here so
+>> Target_Child: I don't [[know]]
+   Investigator: anything else you see in the picture
+   Target_Child: fish
+
+### b0052 (know)
+   Target_Child: yeah
+   Target_Child: I found it another one
+   Target_Child: somebody pick up who did
+>> Mother: I don't [[know]] who did
+   Mother: it must have been Adam
+   Target_Child: must a been Adam
+
+### b0053 (know)
+   Investigator: so when does she start
+   Mother: I don't know
+   Mother: I know it's September
+>> Mother: I don't [[know]] whether it's the beginning or the end
+   Target_Child: xxx
+   Investigator: uhhuh
+
+### b0054 (know)
+   Investigator: maybe you can maybe they can travel up to Spain
+   Investigator: maybe you can take them where you went
+   Target_Child: what's this
+>> Investigator: I don't [[know]]
+   Investigator: what is it
+   Target_Child: potty
+
+### b0055 (know)
+   Mother: and thread
+   Target_Child: mm
+   Mother: marshmallows onto them
+>> Mother: you [[know]] pink and white ones
+   Target_Child: mm
+   Mother: and then for some reason
+
+### b0056 (know)
+   Target_Child: Gigi look
+   Mother: now I think I hafta take her out
+   Target_Child: it's heavy
+>> Grandmother: I [[know]]
+   Grandmother: Alex how many pieces are in there
+   Mother: it's a barber shop
+
+### b0057 (think)
+   Target_Child: 
+   Mother: 
+   Target_Child: 
+>> Mother: I [[think]] we've got two more spoonfuls to go
+   Target_Child: 
+   Target_Child: 
+
+### b0058 (know)
+   Mother: you know what color yellow and red make
+   Target_Child: can I have a piece of yours please
+   Mother: here
+>> Mother: you [[know]] what color it makes
+   Mother: I'm not sure what color it makes
+   Mother: can you make a guess
+
+### b0059 (know)
+   Target_Child: my sing a gots sparklers in it
+   Mother: oh you wanted to show that to her
+   Mother: I don't know what you did with it
+>> Target_Child: I don't [[know]] either
+   Mother: look over round your chair
+   Mother: xxx
+
+### b0060 (think)
+   Father: Abe
+   Target_Child: Mommy I put it right here
+   Target_Child: I put it straight here
+>> Father: I don't [[think]] you could have since it spilled
+   Target_Child: I'm wiping it up
+   Target_Child: I'm wiping it up
+
+### b0061 (think)
+   Target_Child: he's sees
+   Target_Child: a lot of them coming the front way
+   Target_Child: and some are in the back
+>> Investigator: I [[think]] this is a great place
+   Investigator: for us to stop our sportscast
+   Investigator: that was a great sportscast
+
+### b0062 (know)
+   Sister: them Mickey
+   Mother: Thomas what are you building
+   Sister: xxx
+>> Mother: Thomas is building something very tall Catherine do you [[know]] what it is
+   Sister: needta go check
+   Mother: okay
+
+### b0063 (know)
+   Target_Child: where's this fit
+   Mother: no xxx
+   Target_Child: where's this fit
+>> Investigator: I don't [[know]]
+   Target_Child: I think it fits in there a wee bit
+   Investigator: well look there's two dials
+
+### b0064 (think)
+   Target_Child: Mom I know this is monkey cheese
+   Mother: monkey cheese
+   Target_Child: I mean gorilla cheese
+>> Mother: what makes you [[think]] that
+   Target_Child: I don't know
+   Mother: I thought it was pizza cheese
+
+### b0065 (know)
+   Participant: your washcloth is right over there
+   Participant: what was that
+   Participant: you just put away
+>> Participant: I don't [[know]] yes
+   Participant: you do your toothbrush
+   Participant: and your toothpaste
+
+### b0066 (know)
+   Participant: he has it at home
+   Participant: he has little everything he would prefer to
+   Participant: use real tools
+>> Participant: he finds screwdrivers and will try to take thing you [[know]] the screws out of toys or fix things
+   Participant: little little toys
+   Participant: he I mean the little to his tools
+
+### b0067 (know)
+   Target_Child: these ones aren't at way in the country
+   Target_Child: know which ones I got rid of
+   Target_Child: they aren't at our house either
+>> Target_Child: [[know]] which ones I got rid of
+   Father: which ones lover
+   Target_Child: I killed some
+
+### b0068 (know)
+   Target_Child: this
+   Target_Child: this thing
+   Target_Child: I know what is missing
+>> Target_Child: I don't [[know]] what is missing
+   Target_Child: you have this one
+   Target_Child: what is dis dat goes around on the bottom
+
+### b0069 (know)
+   Target_Child: friends
+   Mother: yeah
+   Mother: who
+>> Target_Child: don't [[know]]
+   Mother: well choose
+   Mother: how many invitations have you got
+
+### b0070 (think)
+   Target_Child: no
+   Target_Child: no don't
+   Target_Child: Daddy xxx Daddy
+>> Mother: you [[think]] Daddy could fix it
+   Target_Child: me
+   Mother: you fix it
+
+### b0071 (know)
+   Mother: mhm
+   Mother: and do you know what that is
+   Mother: what's that
+>> Target_Child: I don't [[know]]
+   Target_Child: a bench
+   Mother: a bench right
+
+### b0072 (think)
+   Mother: where do you think he is
+   Target_Child: xxx in house
+   Mother: is he
+>> Mother: or do you [[think]] he
+   Mother: is his car there
+   Target_Child: oh
+
+### b0073 (think)
+   Target_Child: I think it's maybe still working on this so I'm guessing I only see that picture
+   Investigator: mhm
+   Investigator: what are they painting
+>> Target_Child: I [[think]] that's a sun
+   Target_Child: it looks like a sun
+   Investigator: what do you like to paint
+
+### b0074 (know)
+   Mother: yes
+   Target_Child: that had black one and a white one
+   Father: well who who bought the puppies
+>> Target_Child: I don't [[know]]
+   Father: did Emily's mommy buy the puppies
+   Target_Child: yeh
+
+### b0075 (know)
+   Mother: it does have a lid
+   Mother: you know what you have to do
+   Target_Child: uhhuh
+>> Mother: do you [[know]] how to do that
+   Target_Child: uhhuh
+   Target_Child: you can burp him
+
+### b0076 (know)
+   Investigator: so you can guess
+   Investigator: I'll give you three guess
+   Investigator: where is my dolly
+>> Target_Child: I don't [[know]]
+   Target_Child: I think the elephant picked it up and take your dolly away
+   Investigator: you think an elephant came and took my dolly away
+
+### b0077 (think)
+   Target_Child: like that
+   Target_Child: wanna put another one on
+   Investigator: okay I'll put this one on
+>> Investigator: what do you [[think]] this one's name is
+   Target_Child: xxx
+   Investigator: Susie_Q
+
+### b0078 (know)
+   Mother: yeah what did you say bubbles were last night
+   Mother: magic
+   Target_Child: who that
+>> Mother: you don't [[know]] who that is
+   Target_Child: xxx Daddy xxx
+   Mother: yes
+
+### b0079 (think)
+   Participant: whoops
+   Participant: you wanna repeat that again where you go on the ball
+   Participant: mhm
+>> Participant: I [[think]] you a nurse again
+   Participant: I think it might be this
+   Participant: oops
+
+### b0080 (think)
+   Mother: I think
+   Mother: do you know why
+   Target_Child: why
+>> Mother: because I [[think]] this one here that ends in s I think that might be bus
+   Mother: so I think that one might be bed
+   Target_Child: b e d
+
+### b0081 (think)
+   Mother: don't really eat peanut butter
+   Mother: and the kids don't really have much juice
+   Target_Child: xxx
+>> Mother: but I [[think]] he probably just from the playing recognizes it
+   Mother: because his sister does drink juice
+   Mother: he does not
+
+### b0082 (know)
+   Investigator: will we see how quickly we can do it
+   Target_Child: yeah
+   Target_Child: I like being noisy
+>> Mother: I [[know]] you like being noisy but
+   Investigator: 
+   Target_Child: Mummy
+
+### b0083 (think)
+   Mother: sorry
+   Mother: xxx please
+   Mother: can I have a yellow mommy dear
+>> Mother: well I'm [[thinking]] it was a difficulty with the clay rather than what you were doing
+   Mother: I think which is why I think might be better to have a go with play-doh
+   Grandmother: I think I agree
+
+### b0084 (think)
+   Mother: probably go on one of the tables I think
+   Mother: that's not a table
+   Target_Child: I want drink with this one
+>> Mother: I don't [[think]] we put it
+   Mother: xxx
+   Mother: alright
+
+### b0085 (know)
+   Mother: you wanna go on the computer
+   Target_Child: yeah
+   Mother: no you can't because Daddy's on the computer
+>> Mother: I [[know]]
+   Mother: let's try these ones
+   Target_Child: okay let's try those ones xxx
+
+### b0086 (think)
+   Investigator: yeah
+   Target_Child: he's trying to brush it
+   Investigator: yeah
+>> Investigator: do you [[think]] he might be a tiger
+   Target_Child: mhm
+   Target_Child: he is a tiger
+
+### b0087 (know)
+   Brother: Mummy
+   Mother: are we gonna buy him some new shoes tomorrow
+   Brother: who's under the flap
+>> Mother: I don't [[know]] we don't really have many flaps in that book anymore do we because somebody pulled them all off
+   Brother: Alistair
+   Mother: yeah Alistair pulled all the flaps off the flap book
+
+### b0088 (know)
+   Target_Child: 
+   Target_Child: they're the xxx
+   Target_Child: is it
+>> Target_Child: I don't [[know]]
+   Target_Child: I forgot
+   Investigator: a vagonfly
+
+### b0089 (know)
+   Target_Child: xxx did I did that
+   Target_Child: sometimes I do that you know
+   Mother: oh
+>> Target_Child: you [[know]] who it is
+   Mother: no
+   Target_Child: I do
+
+### b0090 (think)
+   Target_Child: Caroline hasn't got train
+   Mother: no
+   Mother: not listening to me are you
+>> Target_Child: [[think]] Caroline don't need train
+   Mother: no
+   Mother: she doesn't need the train
+
+### b0091 (know)
+   Target_Child: yeah
+   Target_Child: knowing you
+   Mother: knowing you
+>> Target_Child: [[knowing]] you
+   Target_Child: what a rude puzzle game
+   Target_Child: that'll go
+
+### b0092 (know)
+   Mother: xxx
+   Mother: don't wanna go over there do you
+   Mother: say I wanna go over there
+>> Mother: I don't [[know]] him
+   Mother: no
+   Mother: yes that's Da
+
+### b0093 (think)
+   Mother: yes
+   Target_Child: what is this
+   Target_Child: is dis a dragonfly too
+>> Mother: what do you [[think]] it is
+   Target_Child: is dis a dragonfly
+   Mother: what does it look like
+
+### b0094 (know)
+   Father: there's four Beatles
+   Target_Child: do you know
+   Father: yeah I know
+>> Target_Child: do you [[know]] them
+   Father: yeah
+   Target_Child: John Kennedy
+
+### b0095 (know)
+   Target_Child: my hands
+   Mother: your hands I know look at that
+   Mother: but when did you put those on there
+>> Target_Child: I don't [[know]]
+   Mother: it looks like your hands were dirty
+   Mother: or what do you think was on your hands that made these spots on the chalkboard
+
+### b0096 (know)
+   Mother: but it would still be nice to say we're thinking of them
+   Mother: because we are thinking of them aren't we
+   Target_Child: laughing about Anthony Anthony with you Ant
+>> Mother: I [[know]] I've been thinking about Anthony a_lot
+   Mother: and I sent cards to Mrs_Richardson
+   Mother: the head teacher at Mersey_Vale and Miss xxx
+
+### b0097 (think)
+   Participant: you know where you're that close to it
+   Participant: yeah
+   Participant: low I had I had thinking that the same height uhhuh I think a little higher yeah
+>> Participant: because I [[think]] although I can see you see the person
+   Participant: right
+   Participant: but if I sat up straight this cut off yeah
+
+### b0098 (think)
+   Father: you should tell that to Jennifer
+   Target_Child: these are all whales Jennifer
+   Father: that was a pretty good example
+>> Target_Child: I [[think]] this is a seal
+   Father: that's a seal
+   Father: it looks like a seal
+
+### b0099 (think)
+   Participant: tell airplane the airplane
+   Participant: my teacher directed science activity
+   Participant: this will finish up the tape
+>> Participant: here it's eleven thirty I don't [[think]] you do you wanna meet in my office
+   Participant: and then I'll have
+   Participant: but she knows you're here in the children
+
+### b0100 (know)
+   Investigator: some of them do like that one's a little more real
+   Mother: yeah
+   Investigator: or how about that
+>> Investigator: would she [[know]] the name of that
+   Mother: I don't think so
+   Mother: she hasn't really been exposed to icecream
+
+### b0101 (think)
+   Target_Child: put this on top
+   Mother: oh I don't think it will go on top Fraser
+   Target_Child: why
+>> Mother: because I [[think]] it might make it fall over
+   Target_Child: will it fall over
+   Mother: yeah
+
+### b0102 (know)
+   Mother: what
+   Mother: Jwww's costume
+   Target_Child: did I like it or not
+>> Mother: I don't [[know]]
+   Mother: it's looks like a Halloween costume though doesn't it
+   Mother: oh
+
+### b0103 (think)
+   Target_Child: yeah
+   Mother: whoa
+   Target_Child: what
+>> Mother: nah I don't [[think]] we play with that
+   Target_Child: xxx xxx
+   Target_Child: I wanna cover this one up
+
+### b0104 (think)
+   Mother: Baaee's coffee
+   Target_Child: eh going up ede juice
+   Mother: driving over the juice
+>> Mother: I [[think]] we oughta put some freight in your truck
+   Target_Child: freight
+   Mother: let's put some freight in the truck
+
+### b0105 (know)
+   Target_Child: nope
+   Investigator: no
+   Target_Child: I don't know
+>> Investigator: you don't [[know]]
+   Target_Child: there's a thousand toys at this toy store
+   Target_Child: and I bought whichever one I want with all my money
+
+### b0106 (think)
+   Mother: and with that he went on his way
+   Mother: whatever can he mean
+   Mother: he's just too haughty to teach me
+>> Mother: the caterpillar [[thought]] jealously
+   Mother: now a while later along came a bird
+   Mother: 
+
+### b0107 (think)
+   Mother: oh you don't have this one
+   Mother: this is a nice book
+   Mother: okay
+>> Target_Child: I [[think]] I have that one
+   Mother: oh no not this one
+   Mother: look come here
+
+### b0108 (know)
+   Mother: you should do some more nursery rhymes
+   Target_Child: the woman in the shoe
+   Mother: oh yes
+>> Investigator: oh yes and she had so many children she didn't [[know]] what to do
+   Investigator: do you think they were good children or bad children
+   Target_Child: it's bad children
+
+### b0109 (know)
+   Investigator: woah alright you can go ahead and press a buzzer for me
+   Investigator: there we go another great choice
+   Investigator: it's the same choice a great choice
+>> Investigator: okay you [[know]] how to count
+   Target_Child: one
+   Investigator: guess what the next one number is
+
+### b0110 (think)
+   Target_Child: yeah
+   Mother: because it was the wind wasn't it
+   Mother: and you can hear a balloon popping
+>> Mother: I [[think]] that was the right sounds for that film
+   Mother: was that right
+   Target_Child: no
+
+### b0111 (think)
+   Target_Child: okay
+   Target_Child: now get the tuna fish
+   Target_Child: and
+>> Mother: I [[thought]] we were having egg salad
+   Target_Child: egg salad
+   Mother: here's your sandwich right here
+
+### b0112 (know)
+   Target_Child: no
+   Mother: no will I help you
+   Target_Child: I know green
+>> Mother: how do you [[know]] green
+   Target_Child: I know that
+   Mother: yellow
+
+### b0113 (think)
+   Mother: does it look like a horse
+   Target_Child: no not like a pussy cat
+   Target_Child: horse now
+>> Mother: you [[think]] it looks more like a horse
+   Target_Child: a jumpity_jumpity_jumpity
+   Mother: a jumpy jumpy jumpy horse
+
+### b0114 (know)
+   Mother: yes
+   Mother: that's the light
+   Mother: Henry where's the light
+>> Mother: I don't [[know]] where is it point to it
+   Mother: the light where's the light
+   Mother: hey Henry
+
+### b0115 (know)
+   Target_Child: read Barney
+   Mother: Barney
+   Mother: what do you mean read Barney
+>> Mother: I don't [[know]] where Barney's gone
+   Mother: I think actually you left him at Grandma's
+   Investigator: what's that little purple thing
+
+### b0116 (know)
+   Father: they're good though
+   Mother: they're like five dollars and something like that
+   Father: they're good though
+>> Target_Child: I [[know]] I'm
+   Mother: I'm glad
+   Mother: but we we don't have one
+
+### b0117 (think)
+   Participant: mm
+   Participant: he gives everything a go really just depends on his humor on the day too
+   Participant: and if were did you see were there any that were brand new to him that you would have ever seen before
+>> Participant: I don't [[think]] so
+   Participant: no I don't think so
+   Participant: I mean some some some of them are a little harder to identify
+
+### b0118 (think)
+   Target_Child: he's going to broken his arm if he
+   Mother: he's gonna have a broken arm
+   Target_Child: he's going that arm will have a broken arm
+>> Investigator: you [[think]] so
+   Target_Child: yeah
+   Investigator: why'd he get broken
+
+### b0119 (know)
+   Participant: yes right away
+   Participant: there's no question about it
+   Participant: you know what I mean once you find out because I like it myself
+>> Participant: you [[know]] that way of
+   Participant: what
+   Participant: dealing
+
+### b0120 (know)
+   Target_Child: I know
+   Target_Child: we haven't got a seesaw have we
+   Father: 
+>> Target_Child: I [[know]] Dad
+   Target_Child: we could make a seesaw out_of here
+   Father: well
+
+### b0121 (know)
+   Participant: and whenever you see the red light flash
+   Participant: oh no sin that means I'm talking okay no
+   Participant: go in there clear
+>> Participant: come here I [[know]] what I'm doing Decky gonna show you something okay say hi
+   Participant: can you see that
+   Participant: same red that means that I'm talking okay now
+
+### b0122 (think)
+   Mother: oh
+   Mother: there they are
+   Mother: which one shall we stick first
+>> Mother: what do you [[think]]
+   Mother: oh_my_goodness
+   Mother: are you very tired
+
+### b0123 (know)
+   Mother: what are we gonna do when we get home then
+   Target_Child: eat
+   Mother: great
+>> Mother: ooh I [[know]] what that is
+   Mother: I know what that is
+   Mother: you know what else
+
+### b0124 (know)
+   Participant: don't by me
+   Participant: but she said that was her
+   Participant: i actually had to do quite of stunt this thing
+>> Participant: [[know]]
+   Participant: no not me then yeah
+   Participant: her jt yeah
+
+### b0125 (know)
+   Target_Child: Mummy's truck
+   Mother: Carl do you need a wee wee
+   Target_Child: Mummy's truck
+>> Mother: I [[know]] it's Mummy's truck
+   Mother: Carl but do you need a wee wee
+   Target_Child: no
+
+### b0126 (know)
+   Mother: who is it
+   Mother: is it face
+   Investigator: who's that on the telly Fraser
+>> Investigator: do you [[know]] who that is
+   Target_Child: yeah
+   Investigator: can you tell me
+
+### b0127 (think)
+   Mother: you hafta wash up before you go out
+   Sister: Mom Bro can do the dishes tonight
+   Brother: no
+>> Sister: I don't [[think]] it's fair you should be punished
+   Sister: you should hafta the dishes I'm not gonna xxx
+   Brother: I'm not gonna
+
+### b0128 (think)
+   Target_Child: I know
+   Target_Child: there's some in here
+   Mother: I don't know if that's for playing
+>> Mother: I don't [[think]] there are toys in there
+   Mother: no
+   Mother: no toys
+
+### b0129 (know)
+   Mother: do I hafta eat all my dinner up first
+   Target_Child: yeah
+   Target_Child: these and these
+>> Mother: do you [[know]] what that is
+   Mother: Ruth
+   Target_Child: now this my dinner
+
+### b0130 (know)
+   Target_Child: we did this
+   Mother: oh my what is that
+   Mother: can you bring that over here
+>> Mother: I don't [[know]] if Ryan has ever seen that
+   Investigator: yeah what is that
+   Mother: what is that
+
+### b0131 (know)
+   Investigator: what about this one
+   Target_Child: g guitar
+   Target_Child: I don't know
+>> Investigator: you don't [[know]]
+   Investigator: do you play music
+   Target_Child: no
+
+### b0132 (know)
+   Mother: I'm gonna hafta watch that movie with you so I can see what you mean
+   Target_Child: because even duck bills have some
+   Target_Child: uhoh Mot
+>> Mother: you [[know]] more about dinosaurs than I do
+   Target_Child: excuse me I don't want this in the way
+   Mother: 
+
+### b0133 (think)
+   Target_Child: hey dad today is Ground hog day
+   Father: is it really
+   Target_Child: uhuh
+>> Father: what do you [[think]] the groundhog's gonna do if he looks out at this what do you think
+   Target_Child: dad is it sunny
+   Target_Child: no
+
+### b0134 (know)
+   Target_Child: xxx
+   Mother: do you know what this is
+   Target_Child: yes
+>> Target_Child: I [[know]] this is
+   Mother: what is it
+   Target_Child: it's a xxx xxx doopydoo
+
+### b0135 (think)
+   Participant: these the pieces like this this thing works with batteries
+   Participant: little murder
+   Participant: yeah they good they they they problem
+>> Participant: lemme see I think it's working I [[think]] this one works because few of them don don't work like some of them had something wrong
+   Participant: well I hope it works
+   Participant: oh shit right wow
+
+### b0136 (think)
+   Investigator: thank_you
+   Target_Child: you welcome
+   Target_Child: xxx here we go
+>> Mother: I [[think]] he said here we go
+   Mother: xxx
+   Target_Child: look
+
+### b0137 (think)
+   Investigator: that's cute I saw that you were like xxx on to the xxx
+   Mother: no
+   Investigator: has he seen them before though
+>> Mother: he's seen I [[think]] all of these before
+   Mother: with the previous you_know with our previous visits I'm pretty sure he's seen
+   Mother: this one he's the bear he was once upon a time kind_of interested in it because he has a similar bear at home but he hasn't really played with that bear
+
+### b0138 (think)
+   Target_Child: crashed
+   Mother: crashed
+   Target_Child: yelk
+>> Mother: what do you [[think]] Gramma's gonna wanna do when she gets here
+   Target_Child: I don't know
+   Target_Child: what she wants a make
+
+### b0139 (know)
+   Target_Child: yeah
+   Target_Child: yeah
+   Mother: where's the paints
+>> Target_Child: don't [[know]]
+   Mother: I don't know where the paints are either
+   Target_Child: now I can't do any more
+
+### b0140 (think)
+   Mother: 
+   Mother: you're a clever boy
+   Mother: what a clever boy
+>> Mother: I don't [[think]] you're wanting to walk with them you want to put them down and then walk don't you
+   Brother: 
+   Mother: good boy good balance
+
+### b0141 (know)
+   Target_Child: the monkey went wee down the elephants trunk
+   Target_Child: wee
+   Target_Child: what_about the monkey monkey monkey monkey monkey monkey monkey monkey monkey
+>> Target_Child: do you [[know]] the song
+   Target_Child: fair
+   Target_Child: to see the
+
+### b0142 (know)
+   Target_Child: four snakes
+   Mother: yes
+   Mother: what's coming now
+>> Target_Child: I don't [[know]]
+   Mother: they're called flamingos
+   Target_Child: yes
+
+### b0143 (think)
+   Brother: wash my hands and my face
+   Father: should I put the kids to bed early tonight or should I let them watch T V xxx or what
+   Target_Child: no I wanna play outside with Bro
+>> Mother: I [[think]] they should definitely be in bed by eight
+   Mother: both of them
+   Sister: xxx they've been going to bed wicked late xxx
+
+### b0144 (think)
+   Mother: mhm
+   Target_Child: look he
+   Target_Child: look that's Noonoo spinning
+>> Mother: do you [[think]] he's copying Po
+   Target_Child: yeah
+   Mother: oh look
+
+### b0145 (think)
+   Target_Child: it's not soft
+   Target_Child: it's hard
+   Mother: tis hard
+>> Mother: that's why I don't [[think]] you should really take it to bed with you because you might lie on it and hurt yourself in the night
+   Mother: and it's also it's very small as well
+   Mother: so you'd better just leave it on the side there
+
+### b0146 (know)
+   Target_Child: a big poo
+   Mother: yes
+   Mother: you have haven't you
+>> Mother: Mummy didn't [[know]]
+   Mother: because Mummy can't smell
+   Target_Child: yes
+
+### b0147 (know)
+   Unidentified: they ever have the xxx school
+   Unidentified: they probably wouldn't mind the xxx
+   Unidentified: well xxx out there true
+>> Mother: I [[know]]
+   Mother: so don't
+   Unidentified: do you have your power on there
+
+### b0148 (know)
+   Mother: well just be gentle with it because it's not going to last very long
+   Mother: xxx
+   Target_Child: Mummy watch
+>> Target_Child: you [[know]] what this xxx
+   Target_Child: this
+   Mother: rocket
+
+### b0149 (know)
+   Mother: hey cute cat
+   Target_Child: have a crayon for you
+   Mother: thanks
+>> Mother: do kitty cats [[know]] how to color
+   Target_Child: ha yyy ha
+   Mother: ha ha ha
+
+### b0150 (know)
+   Mother: let's leave them there to cool them
+   Mother: right
+   Target_Child: I want the biggest one
+>> Mother: yeah I [[know]] you do
+   Target_Child: you're not having the biggest one
+   Mother: 
+
+### b0151 (know)
+   Child: 
+   Target_Child: ah
+   Target_Child: ah da
+>> Child: and do you [[know]] oh
+   Child: xxx it saying even when she's out the back
+   Child: even even if she's
+
+### b0152 (know)
+   Mother: hm
+   Target_Child: a Daddy's home
+   Mother: yes
+>> Mother: I [[know]] Daddy's home
+   Mother: but Daddy's upstairs isn't he
+   Target_Child: watch newspaper
+
+### b0153 (know)
+   Target_Child: yyy yyy
+   Mother: do you know where six and seven is
+   Target_Child: seven
+>> Mother: I don't [[know]] no I don't think it's under there honey
+   Target_Child: yyy train
+   Mother: here move your puzzle so you can play with your train
+
+### b0154 (think)
+   Target_Child: is Dora funny
+   Mother: think she's funny
+   Target_Child: yeah
+>> Mother: I [[think]] she's very good
+   Target_Child: xxx
+   Mother: this is hard work this
+
+### b0155 (know)
+   Investigator: it's sticky sweetie
+   Investigator: and then putting your hands on the carpet
+   Investigator: isn't it
+>> Investigator: you [[know]] what you hafta do
+   Investigator: you hafta wash them now
+   Investigator: ooh
+
+### b0156 (know)
+   Participant: did you finish your coconut pan
+   Participant: no
+   Participant: you still have some
+>> Participant: oh you love that coconut Patty you [[know]] what else we're gonna have with this
+   Participant: ice coffee
+   Participant: we have ice cream ice cream
+
+### b0157 (know)
+   Investigator: so you belong to the chess club that meets here
+   Target_Child: yup
+   Investigator: does it have unintelligible
+>> Target_Child: not that I [[know]] of
+   Investigator: unintelligible
+   Target_Child: well I do not know because I do not go to this school
+
+### b0158 (think)
+   Target_Child: mhm
+   Mother: I think we've got enough with Purdie actually don't you
+   Target_Child: Purdie likes donkeys
+>> Mother: oh I don't [[think]] Purdie has ever seen a donkey Thomas
+   Mother: but no
+   Mother: I couldn't imagine Purdie would really like a donkey in the garden
+
+### b0159 (know)
+   Mother: xxx
+   Target_Child: huh
+   Investigator: you know that xxx the road that you drive the kind that you needta put money
+>> Mother: yeah you [[know]] and daddy hasta pay the man
+   Mother: it's called a toll road
+   Mother: or at least that's what they useta call it
+
+### b0160 (think)
+   Target_Child: this is all dirty
+   Target_Child: I wanna
+   Father: yeah
+>> Father: I [[think]] it'd be better in the box Helen
+   Target_Child: okay
+   Father: here why don't you put everything in the box
+
+### b0161 (know)
+   Mother: and then we read a book
+   Mother: what do we read
+   Target_Child: not know
+>> Mother: you don't [[know]]
+   Mother: we read anything don't we
+   Mother: look
+
+### b0162 (think)
+   Mother: now we can put this one on you
+   Mother: and then we'll get
+   Target_Child: those ones are Jwww's
+>> Mother: do you [[think]]
+   Mother: these ones are Jwww's
+   Mother: are they
+
+### b0163 (know)
+   Participant: now look Mikaela cookies
+   Participant: she knows what a cookie is
+   Participant: she probably knows what bread is but I don't feed her bread just because she could choke
+>> Participant: so that's probably not something she would [[know]] about
+   Participant: she knows what spaghetti is but that doesn't look like spaghetti
+   Participant: I don't feed him cheese because Michael is allergic
+
+### b0164 (think)
+   Mother: you won't eat your supper
+   Target_Child: don't talk when I have a mouthful
+   Investigator: is that a good rule
+>> Target_Child: do you [[think]]
+   Mother: that's what my mother always told me so
+   Investigator: I guess it must be a good rule
+
+### b0165 (know)
+   Father: I eight the sand
+   Father: I one the snakes
+   Target_Child: I three the snakes
+>> Father: you [[knew]] if you go up one that makes the other guy come up back onto the bad numbers right
+   Father: what are the bad numbers the guy of the numbers of the guy who loses the game
+   Target_Child: six
+
+### b0166 (think)
+   Target_Child: there
+   Mother: whoops
+   Mother: that's I think that's his leg Liz
+>> Mother: I [[think]] that's doggie's leg isn't it
+   Target_Child: oh
+   Mother: are you going to put his other ear in here
+
+### b0167 (think)
+   Mother: on Mountain Gray Graylock
+   Mother: who do you think that is
+   Mother: I don't think that's Aladar do you
+>> Target_Child: I [[think]] it is it looks like Aladar to me
+   Mother: see it kinda looks like Aladar but then why would he have such a mean face
+   Mother: I think it is Aladar because look it's the same one
+
+### b0168 (think)
+   Mother: well who's looking after you
+   Target_Child: my Mama
+   Target_Child: and my Mummy
+>> Mother: but I [[thought]] you said she's gone to school
+   Target_Child: her Mummy is gonna pick me up
+   Mother: is she
+
+### b0169 (think)
+   Mother: he could be like Dipsy wearing a hat
+   Mother: you've gotta guess what has happened because we've we've no sound have we
+   Investigator: what do you think is happening Thomas
+>> Target_Child: going a rain on Tinky_Winky I [[think]]
+   Mother: it's going to rain on Tinky_Winky you think
+   Target_Child: yes
+
+### b0170 (think)
+   Mother: oh that's an iron
+   Mother: iron I I begins I stands for iron letter I
+   Mother: iron is a tool that we use to make clothes look nice
+>> Mother: I [[think]] it could must go near the letter I don't you think
+   Mother: well that's J
+   Mother: this is where letter I is
+
+### b0171 (think)
+   Target_Child: uhhuh
+   Investigator: oh my
+   Investigator: it looks like a big foundation
+>> Investigator: now I [[think]] it should go up
+   Investigator: okay
+   Target_Child: thank you
+
+### b0172 (know)
+   Target_Child: uhhuh
+   Investigator: uhhuh
+   Investigator: look here is a television
+>> Target_Child: I don't [[know]] where to put the tellie down
+   Investigator: where do you think it should go
+   Investigator: uhhuh
+
+### b0173 (think)
+   Mother: oh
+   Mother: that's just
+   Mother: well
+>> Mother: just a bit of plastic I [[think]]
+   Mother: nice
+   Target_Child: xxx
+
+### b0174 (know)
+   Mother: wow
+   Mother: that sounds fun
+   Mother: what's on Mars
+>> Mother: do you [[know]]
+   Target_Child: she know Primrose knows
+   Mother: what
+
+### b0175 (know)
+   Mother: come on
+   Mother: what letter's that
+   Mother: Helen
+>> Mother: you [[know]] what this is
+   Mother: can you sit on the chair properly please
+   Mother: what is it
+
+### b0176 (think)
+   Investigator: body parts
+   Mother: I mean
+   Mother: I think sometimes she knows nose
+>> Mother: and I [[think]] sometimes she knows feet
+   Mother: because we talk about noses and feet
+   Mother: a lot for some reason
+
+### b0177 (think)
+   Mother: but then he frowned
+   Mother: I can't go on a vacation he thought because I don't have any money
+   Mother: and then he thought again and he smiled
+>> Mother: I know he [[thought]]
+   Mother: I'll get a job
+   Mother: and so the following morning he rushed off and got a job with a farmer milking cows
+
+### b0178 (know)
+   Mother: yeah
+   Investigator: okay
+   Mother: why don't we try that one
+>> Mother: because she really only [[knows]] like one color that
+   Mother: she knows like purple
+   Investigator: 
+
+### b0179 (think)
+   Investigator: chocolate
+   Investigator: yummy
+   Target_Child: he's dancing in this one
+>> Investigator: you [[think]] he's dancing in this one
+   Target_Child: yeah
+   Investigator: what is he wearing
+
+### b0180 (know)
+   Investigator: huh
+   Target_Child: xxx ready
+   Target_Child: ready go
+>> Investigator: you [[know]] what this is Shem
+   Target_Child: yeah
+   Mother: clothespin
+
+### b0181 (think)
+   Mother: mm sketti
+   Investigator: did you look at any of the books
+   Mother: we did just for a moment
+>> Mother: I [[think]] we looked at this one
+   Mother: and she was kind of interested in feeling it
+   Mother: but when I started reading it she wasn't really interested
+
+### b0182 (think)
+   Participant: you have for supper
+   Participant: rice rice
+   Participant: and what else
+>> Participant: I [[think]] you got funny
+   Participant: what else did you eat with your supper
+   Participant: cheese
+
+### b0183 (think)
+   Mother: said a voice behind a rock
+   Mother: I promise said Tricky
+   Mother: when his friends came out Tricky really laughed he had certainly learnt his lesson
+>> Mother: don't [[think]] I would have learnt my lesson from that but never mind
+   Mother: you want it
+   Mother: gonna see the dinosaurs on the back
+
+### b0184 (know)
+   Participant: but you know
+   Participant: oh don't you xxx
+   Participant: no
+>> Participant: and you [[know]] what other letters you know
+   Participant: and I know this that around
+   Participant: yeah that shapes isn't it
+
+### b0185 (know)
+   Investigator: yeah
+   Mother: I think she would have been more interested in that and then
+   Mother: she she didn't seem to get the tool thing
+>> Mother: I don't [[know]] why
+   Mother: that was kind of weird
+   Mother: she didn't seem to be interested in that
+
+### b0186 (think)
+   Participant: yeah
+   Participant: he mustn't do that
+   Participant: no
+>> Participant: I [[think]] he gonna do it again
+   Participant: Dragon Land
+   Participant: Dragon land
+
+### b0187 (know)
+   Investigator: and then we're gonna read
+   Investigator: okay
+   Target_Child: okay
+>> Investigator: cause I [[know]] you like to read
+   Target_Child: she's
+   Investigator: tell me about this
+
+### b0188 (know)
+   Target_Child: 
+   Target_Child: 
+   Target_Child: hm
+>> Investigator: do you [[know]] what fruit this is
+   Investigator: this is an orange
+   Target_Child: orange
+
+### b0189 (think)
+   Target_Child: no
+   Mother: yeah
+   Target_Child: left me
+>> Mother: [[think]]
+   Mother: don't you think
+   Target_Child: not all of it
+
+### b0190 (know)
+   Mother: who else do you know who else is reading the orange ones
+   Target_Child: no
+   Mother: no
+>> Mother: you don't [[know]] who's on orange level
+   Mother: who changes their reading book the same day as you
+   Target_Child: Lwww does
+
+### b0191 (think)
+   Mother: meow
+   Mother: meow
+   Mother: meow
+>> Mother: does Pepper [[think]] it's a cat
+   Grandmother: Pepper thinks it's good to scratch against
+   Mother: Meow
+
+### b0192 (know)
+   Adult: yeah no one there to play basketball with
+   Target_Child: oh god how much do we have left
+   Adult: where did she go
+>> Adult: I don't [[know]] where all those friends went
+   Adult: all alone whether you like it or not alone will be something you'll be quite a lot
+   Target_Child: they're monsters
+
+### b0193 (think)
+   Mother: 
+   Target_Child: they're nearly all the same these
+   Target_Child: just that one
+>> Mother: why do you [[think]] it's that one
+   Target_Child: because it's got a circle and that one has
+   Mother: that's right
+
+### b0194 (know)
+   Target_Child: 
+   Target_Child: where's Cwww
+   Mother: xxx
+>> Mother: I don't [[know]]
+   Mother: she's not in that picture is she
+   Target_Child: no
+
+### b0195 (think)
+   Participant: there are things with this child that I'm working on
+   Participant: she's not sitting well on her own yet
+   Participant: she never gets into a seated position on her own
+>> Participant: and at home I'm I [[think]] more physical with her than I was here and try and putting her in that seated position and giving her a toy to play with or reading a book together or doing something to work on those developmental things that I think she may be a little bit behind on
+   Participant: and I didn't do that as much here
+   Participant: how do you xxx
+
+### b0196 (think)
+   Target_Child: I need a fork
+   Mother: I don't know what
+   Brother: I both of them said I feel like I'm getting smoked up
+>> Brother: and I [[think]] I'm coming down with Santa on me
+   Mother: oh
+   Brother: and I'm gonna get all black on him
+
+### b0197 (know)
+   Mother: that's it
+   Mother: mummie broke your train
+   Target_Child: broke train
+>> Mother: I [[know]]
+   Mother: bad mummie
+   Target_Child: xxx
+
+### b0198 (think)
+   Father: do you wanna show me
+   Target_Child: yeah
+   Target_Child: how do you do it
+>> Father: I don't [[think]] it'll work with those feathers
+   Target_Child: what kind of feathers do we need
+   Father: I don't know
+
+### b0199 (think)
+   Target_Child: one two three xxx eleven
+   Target_Child: you're not here
+   Target_Child: I'll go
+>> Target_Child: I [[think]] she's in the cupboard
+   Target_Child: no
+   Target_Child: I think
+
+### b0200 (know)
+   Target_Child: mama
+   Mother: look at all that rice
+   Mother: you say xxx you ate it
+>> Mother: come on Brenda you [[know]] to finish yours
+   Sister: I didn't eat this
+   Mother: nuhhuh
+
+### b0201 (think)
+   Father: huh
+   Target_Child: what do the fixed guns say
+   Target_Child: when you hafta fix guns
+>> Father: I don't [[think]] guns talk
+   Target_Child: they do too
+   Target_Child: they say
+
+### b0202 (think)
+   Target_Child: mhm
+   Target_Child: but the bridge is on the other side
+   Mother: oh
+>> Target_Child: mom do you [[think]]
+   Mother: xxx
+   Target_Child: xxx
+
+### b0203 (think)
+   Mother: who's in there
+   Mother: who is that
+   Mother: who is in there
+>> Mother: no I [[think]] you were right the first time
+   Mother: who's in there
+   Mother: who is that
+
+### b0204 (know)
+   Participant: put this back okay
+   Participant: what always amazes me is there's an anglo Saxon spelling for all of the other names of countries
+   Participant: it seems as if almost every other country spelled their Finn oh good
+>> Participant: spell the names the city not differently than you [[know]] what
+   Participant: the united states I ate all my dinner
+   Participant: look oh good look yeah
+
+### b0205 (think)
+   Target_Child: look on house
+   Mother: yeah
+   Mother: there's a house on Teletubbies
+>> Mother: oh I [[think]] the house is going now isn't it
+   Mother: two
+   Target_Child: it's going
+
+### b0206 (think)
+   Target_Child: no Mummy
+   Target_Child: but Mummy do you want another one
+   Mother: do you think I've got room in my tummy
+>> Target_Child: I [[think]] yes
+   Mother: will you choose another small one for me please
+   Mother: not that one
+
+### b0207 (know)
+   Participant: so is she using the spoons on her own or
+   Participant: no we're feeding her
+   Participant: but we've just started letting her have a spoon
+>> Participant: and you [[know]] to try and start encourage her to feed herself
+   Participant: mean it's very early yet
+   Participant: but just let her feed her like that
+
+### b0208 (know)
+   Participant: do you I love it
+   Participant: depends upon how much mommy lets me do on my own
+   Participant: oh who needs a tissue now huh let's not eat it
+>> Participant: yeah I [[know]] it
+   Participant: do you think she knows the utensils does she use those yet
+   Participant: yes
+
+### b0209 (know)
+   Mother: hm
+   Mother: that's not right is it
+   Target_Child: it's how I do yoyoing
+>> Mother: how do you [[know]] about x-rays Helen
+   Target_Child: because I do
+   Mother: how
+
+### b0210 (know)
+   Target_Child: two yocks
+   Investigator: awesome job
+   Investigator: thank you for bearing with me with these made up words
+>> Investigator: I [[know]] that's silly
+   Investigator: 
+   Investigator: you're ready with that buzzer
+
+### b0211 (think)
+   Mother: yeah
+   Mother: so that would probably be the one
+   Mother: he's really into mice these days
+>> Mother: but I don't [[think]] there's any mice here
+   Mother: so no probably not
+   Investigator: okay
+
+### b0212 (know)
+   Mother: whose birthday in March
+   Target_Child: March
+   Mother: oh I'll tell you whose is in February
+>> Mother: do you [[know]] who
+   Target_Child: yeah
+   Mother: who
+
+### b0213 (know)
+   Child: we should get another white one shouldn't we
+   Teacher: yes
+   Teacher: I know
+>> Teacher: they're very expensive to buy you [[know]] these things
+   Child: I know but the white one was given to us wasn't it
+   Teacher: yes it was was it was it me who bought the white one
+
+### b0214 (know)
+   Father: how_about that
+   Target_Child: I know
+   Target_Child: let's put all the jewelry that we have in here and we'll we'll call it the Jewelry Box
+>> Target_Child: daddy I [[know]] that when we have our bedtime snack you could do it
+   Father: let's get our covers up right
+   Target_Child: no covees
+
+### b0215 (think)
+   Target_Child: look but I don't sink yyy she has paint
+   Target_Child: yyy
+   Target_Child: yyy yyy
+>> Target_Child: look yyy the problem is I [[think]] we need to find a dog book
+   Mother: we need to find a dog book
+   Target_Child: look yyy
+
+### b0216 (think)
+   Mother: where
+   Mother: oh
+   Mother: xxx go all the way down to your shoes
+>> Mother: I [[think]] it's out_of there now
+   Mother: now you just have these two
+   Mother: wanna build something
+
+### b0217 (think)
+   Mother: oh what's here
+   Target_Child: here
+   Target_Child: tigers
+>> Mother: oh it does kind of look like a tiger but that's I don't [[think]] you know this one
+   Mother: this is an anteater
+   Mother: anteater
+
+### b0218 (think)
+   Mother: ring
+   Mother: you'll hafta answer
+   Mother: find out
+>> Mother: I [[think]] it might be
+   Mother: ring
+   Target_Child: answer it
+
+### b0219 (know)
+   Participant: oh it's pretty slow
+   Participant: it's a pretty slow
+   Participant: it's pretty pretty
+>> Participant: you [[know]] how to say
+   Participant: pretty buddy
+   Participant: yeah buddy
+
+### b0220 (know)
+   Investigator: you were pointing out a_lot_of trucks to her
+   Mother: we've seen all of them
+   Mother: but she doesn't use the words for them
+>> Mother: she only [[knows]] fire engine and truck
+   Mother: the dump truck she knows
+   Investigator: but not a crane
+
+### b0221 (think)
+   Mother: let me just have a little look
+   Mother: no
+   Mother: I think it just
+>> Mother: I [[think]] that's the way it is now Thomas don't you
+   Target_Child: yeah
+   Mother: here you are
+
+### b0222 (know)
+   Participant: oh you xxx
+   Participant: okay
+   Participant: this is high
+>> Participant: I [[know]] it's really hard
+   Participant: but I bathed
+   Participant: then I went out
+
+### b0223 (think)
+   Target_Child: this is one tomorrow
+   Mother: is it
+   Target_Child: for you
+>> Mother: I [[think]] you should give all the kids a sip of that because they'll love it
+   Target_Child: what
+   Mother: there
+
+### b0224 (think)
+   Target_Child: no
+   Mother: oh
+   Mother: silly me
+>> Mother: I [[thought]] they could talk
+   Target_Child: well they can't
+   Mother: can Helen talk
+
+### b0225 (think)
+   Target_Child: play with me
+   Mother: where do you think he's from
+   Target_Child: uh
+>> Mother: do you do you [[think]]
+   Mother: when he doesn't live in a cage where do you think he lives
+   Target_Child: out here
+
+### b0226 (know)
+   Mother: that's the stovetop
+   Mother: the oven is underneath the stove
+   Mother: in the front of the stove
+>> Mother: I [[know]]
+   Mother: I don't let you play in the kitchen much
+   Mother: it's right here
+
+### b0227 (think)
+   Mother: hm
+   Mother: okay
+   Mother: mkay
+>> Mother: oh I [[think]] he has a special gift for Dada
+   Mother: www
+   Mother: okay so xxx
+
+### b0228 (know)
+   Mother: there wasn't a_lot of people but I figured
+   Target_Child: what
+   Mother: some people were gone
+>> Mother: you know last week was you [[know]] Memorial_Day so a_lot of people are gone
+   Father: yeah
+   Mother: and this week well summer
+
+### b0229 (know)
+   Target_Child: ow
+   Target_Child: 
+   Mother: shouldn't have started this should I
+>> Mother: do you [[know]] what Fraser
+   Target_Child: ow
+   Target_Child: 
+
+### b0230 (think)
+   Mother: the big one is Hopper and the kind of mean one is Thumper
+   Target_Child: you don't know the other ones
+   Mother: I don't know if they have any names
+>> Mother: they just call them grasshoppers I don't [[think]] they have names
+   Mother: do you remember who does Flick go to get in the movie
+   Target_Child: the circus
+
+### b0231 (think)
+   Mother: that's a special backpack Ethan
+   Mother: let's see if we could fix it
+   Mother: is it bothering you
+>> Mother: I [[think]] it's too
+   Mother: it's too big
+   Mother: it's too big for Ethan
+
+### b0232 (think)
+   Investigator: okay
+   Investigator: no it's okay
+   Investigator: I know some people do it differently
+>> Investigator: I [[think]] I just do it a little differently
+   Investigator: but no worries
+   Investigator: okay
+
+### b0233 (know)
+   Mother: that'd be great if you wanted to come then
+   Grandmother: hm
+   Grandmother: well we'd like to have you
+>> Grandmother: you [[know]] if you'd like to go with us
+   Grandmother: xxx one or two or
+   Mother: maybe
+
+### b0234 (think)
+   Investigator: he might look interested in them but I guess
+   Mother: I don't know yeah I don't know if he's only going for it because he knows that's she has one in particular that she carries around with her all the time
+   Mother: and you_know and it has a you_know she has a blanket that is kind of her little security thing
+>> Mother: and I [[think]] he might want it because she always has it
+   Mother: I don't really know
+   Mother: the toy itself I don't know if he would be really interactive you_know and try to
+
+### b0235 (think)
+   Mother: hey
+   Target_Child: 
+   Mother: don't do that
+>> Investigator: what do you [[think]] her favorite food is
+   Target_Child: xxx key
+   Investigator: at this point
+
+### b0236 (know)
+   Participant: please that chicken gravy on my
+   Participant: you really gotta be kidding
+   Participant: want the chicken
+>> Participant: yeah i [[know]]
+   Participant: can someone can Jeffrey will you pass the butter please
+   Participant: thank you hmm
+
+### b0237 (know)
+   Mother: oh is she going
+   Mother: oh you can stay watch out watch out watch out
+   Mother: look at this here
+>> Mother: do you [[know]] what that is Sarah what's over here
+   Mother: how do you wanna see who's here
+   Mother: is it a you wanna come see you wanna come see you can bounce it in your face your head okay
+
+### b0238 (think)
+   Mother: she brought some toys
+   Mother: want ta see what kind of toys she has
+   Target_Child: yeah
+>> Mother: yeah I [[thought]] so
+   Investigator: want ta come down here
+   Mother: go ahead
+
+### b0239 (know)
+   Mother: because she wanted to
+   Target_Child: yeah
+   Target_Child: because what happens if you did
+>> Mother: I don't [[know]]
+   Mother: what happens
+   Target_Child: a knight will come and rescue ya
+
+### b0240 (think)
+   Target_Child: yeah I did
+   Mother: didn't you make a picture of this for mommy
+   Target_Child: no
+>> Mother: I [[thought]] you did
+   Sibling: mom
+   Target_Child: I did
+
+### b0241 (think)
+   Target_Child: maybe today we will go camping in the morning
+   Father: do you mean tomorrow morning
+   Target_Child: yeah
+>> Father: well I don't [[think]] we can go tomorrow
+   Target_Child: on Sunday we can Sunday
+   Target_Child: we can go camping
+
+### b0242 (know)
+   Participant: does she eat them for real
+   Participant: she pizza and ice cream
+   Participant: most of the stuff she does not eat
+>> Participant: she's very picky beans she recognized because her you [[know]] family eats beans
+   Participant: she just doesn't
+   Participant: but yeah most of the the stuff she wouldn't eat though
+
+### b0243 (think)
+   Teacher: that's a sensible truck
+   Teacher: do you think so Gerrold
+   Child: mhm
+>> Teacher: do you [[think]] you could maybe make one like that
+   Child: I don't know
+   Teacher: would you like to make one like that
+
+### b0244 (think)
+   Target_Child: well I won't miss you
+   Mother: you're not gonna miss me
+   Target_Child: no
+>> Mother: I [[think]] you should stay at home
+   Target_Child: no
+   Mother: don't go to school
+
+### b0245 (know)
+   Mother: she is eating
+   Mother: which one is she eating
+   Mother: I don't know
+>> Mother: you don't [[know]]
+   Mother: okay
+   Mother: what about she is swinging
+
+### b0246 (know)
+   Target_Child: oh my sugar my sugar xxx
+   Mother: your tea spilled huh
+   Target_Child: Mom I need a spoon of the sugar
+>> Mother: I don't [[know]] where your red spoon went
+   Mother: maybe under your leg
+   Target_Child: I don't know where it is
+
+### b0247 (think)
+   Mother: d'you wanna try to eat a piece of pepper
+   Target_Child: no
+   Target_Child: xxx
+>> Mother: ooh I [[think]] I'm gonna make spicy fried rice
+   Mother: that's what I'm gonna make
+   Mother: with black bean sauce
+
+### b0248 (think)
+   Investigator: you've got plenty of pills
+   Mother: eleven pounds the prescription was xxx
+   Investigator: oh crikey eleven pounds
+>> Mother: I [[think]] because there was two items on it
+   Investigator: oh gosh
+   Mother: the painkillers and the xxx
+
+### b0249 (think)
+   Investigator: they're called a pilot
+   Target_Child: I know
+   Investigator: okay
+>> Investigator: what do you [[think]] he wants to be when he grows
+   Investigator: I mean
+   Investigator: sorry
+
+### b0250 (think)
+   Investigator: what do you think
+   Investigator: where can we put them
+   Investigator: in front of the house
+>> Investigator: what do you [[think]] is in the sacks
+   Investigator: what do you think could be in there
+   Target_Child: don't know
+
+### b0251 (think)
+   Grandmother: the the way Ellie's done it is to have lots of paint on the paper
+   Grandmother: and then she's just getting it around on there
+   Mother: I think it would work on that one then
+>> Mother: yeah I [[think]]
+   Friend: it they're
+   Mother: flying flying
+
+### b0252 (know)
+   Participant: it's what i want
+   Participant: stop out with food
+   Participant: you going to bed at eight o'clock
+>> Participant: still soon as there I go comes on I [[knew]] it was gonna happen
+   Participant: you're too much
+   Participant: you're too much
+
+### b0253 (think)
+   Target_Child: yyy
+   Mother: maybe daddy can do it like this
+   Mother: mommy's not very good
+>> Mother: I [[think]] you're better
+   Target_Child: xxx
+   Target_Child: xxx that
+
+### b0254 (know)
+   Target_Child: who
+   Investigator: who is missing
+   Target_Child: who is it
+>> Mother: I don't [[know]]
+   Investigator: who is it
+   Target_Child: who
+
+### b0255 (think)
+   Participant: come yours your bangs there
+   Participant: thank you
+   Participant: the back and what mommy does with your fingernails huh
+>> Participant: when you've been in the garage I [[think]] it's kind of a big nail brushed up are her nails dirty her hair down her hair's away
+   Participant: well why don't you pull her her arm down
+   Participant: see and hold her arm like mommy holds yours
+
+### b0256 (know)
+   Investigator: is that I'm not familiar with those
+   Investigator: are they just like they they like name things for you
+   Mother: yeah it's like interactive
+>> Mother: in that you [[know]] they there's like a light switch
+   Mother: and you hit the button
+   Mother: on off on off
+
+### b0257 (think)
+   Mother: have we got a
+   Mother: oh
+   Mother: we've got a Mummy
+>> Mother: I [[think]] we've got a mummie hen haven't we
+   Mother: a mummie chicken
+   Mother: in there
+
+### b0258 (know)
+   Investigator: I'll be back in another five minutes
+   Target_Child: what is that
+   Mother: machine
+>> Mother: well this is a bulletin board I [[know]] that
+   Mother: hm
+   Mother: are you doing that
+
+### b0259 (know)
+   Target_Child: oh no
+   Mother: never mind
+   Target_Child: where gone
+>> Mother: I don't [[know]]
+   Target_Child: think in lorry
+   Mother: you think it's in the lorry
+
+### b0260 (know)
+   Target_Child: yeah
+   Mother: wow
+   Target_Child: this is my soap eraser
+>> Mother: that's your soap eraser I [[know]] Mommy thought it was a bar of soap
+   Mother: does kinda look like a bar of soap doesn't it
+   Target_Child: it's a soap because I like to clean the dirt off in the play loft
+
+### b0261 (think)
+   Mother: what's over there
+   Target_Child: this thing is xxx
+   Mother: oh that's a um
+>> Mother: oh I [[think]] we get to do something else
+   Investigator: yeah you ready for another one
+   Target_Child: yeah
+
+### b0262 (know)
+   Mother: have you been singing christmas carol songs
+   Mother: yeah
+   Mother: what have you been singing
+>> Mother: do you [[know]]
+   Mother: can you remember
+   Target_Child: yeah
+
+### b0263 (think)
+   Mother: yes holding a spoon
+   Mother: do you think she's cooking
+   Target_Child: owl
+>> Mother: do you [[think]] Kanga's cooking dinner
+   Target_Child: owl are you
+   Target_Child: 
+
+### b0264 (think)
+   Investigator: kneeling down
+   Target_Child: oh I suppose he's looking for something
+   Target_Child: I suppose he's lost his other shoelace
+>> Investigator: where do you [[think]] this milk bottle should go
+   Target_Child: should be on should be on step
+   Target_Child: no she she's she's she's playing with her toy dolly
+
+### b0265 (know)
+   Target_Child: ooh
+   Target_Child: do it on
+   Mother: who sings that
+>> Target_Child: don't [[know]]
+   Mother: you don't know
+   Target_Child: Miss_blues
+
+### b0266 (think)
+   Investigator: hmm
+   Investigator: hmm
+   Investigator: there
+>> Investigator: I [[think]] the turkey goes in the oven
+   Target_Child: uhoh
+   Investigator: the spoon is out
+
+### b0267 (know)
+   Participant: yeah is great and all beautiful people
+   Participant: he does
+   Participant: great me you're great warren b julie christie goldie hunt Shampoo eye Shampoo Shampoo is now playing at lees at theater
+>> Participant: oh no Ma let's Abby we went to see Abby you did not see Abby so Abby's nice to [[know]]
+   Participant: there's something playing
+   Participant: when you came back went to see Ab then he went to see Ab you went to see Abby spaghetti sauce
+
+### b0268 (think)
+   Target_Child: Mommy why it's okay
+   Mother: because it is
+   Mother: what do you want on your hamburger Chi
+>> Target_Child: they'll [[think]] it's me
+   Target_Child: yeah
+   Mother: no
+
+### b0269 (think)
+   Target_Child: because you're the kid
+   Mother: I'm a kid
+   Mother: I'm the kid huh
+>> Mother: gee I [[think]] I'm gonna do this puzzle
+   Target_Child: wanna do your your puzzle on the ground xxx
+   Mother: hm
+
+### b0270 (know)
+   Target_Child: 
+   Investigator: Lola and her sister Peach
+   Investigator: do you think Lola's happy or sad now
+>> Investigator: ah do you [[know]] what it says here
+   Target_Child: orange juice
+   Investigator: it says
+
+### b0271 (think)
+   Target_Child: yeah
+   Teacher: okay
+   Teacher: it's another kind of story that I wanna see if you can tell
+>> Teacher: [[think]] you can make up a story about this
+   Teacher: to see what happens
+   Target_Child: he's gonna climb the tree
+
+### b0272 (know)
+   Father: missing the piece for Blue aren't we
+   Father: I don't know
+   Target_Child: yeah missing one piece left
+>> Father: yeah there's one piece left and we don't [[know]] where it is do we
+   Father: oh dear
+   Father: we'll hafta find it won't we
+
+### b0273 (think)
+   Target_Child: what's that
+   Mother: that's some sweetcorn
+   Mother: it's broken isn't it
+>> Mother: oh what do you [[think]] is in that tin
+   Mother: hm
+   Mother: baked beans isn't it
+
+### b0274 (know)
+   Investigator: yoghurt
+   Investigator: xxx
+   Target_Child: yeah
+>> Investigator: I'd like some fruit you [[know]] I have an even better idea
+   Investigator: I brought something with me
+   Target_Child: yeah
+
+### b0275 (think)
+   Mother: xxx
+   Mother: it might be an apple or a piece of toast
+   Mother: you know I can't tell what it is their eating
+>> Mother: I [[think]] they're all eating different things actually
+   Target_Child: xxx
+   Target_Child: Teletubbies are there
+
+### b0276 (know)
+   Participant: not a book would go in her mouth
+   Participant: my bookmark is mine
+   Participant: you know anything that's kind of lying around
+>> Participant: but yeah you [[know]] something like that
+   Participant: she would chew on rather than just put in her mouth
+   Participant: em not not so much soft toys again
+
+### b0277 (think)
+   Target_Child: they're so little
+   Target_Child: so little
+   Mother: well
+>> Mother: I [[think]] they fit this dolly don't they
+   Target_Child: put on
+   Mother: put it on
+
+### b0278 (know)
+   Mother: do you eat cheese
+   Target_Child: yeah
+   Mother: and that frog eats mice
+>> Mother: did you [[know]] that
+   Target_Child: yeah
+   Mother: and you're his friend
+
+### b0279 (know)
+   Target_Child: uhhuh
+   Mother: do you still wanna go to Al's this weekend
+   Father: I don't know
+>> Father: I'll let you [[know]] Saturday
+   Target_Child: why we going at Al's
+   Mother: Daddy thought that we might ride our bikes over on Sunday and eat breakfast at Al's and then go to your school and let you play
+
+### b0280 (think)
+   Mother: I mean
+   Mother: I don't know
+   Mother: that's that's an interesting question
+>> Mother: I didn't really [[think]] about it
+   Target_Child: vocalizes
+   Mother: I'd say he's least interested in the book
+
+### b0281 (think)
+   Mother: I hafta write your name on this
+   Mother: you wanna bring that to Manuela
+   Investigator: thank you Lily
+>> Mother: there are a couple of them you know that she may I [[think]] she says us and and I think she says our but I'm not sure so I didn't put it in
+   Target_Child: t has a pen on it
+   Mother: it has some pen marks on it
+
+### b0282 (know)
+   Mother: and look on that page there's a fly and a duck
+   Mother: what does a duck say
+   Target_Child: xxx
+>> Mother: I don't [[know]]
+   Mother: where
+   Mother: baa maa
+
+### b0283 (think)
+   Investigator: those are the balls that the little girl's holding
+   Investigator: which one do you you want
+   Target_Child: the little girl got some balls
+>> Investigator: what do you [[think]] she's doing with those balls
+   Target_Child: 
+   Investigator: which one shall we have next
+
+### b0284 (know)
+   Participant: this is the one
+   Participant: no
+   Participant: what is it
+>> Participant: you [[know]] what that is
+   Participant: that's road
+   Participant: what's that
+
+### b0285 (know)
+   Participant: if you said get the spoons or get the cans
+   Participant: would he do you think he he would know what you're talking about
+   Participant: no I don't think he knows objects
+>> Participant: I think he knows activities like he [[knows]] shake
+   Participant: and he knows Bucka Bucka Bucka like we he does this little thing
+   Participant: and we say Bucka Bucka and he'll Bucka Bucka usually when I'm holding him or bang bang mean he so he
+
+### b0286 (think)
+   Target_Child: it's ready
+   Mother: that was quick
+   Target_Child: there you go
+>> Mother: what do you [[think]] of that winnie
+   Target_Child: does he love it
+   Target_Child: how about food
+
+### b0287 (know)
+   Target_Child: yeah
+   Mother: that's a typewriter with no paper huh
+   Mother: what do you do with a typewriter
+>> Mother: do you [[know]]
+   Target_Child: yeah do them aaa
+   Target_Child: oh duh da
+
+### b0288 (know)
+   Mother: let's have a look
+   Mother: xxx have a look
+   Mother: oh
+>> Mother: don't [[know]] whether you're sposta get that out or not
+   Target_Child: yes
+   Mother: oh
+
+### b0289 (think)
+   Mother: the other house is far away
+   Mother: the round house is hard to reach for you because it's in the middle of the table
+   Target_Child: yeah
+>> Mother: I [[think]] for little children it's difficult to reach that house
+   Mother: mhm
+   Target_Child: for little girls
+
+### b0290 (know)
+   Mother: we won't tell him then
+   Mother: we'll keep it here
+   Mother: we won't show him
+>> Mother: he doesn't [[know]] that it's gone anyways
+   Target_Child: what
+   Mother: he's not noticed it's missing has he
+
+### b0291 (know)
+   Investigator: mhm
+   Investigator: what do you think this is
+   Target_Child: I don't know
+>> Investigator: you don't [[know]]
+   Investigator: yeah
+   Investigator: it's huge right
+
+### b0292 (know)
+   Father: little little drug store here
+   Father: some fast food places
+   Relative: yes
+>> Father: and a Chinese restaurant I did not even [[know]] about
+   Target_Child: gung
+   Relative: teriyaki steak
+
+### b0293 (know)
+   Participant: oh Jack how many p start here
+   Participant: never know it's here
+   Participant: so I'm sure I put it in here jexter who told you
+>> Participant: open my fist bag I'm looking for something I didn't [[know]] there were pennies in this
+   Participant: will you please put these pennies back in here
+   Participant: when you get through that's a bank that auntie marrie gave her where you going I think I'm going to the park
+
+### b0294 (think)
+   Mother: she likes
+   Investigator: does she ever try to read to her brother now or
+   Mother: no not yet
+>> Mother: he's too little I [[think]]
+   Investigator: that's pretty exciting to have him around
+   Mother: yes
+
+### b0295 (know)
+   Mother: can you say baseball
+   Mother: what
+   Mother: say hi
+>> Mother: you [[know]] you dangerous
+   Mother: xxx
+   Mother: you play with stuff
+
+### b0296 (know)
+   Investigator: you know
+   Investigator: xxx
+   Target_Child: xxx
+>> Mother: well she seems to be doing okay you [[know]]
+   Mother: but she's not outside
+   Mother: so she can't hurt herself
+
+### b0297 (think)
+   Participant: oh wow
+   Participant: that's really it's kind of disgusted
+   Participant: yeah no I was looking forward to it yeah
+>> Participant: we [[thought]] he'd be here dinner
+   Participant: he was really disappointed
+   Participant: he hi
+
+### b0298 (think)
+   Target_Child: the boat that noise
+   Mother: 
+   Target_Child: brumm
+>> Mother: I [[think]] that's a speed boat isn't it making that much noise
+   Mother: the man's riding the tiger
+   Mother: that's a bit dangerous isn't it
+
+### b0299 (know)
+   Target_Child: like if you lose your queen you can switch it out for a new queen
+   Target_Child: I do not know a lot about that
+   Target_Child: I do not know how many queens you can get or if you can only get one
+>> Target_Child: I do not [[know]]
+   Target_Child: I think that is it
+   Investigator: why would a player not move their king if they were in check
+
+### b0300 (think)
+   Mother: oh
+   Mother: he jumped off the end
+   Mother: help
+>> Mother: do you [[think]] he's alright
+   Target_Child: no
+   Mother: you'd better go and see
+
+### b0301 (know)
+   Participant: do it
+   Participant: swimming
+   Participant: shaky shaky
+>> Participant: I had like to know before we decide to go to Rally Sport I just would like to [[know]] if the mans are coming over right
+   Participant: so I know if I have to cook
+   Participant: that's right
+
+### b0302 (think)
+   Grandmother: do you think it's too finished it
+   Mother: looks like he it'll rip really easily
+   Mother: and then you'll have some very disappointed lings or very sad
+>> Grandmother: I [[think]] it's had its day
+   Mother: and he just pulled out the belt for your
+   Grandmother: my wizards costume
+
+### b0303 (know)
+   Father: oh whoa
+   Mother: oh careful
+   Father: that's really weird
+>> Father: I don't [[know]] why they
+   Father: because they don't
+   Father: that thing doesn't
+
+### b0304 (know)
+   Mother: so
+   Target_Child: I put it all in the sauce
+   Mother: so why were you upset in school today
+>> Target_Child: you [[know]] what we had for lunch
+   Mother: what
+   Target_Child: eggs
+
+### b0305 (think)
+   Target_Child: soap
+   Mother: yeah that's the kind of perfume
+   Target_Child: what's this
+>> Mother: I [[think]] maybe we call that a catalogue
+   Target_Child: catalogue
+   Target_Child: all gonie
+
+### b0306 (think)
+   Target_Child: Fireman_Sam
+   Mother: oh right
+   Target_Child: engine driver
+>> Mother: I was just thinking you had asked for you wooden train so I [[thought]] perhaps you were a train driver
+   Target_Child: hurrah
+   Target_Child: xxx
+
+### b0307 (think)
+   Mother: what are you going to wear
+   Target_Child: don't know
+   Mother: you don't know
+>> Target_Child: Mum do you [[think]] this will be a tunnel
+   Mother: do you want to wear that dress that we got the other day
+   Target_Child: which one other day
+
+### b0308 (know)
+   Target_Child: xxx we could fix it
+   Mother: you wanna fix it
+   Target_Child: yeah
+>> Mother: do you [[know]] how to fix it
+   Target_Child: yeah
+   Mother: there you go
+
+### b0309 (know)
+   Participant: do you have to match them
+   Participant: is that what you have to do
+   Participant: yeah
+>> Participant: you [[know]] what
+   Participant: Adam what this is
+   Participant: the last recording that we're gonna do
+
+### b0310 (think)
+   Mother: what's it's going to do
+   Mother: get wet
+   Mother: then it's gonna start rusting
+>> Mother: don't you [[think]]
+   Mother: yeah
+   Mother: I mean I wouldn't sit it outside for it to get rain though
+
+### b0311 (think)
+   Mother: is there another piece that can go on the other side then
+   Mother: how_about that one can that one work
+   Investigator: hey you got it good job
+>> Mother: now where does this one go you [[think]]
+   Mother: you wanna try a different piece
+   Target_Child: I guess that one I guess
+
+### b0312 (think)
+   Mother: we'd actually don't have a baby at home
+   Mother: 
+   Mother: she kinda likes that
+>> Mother: I [[think]]
+   Mother: 
+   Mother: she likes head shoulders knees and toes
+
+### b0313 (know)
+   Target_Child: how come she's running across
+   Mother: she doesn't know the rule
+   Target_Child: how come
+>> Mother: I don't [[know]]
+   Mother: a mouse after a cat
+   Mother: Aaron is up again
+
+### b0314 (know)
+   Target_Child: Mum Mummy do you know Mum The_small_world is at in London
+   Mother: no The_small_world's in Florida isn't it
+   Mother: at Disneyworld
+>> Target_Child: Mummy do you [[know]] what
+   Mother: what
+   Target_Child: someone says I want to go on The_small_world a lots_of time tomorrow
+
+### b0315 (think)
+   Father: well they show
+   Father: they're showing you a picture of that
+   Target_Child: and what is this here
+>> Father: I [[think]] that's some kind of a caterpillar
+   Target_Child: why
+   Father: I dunno
+
+### b0316 (know)
+   Mother: look
+   Mother: you just go like this
+   Target_Child: xxx
+>> Mother: I bet you won't [[know]] what this is gonna be
+   Mother: I don't think you'd know
+   Target_Child: I would know
+
+### b0317 (think)
+   Mother: what
+   Mother: the mirrors from the dustbin lorry
+   Target_Child: yes
+>> Mother: oh we'll hafta have shiny mirrors I [[think]]
+   Mother: because it won't fit in
+   Target_Child: now there's some lights in the street
+
+### b0318 (think)
+   Mother: mommy will sit by the baby
+   Target_Child: egg
+   Target_Child: 
+>> Mother: you [[think]] the baby wants out
+   Mother: whoa where's the baby going
+   Target_Child: xxx
+
+### b0319 (know)
+   Target_Child: yes
+   Father: okay
+   Father: let's see if we can make you a hat
+>> Father: I don't [[know]] if this paper is big enough
+   Father: he starts with a really big piece of paper
+   Target_Child: ud kaus
+
+### b0320 (think)
+   Participant: what kind are they
+   Participant: yeah
+   Participant: these look like maybe raisin cinnamon
+>> Participant: yeah I [[think]] I see a raisin raisins in here
+   Participant: maybe could also maybe be Cranberry walnut
+   Participant: what dat
+
+### b0321 (think)
+   Target_Child: there's some trees
+   Investigator: mhm
+   Target_Child: there's a tree
+>> Investigator: do you [[think]] that this is his ceiling
+   Target_Child: yeah
+   Investigator: yeah
+
+### b0322 (think)
+   Investigator: very cool
+   Investigator: very cool
+   Investigator: and then do you think he's stuck
+>> Investigator: or do you [[think]] he can get out
+   Target_Child: I think he can get out but he likes to go in the cup
+   Investigator: very good
+
+### b0323 (think)
+   Target_Child: two people
+   Target_Child: and she wants to lie down for a bit
+   Mother: does she
+>> Target_Child: because I [[think]] she's tired
+   Mother: I see
+   Target_Child: so
+
+### b0324 (know)
+   Mother: she is called Sophie
+   Mother: her name is Sophie
+   Target_Child: and what's her mother called
+>> Mother: I don't [[know]]
+   Mother: we'll hafta see if we can find out in the story won't we
+   Target_Child: yes
+
+### b0325 (know)
+   Participant: does she have a favorite one
+   Participant: she what do we read big as a doll head
+   Participant: but then the body is kind of like a rag
+>> Participant: I don't [[know]]
+   Participant: it's not one of those loveys like the blanket ones
+   Participant: it's smaller
+
+### b0326 (think)
+   Target_Child: yeah
+   Target_Child: I'm painting it
+   Mother: why are you painting
+>> Mother: do you [[think]] it needs to be a different color
+   Target_Child: yeah
+   Target_Child: just getting some holes on
+
+### b0327 (think)
+   Target_Child: nineteen
+   Mother: how many xxx
+   Target_Child: who's that
+>> Mother: I [[think]] it's Daddy shutting the door
+   Target_Child: no it wasn't Dada xxx
+   Mother: Dada
+
+### b0328 (think)
+   Target_Child: sad
+   Mother: sad
+   Investigator: yeah maybe a little
+>> Mother: I [[think]] that Ernie should keep his mouth to himself
+   Mother: there I'm gonna hide myself so that you cannot bite me
+   Mother: ouch ouch my face again
+
+### b0329 (think)
+   Participant: he hates bread
+   Participant: so I don't know why he was excited about bread
+   Participant: maybe it's because it's a little it makes fun noises
+>> Participant: I [[think]] that was real question
+   Participant: do you want to play with me
+   Participant: look come play
+
+### b0330 (know)
+   Target_Child: once there was a man
+   Target_Child: and he had a crocodile
+   Target_Child: there was a crocodile
+>> Target_Child: I don't [[know]] the rest
+   Target_Child: I can't remember
+   Father: that's alright
+
+### b0331 (think)
+   Mother: 
+   Mother: I mean
+   Mother: the stuffed animals I mean she's a really cuddly baby
+>> Mother: so I [[think]] she likes
+   Target_Child: yyy
+   Target_Child: she likes to give hugs
+
+### b0332 (think)
+   Investigator: no it's it's okay
+   Target_Child: but did it broke
+   Target_Child: but did it broke
+>> Investigator: I don't think it broke I [[think]] it's the way it's sposta be
+   Target_Child: I thinks not
+   Target_Child: but what about de thing under it
+
+### b0333 (think)
+   Target_Child: but it looks strange
+   Mother: no
+   Mother: it doesn't look strange
+>> Mother: I just [[thought]] it looked a beautiful blue lorry
+   Mother: but of course that's the difference because usually the cabs are white aren't they
+   Target_Child: mhm but I want it to be blue
+
+### b0334 (think)
+   Mother: yeah
+   Mother: which is it
+   Mother: I don't think it's gonna be sweeties
+>> Mother: you [[think]] it might be chocolate
+   Mother: windy
+   Mother: windy out here
+
+### b0335 (think)
+   Participant: we she and I gonna have to have a conference I have two watch tv
+   Participant: they're still playing checkers oh miss yours I just got a request to do what you did
+   Participant: oh okay yeah
+>> Participant: because I [[think]] we'll present a bit of a problem
+   Participant: hurry up can three
+   Participant: Vaughn's still with the same group
+
+### b0336 (know)
+   Target_Child: dogs need to go outside for walks
+   Investigator: I think it continues here if you wanna keep going
+   Target_Child: where does that story end
+>> Investigator: I don't [[know]] but we can keep reading to see
+   Target_Child: they want
+   Target_Child: they went to the pet store
+
+### b0337 (think)
+   Mother: oh you're tired
+   Mother: maybe we should go and change your nappy and have a wee sleep
+   Target_Child: 
+>> Mother: I [[think]] so
+   Mother: I think it's bedtime
+   Mother: okay we go for a wee sleep
+
+### b0338 (think)
+   Investigator: oh wonderful
+   Mother: but
+   Investigator: and then you're sposta do things with your child without doing xxx
+>> Mother: well no I [[think]] you're actually sposta do things with your child you_know
+   Investigator: and your friend would she sort of lead activities
+   Mother: that's what you're sposta do
+
+### b0339 (think)
+   Mother: oh my head hurts
+   Target_Child: oh my head hurts
+   Mother: I think I've got a migraine
+>> Target_Child: oh I [[think]] I got migraine
+   Mother: have you got a migraine
+   Target_Child: yeah
+
+### b0340 (know)
+   Mother: wow
+   Target_Child: yyy
+   Mother: and I hafta go to school later belle
+>> Target_Child: oh well belle I [[knew]] that
+   Target_Child: well
+   Target_Child: you know what
+
+### b0341 (think)
+   Target_Child: well maybe she will someday
+   Mother: what
+   Target_Child: let me watch it with her
+>> Mother: I don't [[think]] so
+   Mother: she wouldn't hafta wanna hafta answer to me about letting you watch it
+   Mother: talking
+
+### b0342 (know)
+   Mother: I don't mind
+   Target_Child: do you want this one
+   Mother: what's she called
+>> Target_Child: I don't [[know]]
+   Target_Child: this one's called Pinky_Pie
+   Mother: right
+
+### b0343 (know)
+   Mother: we're going to the harbor today to collect something for the wildlife park
+   Target_Child: who's that
+   Target_Child: what's that
+>> Mother: I don't [[know]]
+   Mother: that's just somebody that works at the harbor
+   Mother: he told Thomas
+
+### b0344 (think)
+   Mother: you don't like that at all
+   Target_Child: no
+   Mother: 
+>> Mother: I [[think]] you do like cheese
+   Target_Child: mhm
+   Mother: I don't think you've actually ever tried hummus Thomas
+
+### b0345 (think)
+   Mother: okay
+   Target_Child: I don't wanna go there
+   Mother: well it's tomorrow we don't hafta think about it right now
+>> Target_Child: I don't wanna [[think]] about it right now
+   Mother: that was delicious
+   Mother: you can save the rest of your pasta for lunch tomorrow if you wanna
+
+### b0346 (know)
+   Participant: excuse me
+   Participant: what wheels
+   Participant: power wheel power wheels power power rails
+>> Participant: you [[know]] the gas
+   Participant: yeah
+   Participant: he like he likes to go to the playgrounds
+
+### b0347 (know)
+   Father: okay
+   Target_Child: but sometimes he doesn't but sometimes he sit with me and sometimes he doesn't
+   Investigator: oh yeah
+>> Target_Child: sometimes he sit wiff Sophie but [[know]] what
+   Target_Child: I sit wiff a girl and Daddy sits wiff ah and Sophie sits wiff a boy
+   Investigator: oh yeah
+
+### b0348 (know)
+   Target_Child: over there
+   Mother: no
+   Target_Child: yes
+>> Mother: you can have you want me to see if I I don't [[know]] if I have any blueberries maybe not
+   Mother: how about n apple
+   Target_Child: no
+
+### b0349 (think)
+   Target_Child: it's not in there
+   Target_Child: in this book
+   Mother: I think it's in that book
+>> Target_Child: I [[think]] it's not
+   Target_Child: teddy can teddy can reach
+   Mother: teddy can reach can't he
+
+### b0350 (think)
+   Mother: it's a car
+   Target_Child: 
+   Mother: 
+>> Target_Child: I [[thought]] it was a cloud
+   Mother: yeah
+   Mother: it does look like a cloud when you have got it backwards doesn't it
+
+### b0351 (know)
+   Mother: two starfish
+   Mother: one two
+   Target_Child: yes
+>> Mother: do you [[know]] what that is
+   Mother: it was in your a book
+   Target_Child: xxx
+
+### b0352 (know)
+   Participant: okay
+   Participant: giving her different choices so that she can explore the toys a little bit different than we do at home
+   Participant: I guess we know the toys at home
+>> Participant: so I you know we tend to not I guess I don't explain to her what things are at home as much as I do here because she [[knows]] what they are
+   Participant: but I did in the past tell her the different animals and things
+   Participant: so
+
+### b0353 (know)
+   Target_Child: 
+   Target_Child: everybody get in the car
+   Target_Child: this is my car
+>> Mother: I [[know]]
+   Target_Child: xxx xxx xxx I'm driving
+   Mother: right
+
+### b0354 (think)
+   Mother: look
+   Target_Child: mommy
+   Mother: I don't think he has a nose
+>> Mother: I [[think]] she needs a nose
+   Target_Child: mommy
+   Mother: what are those
+
+### b0355 (think)
+   Mother: oh you've spoilt my aquarium haven't you
+   Mother: you've spoilt my aquarium
+   Target_Child: yeah
+>> Mother: oh well I [[think]] I'll hafta transport all these animals by train now
+   Target_Child: pull mummie
+   Target_Child: pull
+
+### b0356 (know)
+   Participant: thank you
+   Participant: alright
+   Participant: okay
+>> Participant: so we [[know]] s goes to school four morning a week
+   Participant: and the other morning he stays home with you mostly
+   Participant: yes
+
+### b0357 (know)
+   Teacher: okay
+   Teacher: can you tell stories
+   Target_Child: no
+>> Teacher: you don't [[know]] any
+   Target_Child: nope
+   Teacher: do they tell stories at the daycare
+
+### b0358 (know)
+   Mother: are the animals coming to dinner too
+   Target_Child: yep
+   Mother: who are the animals
+>> Mother: do you [[know]] the names of the what is that name
+   Mother: you do know
+   Target_Child: long neck
+
+### b0359 (think)
+   Mother: have you been shopping
+   Mother: what have we got here
+   Target_Child: 
+>> Mother: well I [[think]] there might be a giraffe in the shopping basket
+   Target_Child: 
+   Mother: but I don't know what what else there is
+
+### b0360 (think)
+   Father: xxx
+   Mother: huh
+   Mother: past employee employee
+>> Father: they [[think]] it's the guy who runs the cafeteria
+   Father: and then what
+   Mother: why
+
+### b0361 (know)
+   Target_Child: fish
+   Mother: fish
+   Mother: very good
+>> Mother: I don't [[know]]
+   Mother: do you know what this one is
+   Target_Child: xxx xxx
+
+### b0362 (think)
+   Adult: that's right
+   Adult: cowboy boots aren't they
+   Target_Child: yeah
+>> Adult: [[think]] they're all gonna fit back in there
+   Target_Child: no
+   Adult: I don't either
+
+### b0363 (know)
+   Mother: how_about that
+   Target_Child: yes
+   Target_Child: I'm having red one
+>> Mother: I [[know]]
+   Target_Child: and you having orange ones
+   Target_Child: you are
+
+### b0364 (know)
+   Target_Child: I'm just not telling
+   Target_Child: dere daddy
+   Target_Child: there
+>> Target_Child: I [[know]] what
+   Father: what
+   Target_Child: what what am I gonna make
+
+### b0365 (know)
+   Grandmother: you got Mama's new phone
+   Grandmother: it's just like Grandma's
+   Grandmother: it's exactly Grandma's
+>> Grandmother: I didn't [[know]] you were getting the same phone
+   Mother: hi I love you
+   Target_Child: xxx
+
+### b0366 (know)
+   Mother: and stand inside
+   Mother: oh she's gonna go into your bag
+   Target_Child: I want these
+>> Investigator: oh you [[know]] what we're gonna play with those later okay
+   Investigator: let's play with let's play with your toys now
+   Mother: come here Alicia
+
+### b0367 (know)
+   Mother: shall I feed the babies on the way then
+   Target_Child: yeah
+   Target_Child: brum brum brum
+>> Investigator: you hafta fly to India though you [[know]]
+   Investigator: so you'll have to take off
+   Mother: I wouldn't ruin it
+
+### b0368 (know)
+   Mother: oh
+   Target_Child: you sing it
+   Mother: that's better
+>> Mother: we [[know]] that one
+   Target_Child: you sing now
+   Target_Child: you sing
+
+### b0369 (know)
+   Mother: there's one
+   Target_Child: yeah
+   Mother: where's the other ones
+>> Target_Child: I don't [[know]]
+   Mother: look
+   Mother: there they are
+
+### b0370 (think)
+   Mother: what do you think Daddy will say when he sees it
+   Mother: oh_my_goodness
+   Target_Child: no he won't
+>> Mother: do you not [[think]] think so
+   Mother: are you going to tidy it all up as well
+   Target_Child: no
+
+### b0371 (know)
+   Mother: did you go out on a pg farm
+   Mother: yeah
+   Mother: what what what does Aunt Dot have in her cellar
+>> Target_Child: I don't [[know]]
+   Mother: yes ya do
+   Target_Child: what
+
+### b0372 (know)
+   Target_Child: yes
+   Teacher: you like some of those
+   Teacher: what do you like
+>> Target_Child: don't [[know]]
+   Teacher: you don't know
+   Teacher: you like funny stories
+
+### b0373 (think)
+   Mother: Patty was playing with it
+   Target_Child: she caught her hair on it
+   Mother: no why
+>> Mother: I don't [[think]] she did
+   Target_Child: that a hair
+   Mother: let me see
+
+### b0374 (know)
+   Mother: that's kinda gross
+   Target_Child: 
+   Target_Child: now where can I put this
+>> Mother: I don't [[know]]
+   Mother: where does it go
+   Target_Child: right here
+
+### b0375 (know)
+   Target_Child: I want them cold
+   Mother: you want them cold
+   Target_Child: yes
+>> Mother: I [[know]] that's the trouble you like cold chips
+   Mother: nobody else I know likes cold chips apart from you
+   Target_Child: 
+
+### b0376 (think)
+   Target_Child: and what are those are those are sweetpeas
+   Mother: yeah
+   Mother: those are Mummy's sweetpeas aren't they
+>> Mother: do you [[think]] they're growing well
+   Mother: and those are your sweetpeas
+   Mother: no
+
+### b0377 (think)
+   Father: no boys allowed to phone you
+   Father: just Daddy can phone you that's it
+   Father: that's it just Daddy
+>> Mother: [[think]] you're filling your nappy while you're on that telephone
+   Mother: xxx aren't you
+   Mother: you're a wee mischief
+
+### b0378 (know)
+   Investigator: now
+   Target_Child: now what's that there
+   Investigator: well we better start with what we know
+>> Target_Child: what we [[know]]
+   Target_Child: Dumbo
+   Target_Child: look at Dumbo
+
+### b0379 (think)
+   Target_Child: he looking at the bunny
+   Target_Child: yyy Grizz Grizz Grizz Grizz Grizz Grizz Grizz Grizz
+   Target_Child: yyy yyy yyy Naima what is that book
+>> Target_Child: yyy yyy I [[think]] yyy yyy on the farm
+   Target_Child: yyy
+   Mother: that's called Jungle Animals I think there's another farm animal book
+
+### b0380 (think)
+   Mother: she might be sleeping in it
+   Mother: maybe she's having a party
+   Mother: do you think she's having a party
+>> Mother: it's her birthday party do you [[think]]
+   Target_Child: go on
+   Mother: has she got some friends
+
+### b0381 (think)
+   Target_Child: yeah
+   Target_Child: and the rook going diagonal
+   Target_Child: and the knight going straight just keep going straight
+>> Target_Child: I can not really [[think]] of anything else
+   Investigator: okay
+   Investigator: how long does it take to play a game of chess
+
+### b0382 (think)
+   Target_Child: a doggie for Andy like
+   Mother: no
+   Target_Child: that I like
+>> Mother: I [[think]] he's a bit little
+   Mother: you'd like that
+   Mother: xxx
+
+### b0383 (think)
+   Target_Child: what do you want
+   Mother: I think I'll go for stars
+   Target_Child: 
+>> Target_Child: I [[think]] he only has one star
+   Target_Child: I think he has ten stars
+   Mother: right
+
+### b0384 (know)
+   Target_Child: huh
+   Mother: this is all of our bread
+   Father: that bathroom light's on
+>> Mother: I [[know]]
+   Mother: I'm going
+   Target_Child: what's on today
+
+### b0385 (think)
+   Mother: no
+   Target_Child: Mummy's don't
+   Mother: making a bit of a mess there aren't you
+>> Mother: what do you [[think]] I should have for lunch Helen
+   Target_Child: hm
+   Target_Child: noo_noos
+
+### b0386 (think)
+   Investigator: have you got one of these
+   Target_Child: uhhuh
+   Investigator: have you
+>> Target_Child: I [[think]]
+   Target_Child: some of them
+   Investigator: what's that called
+
+### b0387 (know)
+   Target_Child: we cleaned
+   Teacher: mm
+   Target_Child: and then they're stopping work
+>> Target_Child: so you [[know]] what we took shovels shoveled it into the pail
+   Target_Child: and there was a_lot_of sand so you know what we did
+   Teacher: what
+
+### b0388 (think)
+   Participant: but he'd never played with these before
+   Participant: usually it was the pasta
+   Participant: okay
+>> Participant: and it's kind of a weird question which do you [[think]] is a good toy for his personality
+   Participant: you know I I think these turned into blocks for him
+   Participant: which we have a couple blocks at home
+
+### b0389 (think)
+   Mother: it will come back if you don't make sure you get warm and dry
+   Mother: have you still got water in yours ear from your bath or is it has it gone
+   Target_Child: it's gone
+>> Mother: oh I don't [[think]] that one goes there
+   Mother: maybe
+   Mother: oh look
+
+### b0390 (know)
+   Investigator: it was very very late and Peter was tired
+   Investigator: his mummie said you
+   Target_Child: get into bed
+>> Investigator: Eddie didn't [[know]] how to tie his shoes so he asked if his mother
+   Target_Child: could undo them
+   Investigator: some children walk to school and some ride the bus
+
+### b0391 (think)
+   Mother: for nearly everything
+   Mother: and since you've learnt to write
+   Mother: you're using your right hand
+>> Mother: and I'm [[thinking]] one of the problem
+   Mother: one of the reasons you might be finding writing hard
+   Mother: is because you've been told
+
+### b0392 (think)
+   Mother: you haven't done this for such a long time
+   Target_Child: huh
+   Mother: there you go
+>> Mother: I [[think]] we might need some new paints
+   Mother: you've got some paint in there
+   Target_Child: huh
+
+### b0393 (know)
+   Target_Child: yyy
+   Mother: a car
+   Target_Child: yeah
+>> Mother: you [[know]] that
+   Target_Child: ball
+   Mother: woof_woof
+
+### b0394 (know)
+   Mother: she's nearly two
+   Target_Child: nearly two like me
+   Target_Child: me three
+>> Mother: I [[know]] you're three
+   Target_Child: me
+   Mother: I know you're three
+
+### b0395 (think)
+   Target_Child: Daddy isn't my gun cold
+   Father: what
+   Target_Child: isn't my gun cold
+>> Father: yeah I [[think]] it is
+   Father: metal gets cold easily doesn't it
+   Target_Child: yeah I will be really happy when my gun gets warm
+
+### b0396 (think)
+   Investigator: oh
+   Investigator: try it over there
+   Target_Child: yes I think it is
+>> Investigator: you [[think]] so
+   Investigator: other way round
+   Investigator: that's it
+
+### b0397 (think)
+   Investigator: a lamb or is it a cow
+   Target_Child: no
+   Investigator: it's not a cow
+>> Investigator: what do you [[think]] it is
+   Target_Child: it is a cow
+   Investigator: is that the other bit
+
+### b0398 (think)
+   Target_Child: and never let them out
+   Target_Child: I say naughty policemen in the station
+   Target_Child: you needta say
+>> Mother: I don't [[think]] I needta say it
+   Mother: I can say it
+   Target_Child: come on Mum
+
+### b0399 (know)
+   Investigator: that is a little wash towel for the bathtub
+   Target_Child: this
+   Target_Child: what this is
+>> Investigator: you [[know]] what that is
+   Investigator: it's for little babies when they're eating
+   Investigator: this is a bib
+
+### b0400 (think)
+   Investigator: maybe he wants a pet
+   Investigator: do you think the lion's keeping him safe
+   Target_Child: yeah
+>> Investigator: why do you [[think]] he's keeping him safe
+   Investigator: what do you think he's keeping him safe from
+   Target_Child: I don't know
+
+### b0401 (know)
+   Mother: I wonder what's meant to go in there
+   Target_Child: there that just hasta go up there
+   Target_Child: what is that for
+>> Mother: I don't [[know]]
+   Target_Child: maybe xxx go to my room and and the man sleeps up there
+   Mother: hm
+
+### b0402 (think)
+   Target_Child: yes
+   Target_Child: I knock on the door
+   Target_Child: say who that knocking
+>> Mother: well I don't [[think]] we'll knock on the door Thomas
+   Mother: I don't think we'll actually knock on the door
+   Mother: I think we'll just have a little look when we walk past
+
+### b0403 (think)
+   Target_Child: done something
+   Mother: he has been doing something at Fred and Rachel's house hasn't he
+   Target_Child: yes
+>> Mother: what do you [[think]] he has been doing
+   Target_Child: building nice snowman
+   Mother: building a snowman
+
+### b0404 (know)
+   Target_Child: there's Shamu
+   Mother: there's Shamu
+   Target_Child: whoa whoa
+>> Mother: you [[know]] djou ooh he's swimming
+   Target_Child: whoa whoa whoa
+   Mother: wow he's a good swimmer
+
+### b0405 (know)
+   Mother: like that
+   Mother: that's a funny face
+   Investigator: are you trying to redirect it
+>> Mother: I don't [[know]]
+   Mother: I'm not sure what he's doing
+   Mother: looks like he's choking himself
+
+### b0406 (think)
+   Participant: I don't know if he is or not
+   Participant: I can't say if he is or not
+   Participant: okay
+>> Participant: like I don't [[think]] he's familiar with you know the spaghetti
+   Participant: I don't think he has peas
+   Participant: I think he sh should be
+
+### b0407 (know)
+   Participant: one two three
+   Participant: that's right
+   Participant: and I can see
+>> Participant: how do you [[know]] there are three birds there
+   Participant: how'd you know there are three birds
+   Participant: one two three
+
+### b0408 (know)
+   Investigator: 
+   Investigator: have you noticed her language are into like after doing these sessions like do you think she like remembers anything from them for the next time she comes back or
+   Target_Child: xxx
+>> Mother: I don't [[know]]
+   Mother: she hasn't really
+   Mother: well she might've remembered the clock
+
+### b0409 (think)
+   Investigator: oh that's I've never heard of a xxx around here xxx
+   Target_Child: yyy
+   Mother: yeah well they're both I don't
+>> Mother: I don't [[think]] they're Portuguese I think they're actually from Manuela and Vanessa they're both they're
+   Target_Child: wow that's a special book
+   Mother: oh that is a special book who brought you this special book
+
+### b0410 (think)
+   Investigator: glasses
+   Target_Child: glasses
+   Investigator: more glasses
+>> Mother: I don't [[think]] they fit you though
+   Mother: I think they go on mrpotato
+   Investigator: the potato needs ears before he can wear glasses
+
+### b0411 (know)
+   Mother: oh wow
+   Mother: very abstract
+   Investigator: very
+>> Mother: do you [[know]] what color that is
+   Target_Child: brown
+   Mother: that one's black
+
+### b0412 (know)
+   Participant: just a little okay
+   Participant: just a little
+   Participant: and then we'll have dinner in a bit
+>> Participant: you [[know]] else we have to try and call gigi should call great grandmama
+   Participant: you wanna call great grandmama yeah yeah
+   Participant: try try
+
+### b0413 (know)
+   Participant: and I feel like she was very reserved this time
+   Participant: it it just seemed like it by now she should have been open
+   Participant: and she wasn't and I don't know if that's a gender thing
+>> Participant: like I don't [[know]] if she's because she seemed a lot more open with you the in the later stuff
+   Participant: and with Sean in the earlier stuff
+   Participant: I don't know because he's a man
+
+### b0414 (think)
+   Mother: what do you think we'll try the playground
+   Mother: we'll see if they've got some kitty stuff
+   Mother: yeah
+>> Mother: what do you [[think]] I think
+   Mother: baby
+   Mother: I'm gonna go under the little shade
+
+### b0415 (think)
+   Mother: snuggle up
+   Mother: my baby's awake
+   Mother: oh_my_goodness
+>> Mother: do you [[think]] they want their tea
+   Target_Child: what
+   Mother: do you think they want their tea
+
+### b0416 (know)
+   Mother: but we told him what the what the names were
+   Investigator: xxx
+   Mother: he knew crab
+>> Mother: he [[know]] turtle
+   Target_Child: yyy
+   Target_Child: oh no
+
+### b0417 (know)
+   Target_Child: no
+   Investigator: no
+   Investigator: shall we put the giraffe in
+>> Investigator: I [[know]]
+   Investigator: the penguin
+   Investigator: penguin
+
+### b0418 (think)
+   Participant: and the whole area's been building up from my days traffic
+   Participant: but there's always a breeze
+   Participant: the Vic would be I it would to me that you know traffic humid mm hmm
+>> Participant: that's kind of what i [[thought]]
+   Participant: usually there's a breeze
+   Participant: and it seems that the breeze is coming off of the river like yeah over twelve and thirteen
+
+### b0419 (know)
+   Participant: help with
+   Participant: you need help
+   Participant: you need help putting his body together mm hmm
+>> Participant: oh you [[know]] what
+   Participant: move baby
+   Participant: hey look look he's not fitting right
+
+### b0420 (know)
+   Participant: it's not new but I know you like that one we can watch
+   Participant: don't let the pigeon drive the bus
+   Participant: do you wanna read
+>> Participant: don't let the pigeon drive the bus I [[know]] you like that one
+   Participant: and we can read dragon's love tacos we'll read this too
+   Participant: here I'll
+
+### b0421 (know)
+   Target_Child: what's she trying to do Mum
+   Child: 
+   Mother: hi silly
+>> Mother: don't [[know]] what's the matter with you today
+   Child: yyy
+   Child: yyy
+
+### b0422 (think)
+   Mother: oh
+   Mother: I don't know what the weather's going to do today Thomas
+   Target_Child: no
+>> Mother: what do you [[think]]
+   Mother: I don't think it's going to be very sunny
+   Target_Child: no
+
+### b0423 (know)
+   Participant: this little fuzzy book texture book is I think like the big winner
+   Participant: yeah you want it
+   Participant: the fuzzy on the front
+>> Participant: she has a another soft play you [[know]] like one of those material books at home that has a little lion's tail
+   Participant: and the tail is made out of the same thing
+   Participant: and that's like she loves that thing
+
+### b0424 (know)
+   Investigator: what do you want to be when you grow up
+   Target_Child: not quite
+   Target_Child: don't don't know yet
+>> Investigator: don't [[know]] yet
+   Investigator: do you want to be a teacher maybe
+   Investigator: no
+
+### b0425 (know)
+   Mother: well if I was writing it then I would be sitting there writing it but you are are
+   Mother: so why should I tell you what to write
+   Investigator: well
+>> Target_Child: I don't [[know]]
+   Investigator: you guys can do it together together
+   Mother: what do you think of the book
+
+### b0426 (think)
+   Target_Child: 
+   Mother: and this must be their teenage daughter and son
+   Target_Child: xxx
+>> Mother: and this I [[think]] is the dad and this I believe is the mom
+   Target_Child: why
+   Mother: so they had a lot of kids didn't they
+
+### b0427 (know)
+   Target_Child: 
+   Target_Child: what's
+   Mother: chocolate
+>> Target_Child: chocolate I [[know]] that and that
+   Mother: chocolate
+   Target_Child: ate
+
+### b0428 (think)
+   Participant: oh yeah
+   Participant: those university grade kleenexes aren't so fun
+   Participant: are they
+>> Participant: I don't [[think]] it matters
+   Participant: say I hate them
+   Participant: so what did she seem interested in
+
+### b0429 (know)
+   Mother: it'll be the end of the world
+   Mother: come here sweetheart
+   Mother: come here
+>> Mother: oh I do [[know]] him
+   Mother: I do know him
+   Mother: he's got the best bummie in the world
+
+### b0430 (think)
+   Target_Child: you cheeky monkey
+   Mother: oh all right what about Sumara
+   Target_Child: don't where haven't thought about her
+>> Mother: you haven't [[thought]] about it
+   Target_Child: needta know from Mummy because I can't think about it
+   Mother: what about the teddy bears
+
+### b0431 (know)
+   Mother: yuck
+   Mother: yuck
+   Mother: now who is that on that back wall
+>> Mother: I don't [[know]] who that is
+   Mother: okay
+   Mother: oh mommy
+
+### b0432 (know)
+   Mother: I still look like the old mummie
+   Mother: I spank just as hard as the old mummie huh
+   Target_Child: where's my mummie
+>> Mother: I don't [[know]]
+   Mother: she probably had a nervous breakdown
+   Target_Child: Mama
+
+### b0433 (know)
+   Mother: give her the two the two of the four
+   Mother: what's this xxx
+   Mother: do you know what this is
+>> Mother: do you [[know]] what that is
+   Mother: is that a bell
+   Mother: what's this xxx
+
+### b0434 (think)
+   Mother: look at the basketball net
+   Mother: so she must be a cheerleader for a basketball game
+   Mother: I wonder if these are sposta be all the people watching the game
+>> Mother: you [[think]]
+   Target_Child: yeah
+   Mother: okay
+
+### b0435 (know)
+   Participant: daddy's water
+   Participant: where are you
+   Participant: going with that Lola you gonna put it there okay
+>> Participant: you got the hiccups do you [[know]] that
+   Participant: ready one two
+   Participant: can I wipe your nose
+
+### b0436 (think)
+   Mother: was that when you were playing in the dirt the other night
+   Target_Child: yeah
+   Mother: is it nearly better
+>> Target_Child: [[think]] I got it off
+   Mother: good
+   Target_Child: do you wanna read it
+
+### b0437 (know)
+   Participant: that's what I'm afraid of
+   Participant: said Arthur the next day they went to see the baby
+   Participant: we named her kate said father I think she has your nose Arthur and deep W's mouth said Arthur on Tuesday mother brought kate home
+>> Participant: every time the doorbell rang or presents arrived they're not for you arthur said Dw Arthur don't you want to try holding Kate mother asked I'd rather look said arthur Arthur doesn't [[know]] beans about babies said Dw I have to go upstairs
+   Participant: mother said Arthur would you watch Kate ask Arthur what do i do
+   Participant: don't worry said Dw I'll take care of everything Arthur can't play Dw said he has to babysit but you can come in and see my baby
+
+### b0438 (know)
+   Father: he didn't grow up and be anything huh
+   Target_Child: you know what
+   Father: what
+>> Target_Child: you [[know]] what his family is all called
+   Father: what is Alua's family called
+   Target_Child: they're all called Alua
+
+### b0439 (know)
+   Adult: people
+   Adult: see them hand in hand
+   Adult: all behind a coocoo leading two by two two
+>> Adult: they [[know]] that in stormy weather friends like these should stay together
+   Adult: the end
+   Target_Child: tell my xxx
+
+### b0440 (think)
+   Target_Child: oh no
+   Teacher: look at his ears
+   Teacher: now he looks sad
+>> Teacher: don't you [[think]] so
+   Target_Child: why
+   Teacher: I don't know
+
+### b0441 (know)
+   Mother: I am with you
+   Mother: Isaiah forty one ten
+   Mother: what's this one over here
+>> Mother: he [[knows]] my name and my shoe size
+   Mother: and the color of my hair
+   Mother: Maggie's hair is a pretty
+
+### b0442 (know)
+   Mother: be careful I don't want you to fall off the edge
+   Mother: uhoh
+   Mother: you didn't quite paint it yeah
+>> Mother: there we go dan Dan do you [[know]] what's on there i know whoa
+   Mother: it's a little chair
+   Mother: it doesn't have any sides
+
+### b0443 (know)
+   Target_Child: xxx
+   Mother: you're whispering right into it
+   Target_Child: what's this
+>> Mother: it's a microphone so they [[know]] what you're saying
+   Mother: so you whisper them
+   Mother: oh
+
+### b0444 (think)
+   Investigator: xxx she fits
+   Mother: uhohthis is xxx fall over
+   Target_Child: I think he don't fit in seat
+>> Mother: you don't [[think]] so
+   Target_Child: no
+   Target_Child: even daddy and grandma and baby xxx
+
+### b0445 (know)
+   Target_Child: no
+   Mother: so that was a complete waste of time
+   Mother: and then what did we find had happened
+>> Target_Child: not [[know]]
+   Mother: when we out for a walk
+   Mother: what had happened to the lamp post
+
+### b0446 (know)
+   Investigator: all clean
+   Investigator: that's good isn't it
+   Target_Child: it this is this
+>> Target_Child: yeah I [[know]] what we can do
+   Investigator: what can we do
+   Target_Child: stretch them
+
+### b0447 (know)
+   Target_Child: please
+   Father: Weener does your Mommy say shit
+   Target_Child: fuck
+>> Father: I don't [[know]] where you got that word
+   Target_Child: shoes
+   Target_Child: down
+
+### b0448 (know)
+   Participant: and then she'll taste it
+   Participant: and I asked did you see the ducky
+   Participant: and she pointed to the duck
+>> Participant: so I think she [[knows]] what that means
+   Participant: I know if there was like a stuffed cat was looking for a cat or a dog
+   Participant: because like in the waiting room she you know when she pulled the dog down I said doggy
+
+### b0449 (think)
+   Mother: but it's something similar it's Peek_A_Something and you flip the flip the different things
+   Mother: see the fuzzies
+   Investigator: did he play with any specific toys
+>> Mother: the main thing I [[think]] were the pizza and the hamburger
+   Mother: plastic hamburger and the pizza and the waffle
+   Investigator: okay do you think he'd recognize any
+
+### b0450 (think)
+   Investigator: or the bird's gonna steal it
+   Target_Child: the bird's gonna steal it
+   Investigator: oo
+>> Investigator: where do you [[think]] he's gonna take it to
+   Target_Child: his house
+   Investigator: oo
+
+### b0451 (think)
+   Mother: the pigs are taking a bath
+   Target_Child: taking a bath and make juice
+   Mother: do you make juice in the bathtub
+>> Mother: I [[think]] just you do that
+   Target_Child: who's this there
+   Mother: this is Dingo driving right off the cliff
+
+### b0452 (know)
+   Target_Child: hand
+   Investigator: what's that
+   Target_Child: what's that
+>> Investigator: I don't [[know]] you tell me I can't imagine what it is
+   Target_Child: what's that
+   Investigator: I don't know what is it
+
+### b0453 (think)
+   Target_Child: did I do purple
+   Mother: you want the purple
+   Target_Child: I didn't do the purple
+>> Mother: you're right I don't [[think]] you did do the purple
+   Target_Child: yyy
+   Mother: yeah
+
+### b0454 (think)
+   Mother: this is where the voicebox has come out of
+   Target_Child: Hat
+   Mother: oh don't go and get Dipsy
+>> Mother: do you [[think]] Dipsy has got a voicebox as well
+   Mother: no doubt we're going to find out
+   Mother: oh would you like to give that to Mummy and she can put it on the shelf with Po's voicebox
+
+### b0455 (think)
+   Mother: we've been for a walk haven't we
+   Mother: you looking at all the litter
+   Target_Child: yeah
+>> Mother: I [[think]] the men are coming now
+   Mother: our blinds have broken haven't they
+   Mother: so
+
+### b0456 (know)
+   Mother: here xxx
+   Mother: I just wiped my hand on xxx
+   Target_Child: xxx
+>> Target_Child: and I don't even [[know]] what I'm talking about
+   Brother: adios amigos
+   Target_Child: Ma is that the trash
+
+### b0457 (think)
+   Target_Child: the icecream
+   Mother: is that icecream
+   Mother: I don't think so
+>> Mother: I [[think]] that's fish
+   Mother: I think that's pink salmon
+   Mother: it's not icecream
+
+### b0458 (know)
+   Investigator: how do you tie your shoes
+   Target_Child: I can
+   Investigator: do you know how
+>> Target_Child: no the only thing I do I can like just I don't [[know]]
+   Investigator: you don't know how
+   Target_Child: yeah
+
+### b0459 (think)
+   Participant: ce Bella's thinking
+   Participant: cap ce Bella had no time for small talk
+   Participant: in fact she never talked much at all because she was too busy thinking she thought about big things and small things
+>> Participant: do you see the big elephant and oodles of in between things like aunts and uncles and doodles of poodles what do you [[think]] Kiki Linda oh yeah the little girl
+   Participant: what else violin
+   Participant: what else do you see
+
+### b0460 (know)
+   Mother: don't you think
+   Target_Child: it's singing
+   Mother: what's he singing
+>> Target_Child: don't [[know]]
+   Mother: singing a song
+   Mother: he's lots_of different colors isn't he
+
+### b0461 (know)
+   Mother: yeah yeah what's he doing flips
+   Mother: is he doing flips
+   Target_Child: how does he do them
+>> Mother: I don't [[know]] you better ask him
+   Target_Child: he does this
+   Mother: you better ask him what he's doing
+
+### b0462 (know)
+   Target_Child: sometimes
+   Investigator: what do you like to share
+   Target_Child: stuff that I don't want like
+>> Target_Child: I [[know]] that www and www my old teachers love Sour_Patch_Kids
+   Investigator: oo
+   Target_Child: so I sometimes share
+
+### b0463 (know)
+   Mother: go on then
+   Mother: scram
+   Mother: oh
+>> Mother: I [[know]] what I'm going to do now
+   Mother: would you go away please
+   Mother: I'm enjoying myself
+
+### b0464 (think)
+   Target_Child: the lighter the bow is the farther the arrow could go
+   Father: why
+   Target_Child: I was talking to Mom
+>> Father: why do you [[think]] that happens
+   Target_Child: because
+   Father: do you think the lighter the bow or the heavier the bow
+
+### b0465 (think)
+   Mother: okay
+   Investigator: well is there anything else that we should know that I didn't ask you
+   Mother: I don't think so
+>> Mother: what do you [[think]] Amelia
+   Investigator: 
+   Investigator: well thank you though
+
+### b0466 (know)
+   Investigator: do you know what this is that I'm putting on
+   Target_Child: 
+   Investigator: what do you think Eleanor
+>> Investigator: do you [[know]] what that is
+   Investigator: Eleanor put it in the xxx
+   Target_Child: whiskers
+
+### b0467 (know)
+   Mother: let's see what the turtle says
+   Mother: tortoises probably live longer than any others some have lived to be more than one hundred fifty years old
+   Target_Child: let xxx the xxx
+>> Mother: how old do people live to be do you [[know]]
+   Target_Child: hm two hundred
+   Mother: two hundred years old
+
+### b0468 (know)
+   Target_Child: a sticker there right
+   Target_Child: what's that on on the tabe by the tabe by the window
+   Investigator: can you describe the snowman to me
+>> Target_Child: I don't [[know]] I can
+   Investigator: what's this a picture of
+   Target_Child: a lady
+
+### b0469 (think)
+   Mother: glory be to God on the highest
+   Target_Child: yeah
+   Target_Child: he joked that was the joke for him
+>> Father: he [[thought]] Glory be to God that was the joke
+   Target_Child: a what
+   Father: tell the whole story of the Jesus play what happened in the Jesus play
+
+### b0470 (think)
+   Target_Child: xxx
+   Mother: that could be a eucalyptus cookie for somebody
+   Target_Child: this is a eucalyptus cookie
+>> Mother: and I [[think]] we have another banana cookie for the macaque
+   Target_Child: macaque
+   Target_Child: xxx
+
+### b0471 (think)
+   Target_Child: what happened
+   Mother: what has happened
+   Mother: well I think they're still reading the book about don't stick your finger in the jelly Nellie
+>> Mother: and I [[think]] it's a story book where you hafta keep putting your finger through the page to feel something
+   Mother: I can't really remember the book Thomas
+   Mother: it's a long time since I've
+
+### b0472 (know)
+   Mother: salami
+   Target_Child: salami xxx lollipop
+   Mother: what's this
+>> Target_Child: I don't [[know]]
+   Mother: what's it look like
+   Target_Child: pizza
+
+### b0473 (know)
+   Mother: so you can take it home Spot
+   Mother: Mum will be surprised when two Spots come home
+   Mother: said Spot
+>> Mother: it's lucky she told me to wear my hat and scarf so she'll [[know]] which is me
+   Target_Child: I want this one
+   Mother: you wanna read that one xxx
+
+### b0474 (know)
+   Sister: okay
+   Sister: I'm a wild
+   Sister: well we anyway hafta get new shoes for your brother
+>> Sister: because his old ones are you [[know]]
+   Target_Child: hairy
+   Sister: we're talking about Ethan's old shoes
+
+### b0475 (think)
+   Mother: are you ready
+   Mother: where'd they go Nathan look at this one I don't think you're into this game anymore
+   Mother: he doesn't have a long pen space no
+>> Target_Child: I [[think]] we've lost him at this point
+   Mother: nathan ah ah Nathan did you see this ah
+   Target_Child: what are you burping at me
+
+### b0476 (know)
+   Mother: he started to look for some food
+   Mother: on Monday he ate through one apple but he was still hungry
+   Target_Child: why didn't he eat all of the apple
+>> Mother: he ate through it I don't [[know]]
+   Mother: on Tuesday he ate through two pears but he was still hungry
+   Mother: on Wednesday he ate through three plums but he was still hungry
+
+### b0477 (think)
+   Mother: do you think farmer the farmer
+   Mother: I forgot his name
+   Mother: Old_MacDonald
+>> Mother: do you [[think]] Mister MacDonald would like a drink
+   Target_Child: oh what's this
+   Mother: oh it's the lid
+
+### b0478 (know)
+   Target_Child: where's Paul
+   Target_Child: where is he
+   Mother: I've just said
+>> Mother: I don't [[know]]
+   Target_Child: you know
+   Mother: don't
+
+### b0479 (think)
+   Mother: 
+   Brother: they're all in the bus Mummy
+   Mother: who's the bus driver
+>> Mother: I [[thought]] you were the bus driver
+   Target_Child: there's the cover all done
+   Mother: what'd you make
+
+### b0480 (think)
+   Mother: yeah I think that is an alligator
+   Mother: it looks like one to me too
+   Target_Child: oh dinosaur
+>> Mother: I [[think]] this guy's getting too
+   Mother: it needs batteries
+   Mother: where's your ambulance driver
+
+### b0481 (think)
+   Mother: is this is this engine all right
+   Mother: can you check these over
+   Mother: check they're working properly
+>> Mother: I [[think]] they are
+   Target_Child: Henry's go on the pull
+   Mother: hooray
+
+### b0482 (know)
+   Investigator: xxx
+   Mother: I know I was like I can't think of any
+   Mother: I know with
+>> Mother: you_know with her and I [[know]] with our son it took awhile
+   Mother: I don't know it took awhile for us to get to the point where he would like play like really play with the toys like he would sit and he'd like kinda look at them a lot and that's what she seems to do too
+   Investigator: oh
+
+### b0483 (think)
+   Target_Child: ouch
+   Mother: oh I'm sorry
+   Mother: and here's Mathilda ever so happy that Charlie got the cat
+>> Mother: but Craig isn't so happy any more cause he [[thought]] he was going to be able to get it
+   Mother: just then what happens
+   Mother: lookit there
+
+### b0484 (know)
+   Mother: you know
+   Mother: hmm
+   Mother: it's a really big balloon
+>> Grandmother: I don't [[know]]
+   Mother: where's the big balloon balloon go
+   Grandmother: you coming for the camera
+
+### b0485 (know)
+   Participant: we're gonna want you to sit in the chair I wonder what I have in here
+   Participant: what do you think is in here pink Lex in there and see what she what's in the box
+   Participant: they're toys
+>> Participant: aren't they more toys for you Lexi you [[know]] where I'm gonna put them right here on the table
+   Participant: so Lex can sit up there and
+   Participant: play with the toya would you like that Nike too some toys out
+
+### b0486 (think)
+   Target_Child: yeah
+   Target_Child: Mum can I have your credit card
+   Mother: well I've only bought a carrot and it was twenty two pence
+>> Mother: I don't [[think]] I need
+   Target_Child: you do
+   Mother: use my credit card do I
+
+### b0487 (know)
+   Mother: and then on a Friday it's until a quarter past twelve
+   Mother: Nicola no more
+   Mother: put it down
+>> Mother: do you [[know]] what it is Cathy
+   Mother: she would eat biscuits
+   Investigator: I know you don't do that with Michelle
+
+### b0488 (know)
+   Mother: here why don't you just build the blocks
+   Mother: oh you're leaving
+   Mother: Sweetheart
+>> Mother: I [[know]] come on
+   Mother: you're just a little bit sleepy
+   Mother: I know
+
+### b0489 (know)
+   Mother: I don't know
+   Target_Child: hm not me either
+   Mother: well you're not trying
+>> Target_Child: I don't [[know]] either
+   Mother: but you're not trying
+   Target_Child: I don't know
+
+### b0490 (know)
+   Mother: just a minute William
+   Mother: I'm doing something I'll be there in just a minute
+   Target_Child: xxx
+>> Mother: actually you [[know]] what
+   Target_Child: huh
+   Mother: I would like you to eat some more apples before you get down
+
+### b0491 (know)
+   Investigator: did you see any pictures of the circus
+   Target_Child: pictures
+   Investigator: have you been to the circus
+>> Target_Child: I [[know]] all about de circus
+   Target_Child: what else
+   Target_Child: I'm not telling
+
+### b0492 (know)
+   Mother: that we don't pick up the clues when they get it
+   Investigator: right
+   Mother: so that's kinda been a a mommy epiphany I think
+>> Investigator: well you also said that you you weren't sure you were projecting on her so you never [[know]] we use this all the time I don't know if she knows the word or knows the routine you_know so
+   Mother: right exactly
+   Investigator: it's hard
+
+### b0493 (think)
+   Target_Child: now now I hafta win one and he and my red one is the fastest
+   Target_Child: get yours Daddy
+   Father: oh
+>> Father: no you took mine I [[thought]]
+   Target_Child: you took mine mine truck
+   Father: here comes mine
+
+### b0494 (think)
+   Mother: xxx
+   Target_Child: xxx
+   Father: how many people Ross
+>> Father: I [[think]] he does say people also
+   Mother: really
+   Father: yeah
+
+### b0495 (know)
+   Target_Child: yyy
+   Mother: okay
+   Mother: I will hold you and hang up my laundry
+>> Mother: but I would like you to [[know]] that there's nothing to be scared of with that piece of plastic
+   Target_Child: yyy Mommy yyy
+   Target_Child: yyy Mommy doing with that piece of plastic
+
+### b0496 (think)
+   Adult: that go out and find bugs and bring em back to the nest for the babies
+   Target_Child: mmhm
+   Target_Child: 
+>> Adult: do you [[think]] the baby owls are cute
+   Target_Child: no
+   Adult: I dunno
+
+### b0497 (think)
+   Mother: do you
+   Target_Child: yeah
+   Mother: right
+>> Mother: well I [[think]] Anna might be getting them out in a second
+   Mother: what do you think she's got
+   Target_Child: Anna going to put them get them out
+
+### b0498 (think)
+   Participant: okay
+   Participant: and then I noticed you were asking him about body parts
+   Participant: mhm
+>> Participant: of the do you [[think]] he was interested in that
+   Participant: I don't think he cared
+   Participant: he's like
+
+### b0499 (know)
+   Mother: xxx
+   Investigator: it doesn't matter honestly
+>> Mother: I [[know]] it's like
+   Mother: I am self conscious it's like I just try to
+   Mother: like move

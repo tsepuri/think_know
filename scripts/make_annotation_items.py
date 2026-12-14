@@ -8,6 +8,7 @@ labels, kept out of the app so annotators never see them).
 """
 
 import argparse
+import re
 import json
 import pathlib
 import sys
@@ -33,11 +34,16 @@ def sample_tokens(tokens, verbs, per_verb, seed):
 
 def highlight(gloss, token_order, lemma, k):
     """Index of the target verb among the gloss's whitespace words: the token's position when its
-    word is a form of the verb there, else the k-th form of the verb in the gloss."""
+    word is a form of the verb there (a clitic split off: think's), or when it is another spelling
+    (fink, knowed) and no form of any target verb; else the k-th form of the verb in the gloss."""
     words = gloss.lower().split()
     forms = set(ch.TARGET_FORMS[lemma])
-    if 0 < token_order <= len(words) and words[token_order - 1] in forms:
-        return token_order - 1
+    all_forms = {f for fs in ch.TARGET_FORMS.values() for f in fs}
+    base = lambda w: re.sub(r"(n't|'s|'re|'ll|'ve|'d|'m)$", "", w)
+    if 0 < token_order <= len(words):
+        word = base(words[token_order - 1])
+        if word in forms or word not in all_forms:
+            return token_order - 1
     matches = [i for i, w in enumerate(words) if w in forms]
     return matches[min(k, len(matches) - 1)] if matches else None
 

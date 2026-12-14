@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Parser Review</title>
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #ffffff; --ink: #1d1c1a; --muted: #6b6963; --line: #e2e0da;
+    --accent: #2a78d6; --accent-soft: rgba(42, 120, 214, 0.12); --mark: rgba(237, 161, 0, 0.35);
+    --child: #1baf7a; --bad: #c8372d; --bad-soft: rgba(227, 73, 72, 0.13); --ok: #1a7f55;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --card: #201f1c; --ink: #eceae4; --muted: #9c9a93; --line: #34332f;
+      --accent: #5b9be6; --accent-soft: rgba(91, 155, 230, 0.18); --mark: rgba(237, 161, 0, 0.4);
+      --child: #3cc794; --bad: #f07b72; --bad-soft: rgba(240, 123, 114, 0.16); --ok: #4fc591;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-top: 12px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; }
+  .filters label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); }
+  select { font: inherit; font-size: 14px; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 5px 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: 12.5px; }
+  td.num { font-variant-numeric: tabular-nums; }
+  tr.selected td { background: var(--accent-soft); }
+  .item-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .item-head b { font-size: 15px; }
+  .utt { font-size: 17px; margin: 8px 0 4px; }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 2px; font-weight: 600; }
+  .turn { display: grid; grid-template-columns: 120px 1fr; gap: 10px; padding: 2px 6px; font-size: 14px; }
+  .turn .who { color: var(--muted); font-size: 12.5px; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .turn.child .who { color: var(--child); }
+  .turn.target { background: var(--accent-soft); border-radius: 6px; padding: 6px; margin: 3px 0; font-size: 16px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 1px 9px; font-size: 13px; border: 1px solid var(--line); margin: 2px 4px 2px 0; }
+  .pill.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); font-weight: 600; }
+  .pill.ok { color: var(--ok); border-color: var(--ok); }
+  .tag { font-size: 12px; color: var(--muted); }
+  button { font: inherit; font-size: 12.5px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 7px; padding: 2px 8px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  .empty { padding: 24px; text-align: center; color: var(--muted); }
+  @media (max-width: 700px) {
+    .grid { grid-template-columns: 1fr; }
+    .turn { grid-template-columns: 1fr; gap: 0; }
+    .turn .who { text-align: left; }
+    .scroll { overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Parser vs. human review</h1>
+  <div class="muted" id="sub">Loading…</div>
+
+  <section class="card">
+    <div class="filters">
+      <label>Category
+        <select id="focus">
+          <option value="declarative">Declarative</option>
+          <option value="interrogative">Interrogative</option>
+          <option value="polar">Polar question (on human declarative/interrogative)</option>
+          <option value="any">Any category</option>
+        </select>
+      </label>
+      <label>Parser
+        <select id="parser"></select>
+      </label>
+      <label>Errors
+        <select id="kind">
+          <option value="both">Missed + false alarms</option>
+          <option value="missed">Missed (human says it, parser doesn't)</option>
+          <option value="false">False alarms (parser says it, human doesn't)</option>
+        </select>
+      </label>
+      <label>Verb
+        <select id="lemma"><option value="">think + know</option><option>think</option><option>know</option></select>
+      </label>
+      <label>Coder
+        <select id="annotator"><option value="">all coders</option></select>
+      </label>
+    </div>
+  </section>
+
+  <section class="card scroll">
+    <table id="summary"></table>
+    <div class="muted" style="margin-top:6px">Recall: of the judgments the coder gave this category, the share the parser also gave it. Precision: of the judgments the parser gave this category, the share the coder agrees with. One row per coder judgment; "unclear" is left out.</div>
+  </section>
+
+  <div id="list"></div>
+</main>
+
+<script>
+const NAMES = {
+  declarative: "Declarative", interrogative: "Interrogative", infinitival: "Infinitive", NP: "Noun phrase", PP: "Prepositional phrase",
+  ellipsis: "Ellipsis", matrix_wh_question: "Matrix wh-question", parenthetical: "Parenthetical", unclear: "Unclear", "(no parse)": "(no parse)",
+};
+// human labels and the rules' categories on one scale (as in scripts/annotation_agreement.py)
+const HUMAN = { factive_island: "matrix_wh_question" };
+const MODEL = { so: "ellipsis", none: "ellipsis", matrix_wh: "matrix_wh_question", left_clause: "parenthetical" };
+const END = { question: "?", declarative: ".", imperative_emphatic: "!", "trail off": "…", "trail off question": "…?", interruption: " +/", "interruption question": " +/?", "self interruption": " +//", "self interruption question": " +//?" };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let data, judgments, open = new Set();
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+function prepare() {
+  const byItem = new Map(data.items.map((it) => [it.item, it]));
+  judgments = data.labels.filter((a) => a.label !== "unclear" && byItem.has(a.item)).map((a) => {
+    const it = byItem.get(a.item);
+    const models = Object.fromEntries(Object.keys(data.parsers).map((p) => {
+      const m = it.models && it.models[p];
+      return [p, m ? { ...m, shared: MODEL[m.category] || m.category } : { category: "(no parse)", shared: "(no parse)", detail: null, polar: false }];
+    }));
+    return { ...a, human: HUMAN[a.label] || a.label, polar: Boolean(a.polar), lemma: it.lemma, models };
+  });
+}
+
+// is this judgment an error of `kind` for parser p under the current focus?
+function error(j, p, focus, kind) {
+  const m = j.models[p];
+  if (focus === "any") return m.shared !== j.human;
+  if (focus === "polar") {
+    if (!["declarative", "interrogative"].includes(j.human)) return false;
+    const missed = j.polar && !m.polar, falseAlarm = !j.polar && m.polar;
+    return kind === "missed" ? missed : kind === "false" ? falseAlarm : missed || falseAlarm;
+  }
+  const missed = j.human === focus && m.shared !== focus, falseAlarm = j.human !== focus && m.shared === focus;
+  return kind === "missed" ? missed : kind === "false" ? falseAlarm : missed || falseAlarm;
+}
+
+function summary(rows, focus) {
+  const pct = (k, n) => (n ? `${(100 * k / n).toFixed(1)}% <span class="muted">(${k}/${n})</span>` : "–");
+  const head = focus === "any"
+    ? "<tr><th>Parser</th><th>Accuracy</th><th>Errors</th></tr>"
+    : `<tr><th>Parser</th><th>${focus === "polar" ? "Polar" : NAMES[focus]} recall</th><th>Precision</th><th>Missed</th><th>False alarms</th></tr>`;
+  const body = Object.entries(data.parsers).map(([p, name]) => {
+    let cells;
+    if (focus === "any") {
+      const right = rows.filter((j) => j.models[p].shared === j.human).length;
+      cells = `<td class="num">${pct(right, rows.length)}</td><td class="num">${rows.length - right}</td>`;
+    } else {
+      const pool = focus === "polar" ? rows.filter((j) => ["declarative", "interrogative"].includes(j.human)) : rows;
+      const said = (j) => (focus === "polar" ? j.models[p].polar : j.models[p].shared === focus);
+      const truth = (j) => (focus === "polar" ? j.polar : j.human === focus);
+      const tp = pool.filter((j) => said(j) && truth(j)).length, t = pool.filter(truth).length, s = pool.filter(said).length;
+      cells = `<td class="num">${pct(tp, t)}</td><td class="num">${pct(tp, s)}</td><td class="num">${t - tp}</td><td class="num">${s - tp}</td>`;
+    }
+    return `<tr class="${p === $("parser").value ? "selected" : ""}"><td>${esc(name)}</td>${cells}</tr>`;
+  }).join("");
+  $("summary").innerHTML = head + body;
+}
+
+function turnLine(speaker, html, cls) {
+  const child = /child/i.test(speaker || "") ? " child" : "";
+  return `<div class="turn ${cls}${child}"><div class="who">${esc(String(speaker || "?").replace(/_/g, " "))}</div><div>${html}</div></div>`;
+}
+
+function card(it, js, p, focus) {
+  const words = it.words.map((w, i) => (i === it.target ? `<mark>${esc(w)}</mark>` : esc(w))).join(" ") + (END[it.type] || "");
+  const wide = open.has(it.item);
+  const ctx = it.context.filter((t) => (wide ? true : t.offset >= -3 && t.offset <= 2));
+  const gloss = (t) => (t.gloss ? esc(t.gloss) + (END[t.type] || "") : `<span class="muted">(no words)</span>`);
+  const dialogue = [
+    ...ctx.filter((t) => t.offset < 0).map((t) => turnLine(t.speaker, gloss(t), "")),
+    turnLine(it.speaker, words, "target"),
+    ...ctx.filter((t) => t.offset > 0).map((t) => turnLine(t.speaker, gloss(t), "")),
+  ].join("");
+  const humans = js.map((j) => {
+    const flags = [j.polar ? "polar" : "", j.unsure ? "unsure" : ""].filter(Boolean).join(", ");
+    return `<div><span class="pill">${esc(j.annotator)}: <b>${esc(NAMES[j.human] || j.human)}</b>${flags ? ` · ${flags}` : ""}</span>${j.notes ? ` <span class="tag">“${esc(j.notes)}”</span>` : ""}</div>`;
+  }).join("");
+  const models = Object.entries(data.parsers).map(([q, name]) => {
+    const m = js[0].models[q];
+    const wrong = js.some((j) => error(j, q, focus, "both"));
+    const right = js.every((j) => (focus === "polar" ? m.polar === j.polar : m.shared === j.human));
+    return `<tr${q === p ? ' class="selected"' : ""}><td>${esc(name)}</td><td><span class="pill ${wrong ? "bad" : right ? "ok" : ""}">${esc(NAMES[m.shared] || m.shared)}</span>` +
+      `<span class="tag">${esc(m.category)}${m.detail ? "/" + esc(m.detail) : ""}</span></td><td>${m.polar ? "polar" : ""}</td></tr>`;
+  }).join("");
+  return `<section class="card" id="c-${esc(it.item)}">
+    <div class="item-head"><b>${esc(it.item)}</b><span class="tag">${esc(it.lemma)}${it.age_years != null ? ` · child age ${it.age_years}y` : ""}${it.overlap ? " · shared item" : ""} · utterance type: ${esc(it.type)}</span>
+      <button data-ctx="${esc(it.item)}">${wide ? "less context" : "more context"}</button></div>
+    <div style="margin-top:8px">${dialogue}</div>
+    <div class="grid">
+      <div><div class="tag" style="margin-bottom:4px">Human</div>${humans}</div>
+      <div><div class="tag" style="margin-bottom:4px">Parsers (shared label, then the rules' category/detail)</div><table>${models}</table></div>
+    </div>
+  </section>`;
+}
+
+function render() {
+  const focus = $("focus").value, p = $("parser").value, kind = $("kind").value, lemma = $("lemma").value, who = $("annotator").value;
+  ["focus", "parser", "kind", "lemma", "annotator"].forEach((k) => store("review." + k, $(k).value));
+  $("kind").disabled = focus === "any";
+  const rows = judgments.filter((j) => (!lemma || j.lemma === lemma) && (!who || j.annotator === who));
+  summary(rows, focus);
+  const errs = rows.filter((j) => error(j, p, focus, kind));
+  const byItem = new Map();
+  for (const j of errs) byItem.set(j.item, [...(byItem.get(j.item) || []), j]);
+  const items = new Map(data.items.map((it) => [it.item, it]));
+  // show every coder's label on an item, not just the erring one
+  const cards = [...byItem.keys()].sort().map((id) => card(items.get(id), rows.filter((j) => j.item === id), p, focus));
+  $("list").innerHTML = `<div class="muted" style="margin:14px 2px 0">${errs.length} error judgment${errs.length === 1 ? "" : "s"} on ${byItem.size} item${byItem.size === 1 ? "" : "s"} for ${esc(data.parsers[p])}</div>` +
+    (cards.join("") || `<div class="card empty">No errors for this selection.</div>`);
+}
+
+async function load() {
+  const key = new URLSearchParams(location.search).get("key") || "";
+  const res = await fetch(`/api/review?key=${encodeURIComponent(key)}`);
+  if (!res.ok) { $("sub").textContent = "Not available."; return; }
+  data = await res.json();
+  prepare();
+  $("parser").innerHTML = Object.entries(data.parsers).map(([p, name]) => `<option value="${p}">${esc(name)}</option>`).join("");
+  const coders = [...new Set(data.labels.map((a) => a.annotator))].sort();
+  $("annotator").innerHTML += coders.map((c) => `<option>${esc(c)}</option>`).join("");
+  for (const k of ["focus", "parser", "kind", "lemma", "annotator"]) {
+    const v = recall("review." + k);
+    if (v !== null && [...$(k).options].some((o) => o.value === v)) $(k).value = v;
+  }
+  if (!recall("review.parser")) $("parser").value = "gra";
+  $("sub").textContent = `${judgments.length} human judgments on ${new Set(judgments.map((j) => j.item)).size} items from ${coders.length} coders · live labels, parser labels from model_labels.json`;
+  render();
+}
+
+for (const k of ["focus", "parser", "kind", "lemma", "annotator"]) $(k).onchange = render;
+$("list").onclick = (e) => {
+  const b = e.target.closest("button[data-ctx]");
+  if (!b) return;
+  const id = b.dataset.ctx;
+  open.has(id) ? open.delete(id) : open.add(id);
+  render();
+  document.getElementById("c-" + id)?.scrollIntoView({ block: "nearest" });
+};
+load();
+</script>
+</body>
+</html>

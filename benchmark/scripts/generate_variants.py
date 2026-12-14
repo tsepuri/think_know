@@ -125,7 +125,7 @@ def expand_person(row, manipulated_types, comparison_types):
     for person in PERSONS:
         if person == base_person or base_person not in PERSONS:
             continue
-        result = utils.change_person(row["sentence"], row["matrix_subj"], row["matrix_verb"], base_person, person, row["tense"], row["matrix_type"])
+        result = utils.change_person(row["sentence"], row["matrix_subj"], row["matrix_verb"], base_person, person, row["tense"], row["matrix_type"], row["negation"])
         if result is None:
             _skip(row, "matrix_subj_category")
             continue
@@ -147,7 +147,7 @@ def expand_matrix_type(row, manipulated_types, comparison_types):
 def expand_tense(row, manipulated_types, comparison_types):
     if not _wants("tense", manipulated_types, comparison_types) or row["tense"] != "present":
         return [row]
-    new_sentence = utils.change_tense(row["sentence"], row["matrix_subj"], row["matrix_verb"], row["matrix_subj_category"], "present", "past", row["matrix_type"])
+    new_sentence = utils.change_tense(row["sentence"], row["matrix_subj"], row["matrix_verb"], row["matrix_subj_category"], "present", "past", row["matrix_type"], row["negation"])
     if new_sentence is None:
         _skip(row, "tense")
         return [row]
@@ -399,6 +399,61 @@ def requires_violations(rows, vocab):
             if any(_contains(present, e["word"]) for e in vocab.unlicensed_clauses):
                 found.add((i, "embedded_clause", "complementizer"))
     return found
+
+
+# ---------------------------------------------------------------------------
+# Follow-up agreement (config.json "followup_agreement")
+# ---------------------------------------------------------------------------
+
+# present -> past for every copula / do-support form outside the matrix verb
+PAST_FORMS = {"is": "was", "are": "were", "isn't": "wasn't", "aren't": "weren't", "doesn't": "didn't", "don't": "didn't"}
+# B's reply about A's matrix subject: 'A: John knows that X. B: No, he doesn't.'
+_SUBJECT_REPLY = re.compile(r"\bB: (No|Yes), (\w+) (do|does|did)(n't)?\b")
+_TURN_START = re.compile(r"\b([AB]: )([a-z])")
+REPLY_PRONOUN = {"first_person": "you", "second_person": "I"}
+GENDER_PRONOUN = {"M": "he", "F": "she"}
+
+
+def reply_pronoun(row, vocab):
+    """The pronoun B uses for A's matrix subject: I -> you, you -> I, a name or role
+    noun -> he/she by its vocabulary.csv gender (they when it's 'any' or unknown), a
+    pronoun subject -> itself."""
+    person = row["matrix_subj_category"]
+    if person in REPLY_PRONOUN:
+        return REPLY_PRONOUN[person]
+    subj = row["matrix_subj"]
+    if subj.lower() in ("he", "she", "they"):
+        return subj.lower()
+    entry = next((e for e in vocab.pool("person") if e["word"].lower() == subj.lower()), None)
+    return GENDER_PRONOUN.get(entry["gender"] if entry else "", "they")
+
+
+def agree_followup(row, vocab):
+    """Keep a sentence's follow-up (a second clause, sentence or discourse turn that
+    structural expansion and lexical swaps don't know about) in agreement with its
+    matrix clause, for conditions with "followup_agreement": true:
+    - tense: in a past row every present copula/do-support form goes past ('John
+      thought it was raining, and it is not raining.' -> '.., and it was not raining.'),
+      since change_tense only moves the matrix verb and the first copula;
+    - B's reply about A's subject follows A's person, gender and tense ('A: I know
+      that X. B: No, you don't.', 'A: Mary knows .. B: No, she doesn't.');
+    - a turn label is followed by a capital ('A: you know' -> 'A: You know').
+    The follow-up's own pronoun for the embedded subject ('No, it isn't.', 'It is
+    not open.') is authored per seed, so seeds keep embedded subjects that no
+    person swap can reach (it, they, the store), never a name."""
+    sentence = row["sentence"]
+    if row["tense"] == "past":
+        sentence = re.sub(r"\b(" + "|".join(re.escape(f) for f in PAST_FORMS) + r")(?![\w'])",
+                          lambda m: PAST_FORMS[m.group(1)], sentence)
+
+    def reply(m):
+        pronoun = reply_pronoun(row, vocab)
+        person = "third_person" if pronoun in ("he", "she") else "other"
+        return f"B: {m.group(1)}, {pronoun} {utils.do_form(person, row['tense'])}{m.group(4) or ''}"
+
+    sentence = _SUBJECT_REPLY.sub(reply, sentence)
+    sentence = _TURN_START.sub(lambda m: m.group(1) + m.group(2).upper(), sentence)
+    return {**row, "sentence": sentence}
 
 
 # ---------------------------------------------------------------------------
@@ -904,6 +959,8 @@ def make_lexical_variant(rows, vocab, condition, settings):
             varied = apply_fn(rows)
             if requires_violations(varied, vocab) <= requires_violations(rows, vocab):
                 rows = varied
+    if condition.get("followup_agreement"):
+        rows = [agree_followup(r, vocab) for r in rows]
     return _capitalize_first(rows)
 
 
@@ -1094,6 +1151,8 @@ def build_variants(sentences_df, config, vocab, variant_config, n_lexical_varian
             for row in seed_df.to_dict("records"):
                 structural_rows.extend(expand_structural(row, effective_manipulated_types, comparison_types))
             structural_rows = fit_control_verbs(structural_rows, vocab)
+            if condition.get("followup_agreement"):
+                structural_rows = [agree_followup(r, vocab) for r in structural_rows]
             # row_exclusions drop single rows (e.g. a control row) rather than whole sets
             structural_rows = [r for r in structural_rows if not any(_matches(r, e["match"], vocab) for e in row_exclusions)]
             sets.extend(
@@ -1128,7 +1187,7 @@ def build_variants(sentences_df, config, vocab, variant_config, n_lexical_varian
 OUTPUT_COLUMNS = [
     "sent_id", "group_id", "seed_id", "item_in_set", "category", "phenomenon", "subtype", "paradigm",
     "condition", "tense", "negation", "matrix_subj_category", "matrix_subj", "matrix_type",
-    "matrix_verb", "embedded_type", "complementizer", "preposition", "grammaticality",
+    "matrix_verb", "embedded_type", "complementizer", "preposition", "continuation", "grammaticality",
     "sentence", "unique_id", "variant_id", "notes",
 ]
 

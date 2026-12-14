@@ -5,7 +5,9 @@ fork, stanza 1.11.1; see cait_requirements in the README):
 
     cache/cait_env/bin/python scripts/cait_parse.py
 
-Writes cache/childes_mental_verb_cait.parquet, one row per utterance: id, then the parallel
+Utterances with a mental-verb form are target_utterances, then cait_extra_utterances (a form with
+a clitic, or a %mor mental-verb stem under another spelling); classify_cait needs
+variant_targets(%gra rows) to count those spellings. Writes cache/childes_mental_verb_cait.parquet, one row per utterance: id, then the parallel
 lists words, upos, heads, rels. Retraced words (I think [/] I think) are left out, as %gra leaves
 them out. Parsing is resumable: finished chunks are kept in cache/childes_mental_verb_cait_chunks/,
 and a rerun parses only the utterances whose input words changed. With --benchmark, parses the benchmark's think/know
@@ -62,7 +64,8 @@ def main():
             hits = utterances[utterances.id.isin(pd.read_csv(args.ids).id)].reset_index(drop=True)
             name = args.ids.stem + "_cait"
         else:
-            hits = ch.target_utterances(utterances).reset_index(drop=True)
+            # cait_extra_utterances come last, so adding them leaves the earlier chunks' contents unchanged
+            hits = pd.concat([ch.target_utterances(utterances), ch.cait_extra_utterances(utterances, ch.load_target_tokens(CACHE))]).reset_index(drop=True)
             if args.limit:
                 hits = hits.head(args.limit)
             name = "childes_mental_verb_cait" + ("_sample" if args.limit else "")

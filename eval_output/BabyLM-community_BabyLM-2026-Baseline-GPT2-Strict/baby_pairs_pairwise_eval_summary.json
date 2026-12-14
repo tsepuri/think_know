@@ -1,9 +1,16 @@
 {
   "model": "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict",
-  "n_assertions": 3464,
-  "overall_accuracy": 0.809,
+  "n_assertions": 4266,
+  "overall_accuracy": 0.707,
   "overall_control_accuracy": 0.829,
   "by_phenomenon": [
+    {
+      "phenomenon": "At-issueness",
+      "n": 274,
+      "accuracy": 0.631,
+      "control_n": 0,
+      "control_accuracy": null
+    },
     {
       "phenomenon": "CP + Q",
       "n": 192,
@@ -15,6 +22,13 @@
       "phenomenon": "Ellipsis",
       "n": 1200,
       "accuracy": 0.704,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Entailment",
+      "n": 176,
+      "accuracy": 0.409,
       "control_n": 0,
       "control_accuracy": null
     },
@@ -38,9 +52,34 @@
       "accuracy": 0.786,
       "control_n": 0,
       "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "n": 352,
+      "accuracy": 0.136,
+      "control_n": 0,
+      "control_accuracy": null
     }
   ],
   "by_phenomenon_subtype_matrix_type": [
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to declarative",
+      "matrix_type": "declarative",
+      "n": 174,
+      "accuracy": 0.569,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to wh Q",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.74,
+      "control_n": 0,
+      "control_accuracy": null
+    },
     {
       "phenomenon": "CP + Q",
       "subtype": "",
@@ -96,6 +135,15 @@
       "control_accuracy": null
     },
     {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "matrix_type": "declarative",
+      "n": 176,
+      "accuracy": 0.409,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
       "phenomenon": "Factive island",
       "subtype": "",
       "matrix_type": "wh_question",
@@ -137,6 +185,24 @@
       "matrix_type": "declarative",
       "n": 388,
       "accuracy": 0.786,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "matrix_type": "declarative",
+      "n": 176,
+      "accuracy": 0.097,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "polar",
+      "matrix_type": "polar_question",
+      "n": 176,
+      "accuracy": 0.176,
       "control_n": 0,
       "control_accuracy": null
     }

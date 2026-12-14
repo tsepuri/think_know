@@ -54,6 +54,45 @@ def wilson(k, n, z=1.96):
     return centre - half, centre + half
 
 
+def item_mean(hits, items):
+    """(score, k, n) with each item counted once: the mean over items of the share of that item's
+    judgments that are hits. An item two coders labelled the same way scores 0 or 1 like any other;
+    one they disagree on scores 0.5 for a source that matches either coder. k is the summed item
+    scores (so it can end in .5) and n the number of items."""
+    per = pd.DataFrame({"hit": np.asarray(hits, dtype=float), "item": np.asarray(items)}).groupby("item").hit.mean()
+    return (per.mean() if len(per) else np.nan), per.sum(), len(per)
+
+
+def cluster_ci(hits, items, n_boot=2000, seed=0, level=0.95):
+    """95% interval for item_mean, resampling items (not judgments) with replacement, so double-coded
+    items aren't counted as independent evidence. Where every hit is the same the bootstrap collapses
+    to a point, so it falls back on Wilson with n = the number of items."""
+    per = pd.DataFrame({"hit": np.asarray(hits, dtype=float), "item": np.asarray(items)}).groupby("item").hit.mean().to_numpy()
+    if not len(per):
+        return np.nan, np.nan
+    if per.min() == per.max() and per[0] in (0.0, 1.0):
+        return wilson(len(per) * per[0], len(per))
+    idx = np.random.default_rng(seed).integers(0, len(per), (n_boot, len(per)))
+    return tuple(np.percentile(per[idx].mean(1), [50 * (1 - level), 50 * (1 + level)]))
+
+
+def item_f1(said, truth, items, n_boot=2000, seed=0):
+    """(F1, lo, hi) for boolean `said` (the source gives the category) and `truth` (the coder does),
+    each judgment weighted 1 / its item's number of judgments so every item counts once, with a 95%
+    bootstrap interval over items."""
+    said, truth = np.asarray(said, dtype=bool), np.asarray(truth, dtype=bool)
+    codes, uniq = pd.factorize(pd.Series(np.asarray(items)))
+    w = 1 / np.bincount(codes)[codes]
+    f1 = lambda s, t, w: 2 * (w * (s & t)).sum() / max(2 * (w * (s & t)).sum() + (w * (s & ~t)).sum() + (w * (~s & t)).sum(), 1e-12)
+    rows = [np.flatnonzero(codes == i) for i in range(len(uniq))]
+    rng = np.random.default_rng(seed)
+    boot = []
+    for _ in range(n_boot):
+        r = np.concatenate([rows[i] for i in rng.integers(0, len(uniq), len(uniq))])
+        boot.append(f1(said[r], truth[r], w[r]))
+    return f1(said, truth, w), *np.nanpercentile(boot, [2.5, 97.5])
+
+
 def proportion(hits):
     """'0.912 [0.85, 0.95] (n=120)' for a boolean Series."""
     k, n = int(hits.sum()), len(hits)
@@ -86,16 +125,21 @@ def v2_labels(path):
     'you know what' is discourse, and a matrix parenthetical or wh-question is that category
     (what do you think [__ will scare you]); polar is a polar-question matrix."""
     labels = pd.read_json(path, lines=True).sort_values("time").drop_duplicates(["annotator", "item"], keep="last")
+    return labels.assign(human=v2_category(labels), polar=labels.matrix == "polar_question").reset_index(drop=True)
+
+
+def v2_category(labels):
+    """One category per row of v2 (matrix, embedded) labels, as v2_labels describes."""
     human = labels.embedded.where(labels.matrix != "you_know_what", "discourse")
     for matrix in ("parenthetical", "matrix_wh_question"):
         human = human.where(labels.matrix != matrix, matrix)
-    human = human.where((labels.matrix != "unclear") & (labels.embedded != "unclear"), "unclear")
-    return labels.assign(human=human, polar=labels.matrix == "polar_question").reset_index(drop=True)
+    return human.where((labels.matrix != "unclear") & (labels.embedded != "unclear"), "unclear")
 
 
 def parser_labels(to_shared=TO_SHARED):
     """%gra and CAIT (category, detail, polar) per annotation item, categories mapped by `to_shared`."""
-    key = pd.read_csv(ROOT / "annotation" / "data" / "items_key.csv")[["item", "id", "lemma", "k", "overlap"]]
+    key = pd.read_csv(ROOT / "annotation" / "data" / "items_key.csv")
+    key = key.assign(source=key.get("source", "random"), stratum=key.get("stratum"))[["item", "id", "lemma", "k", "overlap", "source", "stratum"]]
     tokens = ch.load_target_tokens(ROOT / "cache")
     tokens = tokens[tokens.utterance_id.isin(key.id)]
     types = pd.DataFrame(json.loads((ROOT / "annotation" / "data" / "items.json").read_text()))[["item", "type"]].merge(key, on="item")
@@ -114,8 +158,9 @@ def parser_labels(to_shared=TO_SHARED):
 
 
 def reliability(labels):
-    print("## Inter-rater reliability (overlap items both coders labelled)\n")
-    wide = labels[labels.overlap].pivot(index="item", columns="annotator", values=["human", "polar"])
+    # every item both coders labelled: the overlap items, plus unique items queued for a second coder (data/recode.json)
+    print("## Inter-rater reliability (items both coders labelled)\n")
+    wide = labels.pivot(index="item", columns="annotator", values=["human", "polar"])
     for a, b in itertools.combinations(sorted(labels.annotator.unique()), 2):
         both = wide.dropna(subset=[("human", a), ("human", b)])
         x, y = both[("human", a)], both[("human", b)]
@@ -161,6 +206,17 @@ def main():
     labels = (v2_labels(args.v2) if args.v2 else load_labels(args)).merge(parser_labels(TO_SHARED_V2 if args.v2 else TO_SHARED), on="item")
     print(labels.groupby("annotator").agg(labels=("item", "size"), overlap=("overlap", "sum"), unsure=("unsure", "mean")).round(2), "\n")
     reliability(labels)
+
+    # items picked because %gra and CAIT disagree (add_disagreement_items.py) would bias the accuracy
+    # estimates, so they get their own section: which parser the coder sided with, per stratum
+    picked = labels[(labels.source == "disagreement") & (labels.human != "unclear")]
+    labels = labels[labels.source != "disagreement"]
+    if len(picked):
+        print(f"## Disagreement items ({len(picked)} judgments of {picked.item.nunique()} items; unclear dropped)\n")
+        sided = picked.assign(gra_right=picked.gra == picked.human, cait_right=picked.cait == picked.human)
+        print(sided.groupby(["stratum", "lemma"]).agg(n=("item", "size"), gra_right=("gra_right", "sum"), cait_right=("cait_right", "sum"),
+                                                     neither=("gra_right", lambda s: int((~s & ~sided.loc[s.index, "cait_right"]).sum()))).to_string(), "\n")
+        print(sided[["item", "annotator", "stratum", "human", "gra", "cait"]].to_string(index=False), "\n")
 
     scored = labels[labels.human != "unclear"]
     print(f"## Parsers vs. human labels ({len(scored)} judgments of {scored.item.nunique()} items; unclear dropped)\n")

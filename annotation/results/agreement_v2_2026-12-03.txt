@@ -1,0 +1,204 @@
+           labels  overlap  unsure
+annotator                         
+pp            115       20    0.03
+tsepuri       103        7    0.00 
+
+## Inter-rater reliability (overlap items both coders labelled)
+
+pp vs tsepuri, n=5 items
+  overall:       agreement 1.000 [0.57, 1.00] (n=5), kappa 1.000
+  declarative:   agreement 1.000 [0.57, 1.00] (n=5), kappa 1.000 (coded declarative: pp 2, tsepuri 2)
+  interrogative: agreement 1.000 [0.57, 1.00] (n=5), kappa nan (coded interrogative: pp 0, tsepuri 0)
+  polar (items both call the same clausal category): agreement 1.000 [0.34, 1.00] (n=2), kappa nan
+
+## Disagreement items (81 judgments of 81 items; unclear dropped)
+
+                                    n  gra_right  cait_right  neither
+stratum                     lemma                                    
+clausal_vs_matrix_wh        know    6          0           5        1
+                            think   7          3           4        0
+clausal_vs_none             know    7          1           3        3
+                            think   5          2           1        2
+gra_decl_cait_interrog      know   12          0          11        1
+                            think   9          5           2        2
+gra_discourse_cait_interrog know    5          5           0        0
+gra_interrog_cait_decl      know   11          9           0        2
+                            think  12          3           8        1
+gra_interrog_cait_discourse know    7          0           7        0 
+
+      item annotator                     stratum              human                gra               cait
+ know-d000   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d001   tsepuri        clausal_vs_matrix_wh      parenthetical        declarative matrix_wh_question
+ know-d002   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d003   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+ know-d004   tsepuri             clausal_vs_none      parenthetical        declarative               none
+think-d005   tsepuri        clausal_vs_matrix_wh matrix_wh_question matrix_wh_question        declarative
+think-d006   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d007   tsepuri             clausal_vs_none        declarative               none        declarative
+ know-d008   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+think-d009   tsepuri        clausal_vs_matrix_wh matrix_wh_question        declarative matrix_wh_question
+ know-d010   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+think-d011   tsepuri        clausal_vs_matrix_wh matrix_wh_question matrix_wh_question        declarative
+think-d012   tsepuri             clausal_vs_none      parenthetical        declarative               none
+ know-d015   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d018   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d019   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+think-d020   tsepuri      gra_decl_cait_interrog      parenthetical        declarative      interrogative
+ know-d021   tsepuri gra_discourse_cait_interrog          discourse          discourse      interrogative
+ know-d022   tsepuri      gra_interrog_cait_decl          discourse      interrogative        declarative
+ know-d023   tsepuri             clausal_vs_none      interrogative        declarative               none
+think-d024   tsepuri      gra_decl_cait_interrog      parenthetical        declarative      interrogative
+think-d025   tsepuri      gra_decl_cait_interrog        declarative        declarative      interrogative
+ know-d026   tsepuri      gra_interrog_cait_decl      parenthetical      interrogative        declarative
+think-d027   tsepuri        clausal_vs_matrix_wh matrix_wh_question matrix_wh_question        declarative
+think-d028   tsepuri             clausal_vs_none        declarative               none        declarative
+think-d029   tsepuri             clausal_vs_none      parenthetical               none        declarative
+ know-d030   tsepuri gra_discourse_cait_interrog          discourse          discourse      interrogative
+ know-d032   tsepuri        clausal_vs_matrix_wh matrix_wh_question        declarative matrix_wh_question
+ know-d033   tsepuri             clausal_vs_none      parenthetical      interrogative               none
+think-d034   tsepuri      gra_decl_cait_interrog        declarative        declarative      interrogative
+ know-d035   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d037   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+ know-d038   tsepuri gra_discourse_cait_interrog          discourse          discourse      interrogative
+ know-d039   tsepuri             clausal_vs_none      interrogative               none      interrogative
+ know-d040   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d041   tsepuri gra_discourse_cait_interrog          discourse          discourse      interrogative
+think-d042   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+think-d043   tsepuri      gra_decl_cait_interrog        declarative        declarative      interrogative
+think-d036   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+think-d031   tsepuri             clausal_vs_none        declarative        declarative               none
+think-d013   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+ know-d014   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+think-d016   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+think-d017   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+ know-d044   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+think-d045   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+think-d046   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+think-d047   tsepuri      gra_decl_cait_interrog        declarative        declarative      interrogative
+ know-d048   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d049   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d050   tsepuri        clausal_vs_matrix_wh matrix_wh_question      interrogative matrix_wh_question
+ know-d051   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+ know-d052   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d053   tsepuri      gra_decl_cait_interrog                 NP        declarative      interrogative
+ know-d054   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+think-d055   tsepuri      gra_decl_cait_interrog        declarative        declarative      interrogative
+ know-d056   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d057   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+think-d058   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+ know-d059   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+ know-d060   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d061   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d062   tsepuri gra_discourse_cait_interrog          discourse          discourse      interrogative
+ know-d063   tsepuri gra_interrog_cait_discourse          discourse      interrogative          discourse
+think-d064   tsepuri             clausal_vs_none        declarative        declarative               none
+ know-d065   tsepuri        clausal_vs_matrix_wh      interrogative matrix_wh_question      interrogative
+ know-d066   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+ know-d067   tsepuri        clausal_vs_matrix_wh matrix_wh_question      interrogative matrix_wh_question
+think-d068   tsepuri      gra_interrog_cait_decl      interrogative      interrogative        declarative
+ know-d069   tsepuri        clausal_vs_matrix_wh        declarative matrix_wh_question        declarative
+think-d070   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+ know-d071   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+think-d072   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative
+think-d073   tsepuri        clausal_vs_matrix_wh matrix_wh_question        declarative matrix_wh_question
+think-d074   tsepuri        clausal_vs_matrix_wh matrix_wh_question        declarative matrix_wh_question
+ know-d075   tsepuri             clausal_vs_none      interrogative      interrogative               none
+think-d076   tsepuri      gra_interrog_cait_decl        declarative      interrogative        declarative
+think-d077   tsepuri        clausal_vs_matrix_wh matrix_wh_question        declarative matrix_wh_question
+ know-d078   tsepuri             clausal_vs_none               none        declarative               none
+think-d080   tsepuri      gra_interrog_cait_decl                 PP      interrogative        declarative
+ know-d081   tsepuri      gra_decl_cait_interrog      interrogative        declarative      interrogative 
+
+## Parsers vs. human labels (135 judgments of 130 items; unclear dropped)
+
+### all
+                                             %gra original               %gra post hoc               CAIT original               CAIT post hoc
+overall accuracy                0.815 [0.74, 0.87] (n=135)  0.874 [0.81, 0.92] (n=135)  0.837 [0.77, 0.89] (n=135)  0.867 [0.80, 0.91] (n=135)
+overall kappa                                        0.762                       0.837                       0.787                       0.826
+declarative recall               0.900 [0.79, 0.96] (n=50)   0.920 [0.81, 0.97] (n=50)   0.920 [0.81, 0.97] (n=50)   0.940 [0.84, 0.98] (n=50)
+declarative precision            0.882 [0.77, 0.94] (n=51)   0.885 [0.77, 0.95] (n=52)   0.920 [0.81, 0.97] (n=50)   0.922 [0.81, 0.97] (n=51)
+interrogative recall             0.750 [0.51, 0.90] (n=16)   0.938 [0.72, 0.99] (n=16)   0.938 [0.72, 0.99] (n=16)   0.938 [0.72, 0.99] (n=16)
+interrogative precision          0.750 [0.51, 0.90] (n=16)   1.000 [0.80, 1.00] (n=15)   0.750 [0.53, 0.89] (n=20)   0.938 [0.72, 0.99] (n=16)
+polar accuracy (human clausal)   0.955 [0.87, 0.98] (n=66)   0.955 [0.87, 0.98] (n=66)   0.970 [0.90, 0.99] (n=66)   0.955 [0.87, 0.98] (n=66)
+polar recall                      0.667 [0.35, 0.88] (n=9)    0.889 [0.56, 0.98] (n=9)    0.778 [0.45, 0.94] (n=9)    0.889 [0.56, 0.98] (n=9)
+polar precision                   1.000 [0.61, 1.00] (n=6)   0.800 [0.49, 0.94] (n=10)    1.000 [0.65, 1.00] (n=7)   0.800 [0.49, 0.94] (n=10)
+
+### think
+                                            %gra original              %gra post hoc              CAIT original              CAIT post hoc
+overall accuracy                0.848 [0.74, 0.92] (n=66)  0.879 [0.78, 0.94] (n=66)  0.879 [0.78, 0.94] (n=66)  0.894 [0.80, 0.95] (n=66)
+overall kappa                                       0.732                      0.782                      0.785                      0.808
+declarative recall              0.929 [0.81, 0.98] (n=42)  0.952 [0.84, 0.99] (n=42)  0.952 [0.84, 0.99] (n=42)  0.976 [0.88, 1.00] (n=42)
+declarative precision           0.929 [0.81, 0.98] (n=42)  0.930 [0.81, 0.98] (n=43)  0.952 [0.84, 0.99] (n=42)  0.953 [0.85, 0.99] (n=43)
+interrogative recall                                  n=0                        n=0                        n=0                        n=0
+interrogative precision          0.000 [0.00, 0.79] (n=1)                        n=0   0.000 [0.00, 0.79] (n=1)                        n=0
+polar accuracy (human clausal)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)
+polar recall                     0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)
+polar precision                  1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)
+
+### know
+                                            %gra original              %gra post hoc              CAIT original              CAIT post hoc
+overall accuracy                0.783 [0.67, 0.86] (n=69)  0.870 [0.77, 0.93] (n=69)  0.797 [0.69, 0.88] (n=69)  0.841 [0.74, 0.91] (n=69)
+overall kappa                                       0.712                      0.825                      0.718                      0.781
+declarative recall               0.750 [0.41, 0.93] (n=8)   0.750 [0.41, 0.93] (n=8)   0.750 [0.41, 0.93] (n=8)   0.750 [0.41, 0.93] (n=8)
+declarative precision            0.667 [0.35, 0.88] (n=9)   0.667 [0.35, 0.88] (n=9)   0.750 [0.41, 0.93] (n=8)   0.750 [0.41, 0.93] (n=8)
+interrogative recall            0.750 [0.51, 0.90] (n=16)  0.938 [0.72, 0.99] (n=16)  0.938 [0.72, 0.99] (n=16)  0.938 [0.72, 0.99] (n=16)
+interrogative precision         0.800 [0.55, 0.93] (n=15)  1.000 [0.80, 1.00] (n=15)  0.789 [0.57, 0.91] (n=19)  0.938 [0.72, 0.99] (n=16)
+polar accuracy (human clausal)  0.917 [0.74, 0.98] (n=24)  0.917 [0.74, 0.98] (n=24)  0.958 [0.80, 0.99] (n=24)  0.917 [0.74, 0.98] (n=24)
+polar recall                     0.500 [0.15, 0.85] (n=4)   1.000 [0.51, 1.00] (n=4)   0.750 [0.30, 0.95] (n=4)   1.000 [0.51, 1.00] (n=4)
+polar precision                  1.000 [0.34, 1.00] (n=2)   0.667 [0.30, 0.90] (n=6)   1.000 [0.44, 1.00] (n=3)   0.667 [0.30, 0.90] (n=6)
+
+### human (rows) vs %gra post hoc (columns)
+gra                 NP  PP  declarative  discourse  interrogative  matrix_wh_question  none  parenthetical  so  All
+human                                                                                                              
+NP                   9   0            2          0              0                   0     0              0   0   11
+PP                   0   2            0          0              0                   0     0              0   0    2
+declarative          0   2           46          0              0                   0     2              0   0   50
+discourse            0   0            0          3              0                   0     0              0   0    3
+interrogative        0   0            0          1             15                   0     0              0   0   16
+matrix_wh_question   0   0            2          0              0                   9     0              0   0   11
+none                 0   0            1          0              0                   0    29              1   0   31
+parenthetical        0   1            1          0              0                   0     4              0   0    6
+so                   0   0            0          0              0                   0     0              0   5    5
+All                  9   5           52          4             15                   9    35              1   5  135
+
+### human (rows) vs CAIT post hoc (columns)
+cait                (no parse)  NP  PP  declarative  discourse  interrogative  matrix_wh_question  none  so  All
+human                                                                                                           
+NP                           0   8   0            1          0              0                   0     2   0   11
+PP                           0   0   2            0          0              0                   0     0   0    2
+declarative                  0   1   0           47          0              0                   0     2   0   50
+discourse                    0   0   0            0          3              0                   0     0   0    3
+interrogative                0   0   0            0          0             15                   0     1   0   16
+matrix_wh_question           0   0   0            1          0              0                   9     1   0   11
+none                         1   0   0            1          0              1                   0    28   0   31
+parenthetical                0   0   0            1          0              0                   0     5   0    6
+so                           0   0   0            0          0              0                   0     0   5    5
+All                          1   9   2           51          3             16                   9    39   5  135
+
+### items where either parser disagrees with the coder (25)
+      item annotator              human  polar                gra               cait                                                                  gloss
+think-0214        pp               none  False        declarative        declarative                                                think you like it a lot
+think-0229        pp matrix_wh_question  False        declarative        declarative speaking of which Honey when do you think you wanna get a big girl bed
+ know-0052        pp      parenthetical  False        declarative        declarative yeah that's enough okay Owen you know I'd like to try to get you to...
+think-0055        pp        declarative  False                 PP               none and some like I think like for Thanksgiving I gave her a project to...
+ know-0242        pp      interrogative  False          discourse      interrogative                  you know what I could spell I could spell baby sitter
+ know-0243        pp        declarative  False               none                 NP and she said I know somewhere somewhere you could go that has got v...
+think-0247        pp      parenthetical  False               none               none well the first one I mean I I read her this I think second and on t...
+ know-0062        pp               none  False      parenthetical               none                                             yeah I know I totally know
+ know-0251        pp               none  False               none         (no parse)                                                                no know
+think-0252        pp                 NP  False                 NP               none                                        thought the caterpillar crossly
+ know-0260        pp                 NP  False        declarative                 NP                     you know me I don't mind I love pancakes for lunch
+ know-0261        pp matrix_wh_question  False matrix_wh_question               none                                   what foods do you think that he knew
+ know-0270        pp                 NP  False                 NP               none this one was wearing shoes while the other one was wearing sneakers...
+think-0274        pp        declarative  False               none        declarative                                                     I thought you know
+ know-0275        pp                 NP  False        declarative                 NP                                                  you know that one huh
+ know-0276        pp      interrogative  False      interrogative               none                        there's his hat don't know if his hat comes off
+ know-0277        pp                 NP  False                 NP        declarative                   like she knows the cup you're sposta drink out of it
+ know-0301        pp               none  False               none      interrogative                                   I don't know what's that turtle like
+think-0305        pp      parenthetical  False               none               none                               were your boots making noise you thought
+think-0226        pp      parenthetical  False               none               none                                                   it comes out I think
+ know-0044        pp      parenthetical  False                 PP               none the only thing we get in new york City you know for people that don...
+ know-0313   tsepuri      parenthetical  False               none               none                                                  the next thing I knew
+ know-0315   tsepuri        declarative  False        declarative               none                                                    I know I don't know
+think-0317   tsepuri matrix_wh_question  False        declarative matrix_wh_question                             what else do you think we needta do doctor
+ know-0318   tsepuri        declarative  False                 PP        declarative                       you know in a minute he'll say can I play please

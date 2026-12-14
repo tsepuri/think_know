@@ -1,0 +1,42 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "n_assertions": 200,
+  "overall_accuracy": 0.665,
+  "overall_control_accuracy": NaN,
+  "by_phenomenon": [
+    {
+      "phenomenon": "Entailment",
+      "n": 100,
+      "accuracy": 0.89,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "n": 100,
+      "accuracy": 0.44,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ],
+  "by_phenomenon_subtype_matrix_type": [
+    {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.89,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.44,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ]
+}

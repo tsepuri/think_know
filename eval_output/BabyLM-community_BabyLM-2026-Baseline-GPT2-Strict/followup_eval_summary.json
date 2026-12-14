@@ -1,0 +1,210 @@
+{
+  "model": "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict",
+  "n_assertions": 3272,
+  "overall_accuracy": 0.865,
+  "overall_control_accuracy": 0.933,
+  "by_phenomenon": [
+    {
+      "phenomenon": "At-issueness",
+      "n": 200,
+      "accuracy": 0.825,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "CP + Q",
+      "n": 100,
+      "accuracy": 0.98,
+      "control_n": 100,
+      "control_accuracy": 0.87
+    },
+    {
+      "phenomenon": "Ellipsis",
+      "n": 1016,
+      "accuracy": 0.787,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Entailment",
+      "n": 100,
+      "accuracy": 0.71,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Factive island",
+      "n": 400,
+      "accuracy": 0.922,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "NP complement",
+      "n": 378,
+      "accuracy": 0.862,
+      "control_n": 378,
+      "control_accuracy": 0.95
+    },
+    {
+      "phenomenon": "Parenthetical",
+      "n": 400,
+      "accuracy": 0.995,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "n": 200,
+      "accuracy": 0.945,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ],
+  "by_phenomenon_subtype_matrix_type": [
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to declarative",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.77,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "At-issueness",
+      "subtype": "Response to wh Q",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.88,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "CP + Q",
+      "subtype": "",
+      "matrix_type": "declarative",
+      "n": 79,
+      "accuracy": 0.987,
+      "control_n": 79,
+      "control_accuracy": 0.835
+    },
+    {
+      "phenomenon": "CP + Q",
+      "subtype": "",
+      "matrix_type": "polar_question",
+      "n": 21,
+      "accuracy": 0.952,
+      "control_n": 21,
+      "control_accuracy": 1.0
+    },
+    {
+      "phenomenon": "Ellipsis",
+      "subtype": "Response to declarative",
+      "matrix_type": "declarative",
+      "n": 400,
+      "accuracy": 0.5,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Ellipsis",
+      "subtype": "Response to polar Q",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 1.0,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Ellipsis",
+      "subtype": "Response to wh Q",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 1.0,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Ellipsis",
+      "subtype": "Standalone",
+      "matrix_type": "declarative",
+      "n": 416,
+      "accuracy": 0.962,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.71,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Factive island",
+      "subtype": "",
+      "matrix_type": "wh_question",
+      "n": 400,
+      "accuracy": 0.922,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "NP complement",
+      "subtype": "NP vs CP copula deletion",
+      "matrix_type": "declarative",
+      "n": 110,
+      "accuracy": 1.0,
+      "control_n": 110,
+      "control_accuracy": 0.945
+    },
+    {
+      "phenomenon": "NP complement",
+      "subtype": "NP vs. PP",
+      "matrix_type": "declarative",
+      "n": 168,
+      "accuracy": 0.952,
+      "control_n": 168,
+      "control_accuracy": 0.982
+    },
+    {
+      "phenomenon": "NP complement",
+      "subtype": "NP vs. new sentence",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.56,
+      "control_n": 100,
+      "control_accuracy": 0.9
+    },
+    {
+      "phenomenon": "Parenthetical",
+      "subtype": "Slifting",
+      "matrix_type": "declarative",
+      "n": 400,
+      "accuracy": 0.995,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.94,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "polar",
+      "matrix_type": "polar_question",
+      "n": 100,
+      "accuracy": 0.95,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ]
+}

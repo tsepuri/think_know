@@ -294,6 +294,37 @@ def _discourse_know(verb):
     return f"{subject + '_' if subject else ''}know_{_word(wh)}"
 
 
+_COPULAS = frozenset({"is", "was", "are", "were"})
+# words passed over before a pseudo-cleft's what (I think [maybe what you need is...])
+_CLEFT_SKIP = frozenset({"maybe", "probably", "actually", "really", "just", "perhaps", "um", "uh", "like", "well", "so"})
+
+
+def _pseudo_cleft(verb):
+    """True if `verb` is think and what follows it is a pseudo-cleft, a declarative whose subject is
+    a what-clause: I think [what he's holding up is his helmet], I think [what happened was that...].
+    What comes first after the verb (past a filler or an adverb like maybe), then a copula
+    (is/was/are/were) within 10 words, with a verb or auxiliary between it and what (so the copula
+    isn't the what-clause's own: think [what it is] is an embedded question) and a word other than
+    'there' after it (think [what else you have] is there anything... starts a new question)."""
+    if verb.lemma_ != "think":
+        return False
+    root = verb
+    while root.head is not None:
+        root = root.head
+    words = [t for t in sorted(root.subtree, key=lambda t: t.i) if t.i > verb.i and t.dep_ not in ("clitic", "punct") and t.pos_.upper() != "PUNCT"]
+    while words and words[0].lower_ in _CLEFT_SKIP:
+        words = words[1:]
+    if not words or _word(words[0]) != "what":
+        return False
+    verbish = lambda t: t.pos_.upper() in ("VERB", "AUX") or bool(re.search(r"'(s|re|ll|d|ve|m)$", t.lower_))
+    seen_verb = words[0].lower_ != "what"  # what's carries its own auxiliary
+    for k, t in enumerate(words[1:11], start=1):
+        if t.lower_ in _COPULAS and seen_verb and k + 1 < len(words) and words[k + 1].lower_ != "there":
+            return True
+        seen_verb = seen_verb or verbish(t)
+    return False
+
+
 def classify_complement(verb, post_hoc=True):
     """(category, detail) for a mental verb token's complement; category is in CATEGORIES.
     Only dependents whose span lies right of the verb count as complements. A clause is
@@ -303,10 +334,13 @@ def classify_complement(verb, post_hoc=True):
     conditions (think [if you said it] [would he know]), is a conditional. post_hoc adds the
     fix found by comparing with the human annotations: discourse 'you/I know what/who' and
     subjectless 'know what/why' (_discourse_know) are their own category, discourse, not bare-wh
-    interrogatives."""
+    interrogatives; and a pseudo-cleft under think (I think [what you need is a nap]) is
+    declarative, not a wh-clause (_pseudo_cleft)."""
     discourse = _discourse_know(verb) if post_hoc else None
     if discourse:
         return "discourse", discourse
+    if post_hoc and _pseudo_cleft(verb):
+        return "declarative", "pseudo_cleft"
     right = [c for c in verb.children if c.i > verb.i and c.left_edge.i > verb.i]
     for dep in ("ccomp", "xcomp", "advcl"):
         for clause in (c for c in right if c.dep_ == dep):
@@ -528,6 +562,27 @@ def target_utterances(utterances):
     return utterances[utterances.gloss.str.lower().str.contains(rf"(?<!\S)(?:{forms})(?!\S)", regex=True)]
 
 
+def cait_extra_utterances(utterances, tokens):
+    """Utterances CAIT should also parse that target_utterances misses: a TARGET_FORMS form with a
+    clitic (think's, know'd), or a %mor TARGET_FORMS stem tagged verb under another spelling (fink,
+    knowed, thinked). In utterance-id order, so cait_parse.py can append them after the others."""
+    forms = "|".join(f for fs in TARGET_FORMS.values() for f in fs)
+    clitic = utterances.gloss.str.lower().str.contains(rf"(?<!\S)(?:{forms})(?:n't|'s|'re|'ll|'ve|'d|'m)(?!\S)", regex=True)
+    tagged = utterances.id.isin(tokens.utterance_id[tokens.stem.isin(list(TARGET_FORMS)) & (tokens.part_of_speech == "verb")])
+    extra = utterances[(clitic | tagged) & ~utterances.id.isin(target_utterances(utterances).id)]
+    return extra.sort_values("id")
+
+
+def variant_targets(gra_verbs):
+    """{(utterance id, CAIT word): lemma} for %gra verb tokens spelled other than TARGET_FORMS (fink,
+    knowed, thinked, 'member), so classify_cait counts those words as the verb in those utterances
+    only (in general 'sink' or 'leaned' are other verbs)."""
+    forms = {f for fs in TARGET_FORMS.values() for f in fs}
+    base = gra_verbs.form.str.lower().str.replace(r"(n't|'s|'re|'ll|'ve|'d|'m)$", "", regex=True)
+    odd = gra_verbs[~base.isin(forms)].assign(base=base)
+    return {(int(i), b): lemma for i, b, lemma in zip(odd.id, odd.base, odd.lemma)}
+
+
 def parse_cached(texts, nlp, path, batch_size=2000, n_process=1):
     """spaCy docs for `texts`, parsed once and cached as a DocBin at `path`, so changes to
     classify_complement apply without reparsing. n_process > 1 needs an `if __name__ == "__main__"` guard."""
@@ -578,24 +633,99 @@ def cait_input(gloss, utterance_type, drop=frozenset()):
     return [w for w, _ in cait_words(gloss, drop)] + ["?" if is_question_type(utterance_type) else "."]
 
 
-def classify_cait(parses, utterances, post_hoc=True):
+def classify_cait(parses, utterances, post_hoc=True, variants=None):
     """One row per mental verb in CAIT parses (cait_parse.py: id, words, upos, heads, rels):
     COLUMNS, where a target is a TARGET_FORMS form tagged VERB, joined with utterance metadata.
-    post_hoc as in classify_complement and is_matrix_polar (the retraced-word fix is in the
-    parses themselves); a parse ending in ? is a question (cait_input)."""
+    `variants` (variant_targets) adds other spellings, each in its own utterance. post_hoc as in
+    classify_complement and is_matrix_polar (the retraced-word fix is in the parses themselves);
+    a parse ending in ? is a question (cait_input)."""
     form_stem = {f: stem for stem, forms in TARGET_FORMS.items() for f in forms}
+    variants = variants or {}
     rows = []
     for uid, words, upos, heads, rels in zip(parses.id, parses.words, parses.upos, parses.heads, parses.rels):
         lowered = [w.lower() for w in words]
-        targets = [i for i, (w, p) in enumerate(zip(lowered, upos)) if w in form_stem and p == "VERB"]
+        stems = [form_stem.get(w) or variants.get((uid, w)) for w in lowered]
+        targets = [i for i, (st, p) in enumerate(zip(stems, upos)) if st and p == "VERB"]
         if not targets:
             continue
         indices = list(range(1, len(words) + 1))
-        stems = [form_stem.get(w, w) for w in lowered]
+        stems = [st or w for st, w in zip(stems, lowered)]
         nodes = _gra_nodes(indices, lowered, stems, upos, [r.split(":")[0] for r in rels], [int(h) for h in heads])
         rows += [(uid, stems[i], lowered[i], *_verb_row(nodes[i + 1], words[-1] == "?", post_hoc)) for i in targets]
     verbs = pd.DataFrame(rows, columns=COLUMNS)
     return verbs.merge(utterances.assign(text=utterances.gloss), on="id", how="left")
+
+
+CLAUSAL = ("declarative", "interrogative")
+QWEN_RUN = "out_v2"  # the second Qwen prompt (scripts/qwen_label.py, with the you know + wh-clause clarification)
+# Qwen answers in the annotation scheme's names; these are the parsers' names for the same categories
+QWEN_TO_PARSER = {"matrix_wh_question": "matrix_wh", "parenthetical": "left_clause"}
+
+
+def load_qwen_labels(cache_dir, run=QWEN_RUN):
+    """Qwen's category for each think/know token it labelled (cache/qwen/<run>/{disagreement,agreement,extra}.jsonl,
+    scripts/qwen_label.py), indexed '<utterance id>:<lemma>:<k>' (k numbers a lemma's tokens in the
+    utterance). The (matrix, embedded) answer becomes one category as for the v2 coders: the embedded
+    label, unless the matrix is 'you know what' (discourse), parenthetical or a matrix wh-question;
+    unclear if either is. Parser names (QWEN_TO_PARSER)."""
+    frames = []
+    # extra: disagreements that appeared after the main run (e.g. tokens CAIT first parsed later)
+    for name in ("disagreement", "agreement", "extra"):
+        path = os.path.join(cache_dir, "qwen", run, f"{name}.jsonl")
+        if os.path.exists(path):
+            frames.append(pd.read_json(path, lines=True))
+    if not frames:
+        return pd.Series(dtype=object)
+    q = pd.concat(frames).drop_duplicates("item").fillna({"matrix": "unclear", "embedded": "unclear"})
+    label = q.embedded.where(q.matrix != "you_know_what", "discourse")
+    for matrix in ("parenthetical", "matrix_wh_question"):
+        label = label.where(q.matrix != matrix, matrix)
+    label = label.where((q.matrix != "unclear") & (q.embedded != "unclear"), "unclear")
+    return pd.Series(label.replace(QWEN_TO_PARSER).values, index=q.item.values, name="category_qwen")
+
+
+def majority_vote(gra, cait, qwen, fallback="cait"):
+    """2-of-3 vote of %gra, CAIT and Qwen per token (aligned Series of categories; Qwen NaN where it
+    has no label) on the clausal decision: declarative, interrogative or other. Where the parsers
+    agree on that, Qwen isn't needed; otherwise the label two of the three give wins. With no majority,
+    `fallback` decides: 'cait' (the default) takes CAIT's label; 'qwen' takes Qwen's where it has one
+    (CAIT's where it doesn't). Returns (winning clausal decision, how it was decided: 'parsers agree',
+    'majority', 'CAIT fallback' or 'Qwen fallback')."""
+    clausal = lambda s: s.where(s.isin(CLAUSAL), "other")
+    g, c, q = clausal(gra), clausal(cait), qwen.where(qwen.isna(), clausal(qwen.fillna("")))
+    agree = g == c
+    vote = g.where(agree, q.where((q == g) | (q == c)))
+    to_qwen = vote.isna() & q.notna() if fallback == "qwen" else pd.Series(False, index=gra.index)
+    how = pd.Series(np.where(agree, "parsers agree", np.where(vote.notna(), "majority", np.where(to_qwen, "Qwen fallback", "CAIT fallback"))), index=gra.index)
+    return vote.fillna(q.where(to_qwen)).fillna(c), how
+
+
+def majority_verbs(gra, cait, qwen, fallback="cait"):
+    """think/know verb rows labelled by majority_vote. `gra` and `cait` are classify_gra_utterances /
+    classify_cait rows, `qwen` load_qwen_labels. Tokens are %gra's think/know tokens, matched to CAIT's
+    by utterance, lemma and k. Each row takes the whole parse row (category, detail, polar, subject,
+    negated) of the parser that agrees with the vote, CAIT's when both do (CAIT's own category when the
+    vote is 'other'); tokens CAIT didn't classify keep %gra's ('%gra only'). Adds k, category_gra,
+    category_cait, category_qwen, vote (how it was decided) and parse ('gra' or 'cait', whose row it is).
+    fallback='qwen' takes Qwen's category with no majority (parse 'qwen'; detail and the rest stay
+    %gra's), as majority_vote describes."""
+    k = lambda v: v[v.lemma.isin(["think", "know"])].assign(k=lambda d: d.groupby(["id", "lemma"]).cumcount())
+    g, c = k(gra).reset_index(drop=True), k(cait)
+    parse_cols = ["category", "detail", "polar", "subject", "negated"]
+    out = g.merge(c[["id", "lemma", "k", *parse_cols]].rename(columns={col: f"{col}_cait" for col in parse_cols}), on=["id", "lemma", "k"], how="left")
+    out = out.rename(columns={"category": "category_gra"})
+    out["category_qwen"] = (out.id.astype(str) + ":" + out.lemma + ":" + out.k.astype(str)).map(qwen)
+    matched = out.category_cait.notna()
+    vote, how = majority_vote(out.category_gra, out.category_cait.fillna(out.category_gra), out.category_qwen, fallback)
+    clausal = lambda s: s.where(s.isin(CLAUSAL), "other")
+    use_qwen = matched & how.eq("Qwen fallback")
+    use_cait = matched & ~use_qwen & (clausal(out.category_cait.fillna("")) == vote)
+    out["vote"] = how.where(matched, "%gra only")
+    out["parse"] = np.where(use_qwen, "qwen", np.where(use_cait, "cait", "gra"))
+    out["category"] = out.category_qwen.where(use_qwen, out.category_cait.where(use_cait, out.category_gra))
+    for col in parse_cols[1:]:
+        out[col] = out[f"{col}_cait"].where(use_cait, out[col])
+    return out.drop(columns=[f"{col}_cait" for col in parse_cols[1:]])
 
 
 def read_conllu(path):

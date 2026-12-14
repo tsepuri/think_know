@@ -1,0 +1,211 @@
+## v1 (random items): 225 judgments of 188 items
+                                                      %gra                        CAIT                        Qwen
+overall accuracy                0.880 [0.83, 0.92] (n=225)  0.853 [0.80, 0.89] (n=225)  0.871 [0.82, 0.91] (n=225)
+overall kappa                                        0.826                       0.787                       0.813
+declarative recall              0.947 [0.89, 0.98] (n=113)  0.920 [0.86, 0.96] (n=113)  0.929 [0.87, 0.96] (n=113)
+declarative precision           0.991 [0.95, 1.00] (n=108)  0.981 [0.93, 0.99] (n=106)  0.955 [0.90, 0.98] (n=110)
+interrogative recall             0.952 [0.77, 0.99] (n=21)   0.905 [0.71, 0.97] (n=21)   0.810 [0.60, 0.92] (n=21)
+interrogative precision          1.000 [0.84, 1.00] (n=20)   1.000 [0.83, 1.00] (n=19)   0.850 [0.64, 0.95] (n=20)
+polar accuracy (human clausal)  0.918 [0.86, 0.95] (n=134)  0.918 [0.86, 0.95] (n=134)  0.910 [0.85, 0.95] (n=134)
+polar recall                     0.955 [0.78, 0.99] (n=22)   0.955 [0.78, 0.99] (n=22)   0.864 [0.67, 0.95] (n=22)
+polar precision                  0.677 [0.50, 0.81] (n=31)   0.677 [0.50, 0.81] (n=31)   0.679 [0.49, 0.82] (n=28)
+
+human (rows) vs Qwen (columns)
+qwen                NP  PP  declarative  ellipsis  interrogative  matrix_wh_question  parenthetical  All
+human                                                                                                   
+NP                  11   0            4         0              0                   0              2   17
+PP                   0   2            0         2              1                   0              0    5
+declarative          2   0          105         1              1                   1              3  113
+ellipsis             0   0            1        43              0                   1              1   46
+interrogative        0   0            0         0             17                   0              4   21
+matrix_wh_question   0   0            0         0              1                  10              0   11
+parenthetical        1   0            0         3              0                   0              8   12
+All                 14   2          110        49             20                  12             18  225
+
+## v2 random items: 135 judgments of 130 items
+                                                      %gra                        CAIT                        Qwen
+overall accuracy                0.874 [0.81, 0.92] (n=135)  0.867 [0.80, 0.91] (n=135)  0.881 [0.82, 0.93] (n=135)
+overall kappa                                        0.837                       0.826                       0.849
+declarative recall               0.920 [0.81, 0.97] (n=50)   0.940 [0.84, 0.98] (n=50)   0.900 [0.79, 0.96] (n=50)
+declarative precision            0.885 [0.77, 0.95] (n=52)   0.922 [0.81, 0.97] (n=51)   0.918 [0.81, 0.97] (n=49)
+interrogative recall             0.938 [0.72, 0.99] (n=16)   0.938 [0.72, 0.99] (n=16)   1.000 [0.81, 1.00] (n=16)
+interrogative precision          1.000 [0.80, 1.00] (n=15)   0.938 [0.72, 0.99] (n=16)   0.889 [0.67, 0.97] (n=18)
+polar accuracy (human clausal)   0.955 [0.87, 0.98] (n=66)   0.955 [0.87, 0.98] (n=66)   0.955 [0.87, 0.98] (n=66)
+polar recall                      0.889 [0.56, 0.98] (n=9)    0.889 [0.56, 0.98] (n=9)    1.000 [0.70, 1.00] (n=9)
+polar precision                  0.800 [0.49, 0.94] (n=10)   0.800 [0.49, 0.94] (n=10)   0.750 [0.47, 0.91] (n=12)
+
+human (rows) vs Qwen (columns)
+qwen                NP  PP  declarative  discourse  interrogative  matrix_wh_question  none  parenthetical  so  All
+human                                                                                                              
+NP                   7   0            2          0              0                   0     0              2   0   11
+PP                   0   2            0          0              0                   0     0              0   0    2
+declarative          0   1           45          0              0                   0     1              3   0   50
+discourse            0   0            0          2              1                   0     0              0   0    3
+interrogative        0   0            0          0             16                   0     0              0   0   16
+matrix_wh_question   1   0            0          0              0                  10     0              0   0   11
+none                 0   0            1          0              1                   0    28              1   0   31
+parenthetical        0   0            1          0              0                   0     1              4   0    6
+so                   0   0            0          0              0                   0     0              0   5    5
+All                  8   3           49          2             18                  10    30             10   5  135
+
+## v2 disagreement items: 81 judgments
+
+                                  %gra right      CAIT right      Qwen right     
+                                         sum size        sum size        sum size
+stratum                     lemma                                                
+clausal_vs_matrix_wh        know           0    6          5    6          4    6
+                            think          3    7          4    7          7    7
+clausal_vs_none             know           1    7          3    7          4    7
+                            think          2    5          1    5          3    5
+gra_decl_cait_interrog      know           0   12         11   12         10   12
+                            think          5    9          2    9          5    9
+gra_discourse_cait_interrog know           5    5          0    5          2    5
+gra_interrog_cait_decl      know           9   11          0   11          8   11
+                            think          3   12          8   12          6   12
+gra_interrog_cait_discourse know           0    7          7    7          6    7 
+
+overall: {'%gra': '0.346 [0.25, 0.45] (n=81)', 'CAIT': '0.506 [0.40, 0.61] (n=81)', 'Qwen': '0.679 [0.57, 0.77] (n=81)'} 
+
+## Items against the verb's usual category (all judgments, v1 and v2): recall of the coder's label
+  think interrogative: %gra 0.600 [0.23, 0.88] (n=5), CAIT 0.400 [0.12, 0.77] (n=5), Qwen 0.800 [0.38, 0.96] (n=5)
+  know declarative: %gra 0.846 [0.66, 0.94] (n=26), CAIT 0.885 [0.71, 0.96] (n=26), Qwen 0.731 [0.54, 0.86] (n=26)
+  know discourse: %gra 0.500 [0.28, 0.72] (n=16), CAIT 0.625 [0.39, 0.82] (n=16), Qwen 0.688 [0.44, 0.86] (n=16)
+  know parenthetical: %gra 0.067 [0.01, 0.30] (n=15), CAIT 0.067 [0.01, 0.30] (n=15), Qwen 0.800 [0.55, 0.93] (n=15)
+
+## v2 judgments Qwen gets wrong (42)
+      item       source              human                gra               cait               qwen                                                                                      gloss                                                                                     reason
+ know-0211       random        declarative        declarative        declarative      parenthetical                                  the food and stuff is different but you know it's similar The verb 'know' is used parenthetically to comment on the preceding clause 'the food an...
+think-0214       random               none        declarative        declarative        declarative                                                                    think you like it a lot The verb 'think' is used in a declarative statement ('I think you like it a lot') where...
+ know-0047       random        declarative        declarative        declarative                 PP          and I think if they were home with me all the time they'd know you know more than The verb 'know' is used in a declarative statement ('I think... they'd know'). It is fo...
+ know-0238       random               none               none               none      parenthetical                                         it's the same color as the circus we know isn't it The verb 'know' is part of the tag question 'isn't it?', which asks for confirmation of...
+think-0239       random        declarative        declarative        declarative      parenthetical                                                                 okay okay think you got it The verb 'think' is used parenthetically to comment on the subsequent question 'you got...
+think-0247       random      parenthetical               none               none        declarative well the first one I mean I I read her this I think second and on the first page she wa... The verb 'think' is used in a declarative statement ('I think') and is followed by a de...
+think-0252       random                 NP                 NP               none        declarative                                                            thought the caterpillar crossly The verb 'thought' is used in a declarative statement where the subject (the caterpilla...
+ know-0260       random                 NP        declarative                 NP      parenthetical                                         you know me I don't mind I love pancakes for lunch The verb 'know' is used in the phrase 'you know me' as a parenthetical or discourse mar...
+ know-0261       random matrix_wh_question matrix_wh_question               none                 NP                                                       what foods do you think that he knew The verb 'knew' is the main verb of the embedded clause following 'think', taking the w...
+ know-0270       random                 NP                 NP               none      parenthetical this one was wearing shoes while the other one was wearing sneakers or you know things ... The highlighted 'know' is a parenthetical expression set off by the preceding 'or' and ...
+think-0274       random        declarative               none        declarative               none                                                                         I thought you know The verb 'thought' is used in a declarative statement ('I thought') followed by the par...
+ know-0275       random                 NP        declarative                 NP        declarative                                                                      you know that one huh The verb 'know' is used in a declarative statement where the speaker asserts that the l...
+ know-0288       random          discourse          discourse          discourse      interrogative                                                                                   know why The utterance 'know why?' is a fragment where the verb 'know' is used in a question for...
+ know-0301       random               none               none      interrogative      interrogative                                                       I don't know what's that turtle like The verb 'know' is used in a declarative statement ('I don't know') and is followed by ...
+think-0305       random      parenthetical               none               none               none                                                   were your boots making noise you thought The verb 'thought' is part of a yes/no question structure ('were your boots making nois...
+ know-0318       random        declarative                 PP        declarative      parenthetical                                           you know in a minute he'll say can I play please The verb 'know' is used parenthetically to comment on the subsequent declarative clause...
+ know-d001 disagreement      parenthetical        declarative matrix_wh_question        declarative                                     not where I dunno what its who knows it's not very wet The verb 'knows' is the main verb of the embedded clause 'who knows', which functions a...
+ know-d004 disagreement      parenthetical        declarative               none            unclear                                                         and the first thing I know I'm xxx The verb 'know' is used in a declarative statement ('I know') but is immediately follow...
+ know-d007 disagreement        declarative               none        declarative      parenthetical but you know he does he he you know he'll do a lot of you know I mean he knows words li... The highlighted 'know' is part of the parenthetical expression 'you know' which comment...
+think-d020 disagreement      parenthetical        declarative      interrogative      interrogative                                                              I think where's my money gone The verb 'think' is followed by a wh-clause ('where's my money gone?') which functions ...
+ know-d021 disagreement          discourse          discourse      interrogative      interrogative                                               you know what it reminded me of when we went The verb 'know' is followed by the wh-clause 'what it reminded me of when we went...', ...
+think-d024 disagreement      parenthetical        declarative      interrogative        declarative                                          and she's thinking oh dear what have I been doing The verb 'thinking' is used in a declarative clause ('she's thinking') and is followed ...
+think-d029 disagreement      parenthetical               none        declarative        declarative                                                     this I think shows a girl like sharing The verb 'think' is used in a declarative statement where the speaker expresses an opin...
+ know-d030 disagreement          discourse          discourse      interrogative               none                                                       and we didn't you know what I didn't The verb 'know' is part of a self-repair/restart where the speaker corrects 'didn't you...
+ know-d038 disagreement          discourse          discourse      interrogative      parenthetical I know what you know there's a book that we read the other night that you liked can you... The verb 'know' is used in the phrase 'you know' as a parenthetical discourse marker, s...
+ know-d040 disagreement      interrogative      interrogative        declarative          discourse              know what Grammy useta do she useta put cornflakes in a bag crush them all up The verb 'know' is followed by the bare wh-word 'what', which sets up the subsequent na...
+think-d042 disagreement      interrogative        declarative      interrogative               none                                    oh I think when we went shopping with grandma didn't we The verb 'think' is used in a declarative statement where the speaker is recalling a pa...
+think-d036 disagreement        declarative      interrogative        declarative      interrogative                                 and I think she thought if I hadn't locked it you'd be off The verb 'thought' is used in a declarative statement ('I think she thought...'). It is...
+think-d031 disagreement        declarative        declarative               none      interrogative do you think if we had a friend who had a race car do you think we could be a race car ... The highlighted verb 'think' is part of the main clause of a yes/no question ('do you t...
+think-d013 disagreement        declarative      interrogative        declarative      interrogative do you think if you said you_know any of the names that he would recognize like some of... The verb 'think' is the main verb of a yes/no question ('do you think...'), making it a...
+ know-d014 disagreement      interrogative      interrogative        declarative          discourse              you know what you useta do when you were a baby when I fed you food like that The verb 'know' is part of the phrase 'you know what' which functions as a discourse ma...
+think-d045 disagreement        declarative      interrogative        declarative      interrogative I'm just saying I think if you look at her jumper and you look at those socks or leggin... The verb 'think' is used in a declarative statement ('I think...'). It is followed by a...
+think-d046 disagreement        declarative      interrogative        declarative      interrogative                          do you think if you were to race an octopus on land who would win The verb 'think' is the main verb in a yes/no question structure ('do you think...'), m...
+think-d047 disagreement        declarative        declarative      interrogative      interrogative                                                  I think they whether you stay in one spot The verb 'think' is used in a declarative statement ('I think...'). It is followed by a...
+ know-d053 disagreement                 NP        declarative      interrogative      interrogative                                        he knows exotic what's considered considered exotic The verb 'knows' is part of a declarative statement where the speaker is explaining the...
+ know-d057 disagreement      interrogative        declarative      interrogative          discourse                                                  so you know what colors they're sposta be The verb 'know' is part of the set phrase 'you know what' which introduces the followin...
+think-d058 disagreement        declarative      interrogative        declarative      interrogative                                 I thought if you hadn't realized I'm not going to tell you The verb 'thought' is used in a declarative statement ('I thought...'). It is followed ...
+ know-d060 disagreement      interrogative      interrogative        declarative          discourse                     thank you Margaret you know what Margaret you know what we're gonna do The highlighted verb 'know' is part of the set-up phrase 'you know what' which introduc...
+ know-d063 disagreement          discourse      interrogative          discourse               none                                                                      oh you know what Nina The verb 'know' is followed by the bare wh-word 'what' which sets up the subsequent sta...
+ know-d065 disagreement      interrogative matrix_wh_question      interrogative matrix_wh_question                                                              what do you know what this is The verb 'know' is preceded by the wh-word 'what' which has been extracted from its com...
+think-d076 disagreement        declarative      interrogative        declarative      interrogative because I think if I've just found them on the top shelf they must have been in the hou... The verb 'think' is used in a declarative statement ('I think...'). It is followed by a...
+ know-d078 disagreement               none        declarative               none        declarative I don't know she she wasn't wasn't interested interested the that much in most of the a... The verb 'know' is used in a declarative statement ('I don't know...') and takes a foll... 
+
+16 sampled disagreements now agree under the current rules (dropped); 1 new disagreements have no Qwen label
+
+## Corpus disagreements (16,591 tokens): whose label Qwen gives
+sides_with                                   %gra  CAIT  neither    All
+lemma gra                cait                                          
+know  NP                 declarative           48   147      126    321
+      PP                 declarative           11    35       60    106
+      declarative        NP                   279   459      217    955
+                         interrogative          4   186       18    208
+                         matrix_wh_question    12    38       26     76
+                         none                 652   656     1494   2802
+      discourse          interrogative         46    30        9     85
+      infinitival        declarative           18    91       73    182
+      interrogative      declarative          332    19       59    410
+                         discourse            168   663       72    903
+                         matrix_wh_question    11    46       17     74
+                         none                1002    32      247   1281
+      none               declarative           42   765      542   1349
+                         interrogative          7   145       41    193
+think NP                 declarative          220   714      148   1082
+      PP                 declarative           71    84       20    175
+      declarative        NP                   217    26       45    288
+                         matrix_wh_question   106  1418       30   1554
+                         none                 758   114      212   1084
+                         parenthetical         78     3      892    973
+      infinitival        declarative           11   172       86    269
+      interrogative      none                  60    18       43    121
+      matrix_wh_question declarative          551    26        5    582
+      none               declarative           21   649      203    873
+All                                          4725  6536     4685  15946 
+
+Qwen's own label, top cells:
+qwen                                          NP  PP  declarative  discourse  infinitival  interrogative  matrix_wh_question  none  parenthetical  so  unclear
+lemma gra                cait                                                                                                                                 
+know  NP                 declarative          48   0          147          2            1             30                   4    18             65   0        6
+      PP                 declarative           1  11           35          0            0             14                   4     2             38   0        1
+      declarative        NP                  459   2          279          3            0             17                  14    25            140   3       13
+                         interrogative         0   0            4          4            0            186                   7     0              6   0        1
+                         matrix_wh_question    0   0           12          0            0              4                  38     4             18   0        0
+                         none                 42   2          652         11            3            262                   5   656           1126   0       43
+      discourse          interrogative         0   0            0         46            0             30                   2     1              5   0        1
+      infinitival        declarative          11   2           91          1           18              2                   2    23             22   0       10
+      interrogative      declarative           1   1           19         18            0            332                   9     1             27   0        2
+                         discourse             0   0            3        663            0            168                  12     3             52   0        2
+                         matrix_wh_question    0   0            1          2            0             11                  46     1              9   0        4
+                         none                  4   0           31         44            0           1002                   6    32            155   0        7
+      none               declarative           7   7          765          4            2             83                   3    42            421   0       15
+                         interrogative         1   0            5          7            0            145                   6     7             22   0        0
+think NP                 declarative         220   1          714          0            1              2                  69    36             14   0       25
+      PP                 declarative           2  71           84          0            0              5                  10     1              2   0        0
+      declarative        NP                   26   0          217          0            0              4                   6    16              5   0       14
+                         matrix_wh_question    0   0          106          2            0             20                1418     1              5   0        2
+                         none                 10  14          758          0            0             24                  37   114             96   3       28
+                         parenthetical         3   0           78          0            0              7                 880     1              3   0        1
+      infinitival        declarative          17   0          172          0           11              1                  17     8             13   0       30
+      interrogative      none                  0   3           17          0            0             60                   8    18             13   0        2
+      matrix_wh_question declarative           0   0           26          0            0              4                 551     0              0   0        1
+      none               declarative          14   6          649          0            1             11                 106    21             42   6       17 
+
+## Agreement sample: how often Qwen overturns a label both parsers give
+  know declarative: 0.190 [0.16, 0.23] (n=500); Qwen says {'parenthetical': 61, 'matrix_wh_question': 16, 'interrogative': 10, 'none': 5, 'NP': 1, 'PP': 1, 'unclear': 1}
+  know interrogative: 0.118 [0.09, 0.15] (n=500); Qwen says {'discourse': 28, 'matrix_wh_question': 13, 'parenthetical': 11, 'none': 3, 'declarative': 3, 'unclear': 1}
+  think declarative: 0.075 [0.06, 0.10] (n=550); Qwen says {'interrogative': 21, 'matrix_wh_question': 15, 'none': 3, 'unclear': 1, 'parenthetical': 1}
+  think interrogative: 0.329 [0.29, 0.37] (n=450); Qwen says {'declarative': 43, 'none': 30, 'matrix_wh_question': 28, 'PP': 18, 'unclear': 13, 'parenthetical': 8, 'discourse': 3, 'NP': 3, 'so': 2}
+
+## Corpus shares: parsers' label where they agree, Qwen's where they disagree on a clausal label
+  tokens changed by Qwen relative to each parser's own label: {'gra': 11621, 'cait': 9790}
+  (shares need every think/know token; the notebook computes them from parse_pairs)
+
+## 2-of-3 majority (%gra, CAIT, Qwen) on the disagreements: tokens with no majority
+  4,820 of 16,591 (29.1%)
+lemma  gra            cait           qwen              
+know   declarative    none           parenthetical         1126
+think  declarative    parenthetical  matrix_wh_question     880
+know   none           declarative    parenthetical          421
+       declarative    none           interrogative          262
+       interrogative  none           parenthetical          155
+       declarative    NP             parenthetical          140
+think  none           declarative    matrix_wh_question     106
+       declarative    none           parenthetical           96
+know   none           declarative    interrogative           83
+think  NP             declarative    matrix_wh_question      69
+know   NP             declarative    parenthetical           65
+       interrogative  discourse      parenthetical           52
+                      none           discourse               44
+       declarative    none           unclear                 43
+think  none           declarative    parenthetical           42
+know   declarative    none           NP                      42
+       PP             declarative    parenthetical           38
+think  declarative    none           matrix_wh_question      37
+       NP             declarative    none                    36
+know   interrogative  none           declarative             31

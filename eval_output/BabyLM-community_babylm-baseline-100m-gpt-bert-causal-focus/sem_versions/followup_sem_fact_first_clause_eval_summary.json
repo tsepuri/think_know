@@ -1,0 +1,51 @@
+{
+  "model": "BabyLM-community/babylm-baseline-100m-gpt-bert-causal-focus",
+  "n_assertions": 300,
+  "overall_accuracy": 0.767,
+  "overall_control_accuracy": NaN,
+  "by_phenomenon": [
+    {
+      "phenomenon": "Entailment",
+      "n": 100,
+      "accuracy": 0.78,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "n": 200,
+      "accuracy": 0.76,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ],
+  "by_phenomenon_subtype_matrix_type": [
+    {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.78,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.72,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "polar",
+      "matrix_type": "polar_question",
+      "n": 100,
+      "accuracy": 0.8,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ]
+}

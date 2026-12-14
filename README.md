@@ -56,6 +56,44 @@ eval_output/
   unigram/                                     # cached unigram counts for SLOR
 ```
 
+### follow-up scoring
+
+`--score-target followup` scores a multi-sentence item on its follow-up only, conditioned
+on everything before it: the B turn of a mini-discourse ('A: It is raining. B:' is context),
+a second sentence ('John doesn't know it is raining.' is context for ' It is raining.'), or, in
+sem/prag items only, a clause joined by ', and'/', but'. Single-sentence items are still scored
+whole. Outputs get a `followup_` prefix, and `pairs_scored.csv` gets `sentence1_target` /
+`sentence2_target` showing the span that was scored.
+
+```bash
+python -m scripts.eval --model gpt2 --score-target followup
+```
+
+### Entailment/Projection wordings
+
+`benchmark/scripts/make_sem_versions.py` rewrites the Entailment and Projection rows of
+`sentences.csv` in the six wordings from `sentences_new.csv` and expands each like
+`sentences.csv` into `benchmark/data/sem_versions/` (`sentences_<name>.csv`,
+`sentences_with_variants_<name>.csv`, `pairs_sem_<name>.csv`, `pairs_pairwise_sem_<name>.csv`):
+
+| name | wording |
+|---|---|
+| `and_clause` | John knows it is raining, and it is not raining. (`sentences.csv`'s own) |
+| `contrast_clause` | John knows it is raining, but it is not raining. (and/but marks the expected contrast; no polar) |
+| `fact_first_clause` | It is not raining, but John knows it is raining. |
+| `dialogue` | A: It is not raining. B: John knows it is raining. |
+| `two_sentence` | John knows it is raining. It is not raining. (Projection's `and_clause`) |
+| `fact_first_two_sentence` | It is not raining. John knows it is raining. |
+
+`scripts/eval_sem_versions.py` scores all of them, whole-item and follow-up, into
+`eval_output/<model>/sem_versions/`, plus follow-up runs of `pairs.csv`/`pairs_pairwise.csv`,
+loading each model once (`--max-gpu-memory 5GiB` shards a model over GPUs that are partly in use):
+
+```bash
+python -m benchmark.scripts.make_sem_versions
+python -m scripts.eval_sem_versions --model gpt2 --model meta-llama/Llama-3.1-8B
+```
+
 ### SLOR scoring
 
 `eval_slor_manual.py` scores the same pairs with SLOR (model logprob minus a unigram model's
@@ -80,7 +118,7 @@ and `scripts/` import.
 
 - `benchmark/data/`: benchmark inputs and generated pairs; `benchmark/scripts/`: their generators
 - `scripts/`: scoring, plotting, and `childes.py` (behind the CHILDES notebook); `figures/`: plots from `plot_eval.py`
-- `notebooks/`: marimo notebooks
+- `notebooks/`: marimo notebooks (`childes_think_know.py`; `childes_parsers.py`: how the complement labels were checked and chosen)
 - `cache/` (gitignored): downloaded CHILDES tables, parses, and notebook figures
 
 ## CHILDES think/know analysis
@@ -109,6 +147,17 @@ marimo edit notebooks/childes_think_know.py   # first run opens a Redivis login 
   matches all the columns in a `match` (a list matches any of its values), and
   the entry records the `reason`, e.g. factive island's present-tense first
   person and its `when` questions. `row_exclusions` drop only the matching rows.
+  Each condition's `category` (`syntax`, `sem/prag`, or `both`) is copied into
+  `pairs.csv` and the eval results for topline splits. The sem/prag conditions
+  (Entailment, Projection, At-issueness) cross `matrix_verb` with a
+  `continuation` column (`affirm`/`deny`, or `matrix_denial`/`embedded_denial`
+  for a reply), and set `"followup_agreement": true` so that the follow-up
+  sentence or reply stays in agreement with the matrix clause after expansion (see
+  `agree_followup`). In a past-tense set the follow-up goes past too ('.., and it
+  was not raining.'). B's reply follows A's subject ('A: I know that X. B: No,
+  you don't.', 'A: Mary knows .. B: No, she doesn't.'). Because the follow-up
+  can't be built from an arbitrary clause, those conditions vary their embedded
+  content through hand-authored seeds, not `free_embedded_clause`.
   No sentence appears twice in the file: an axis copy whose untoggled rows would
   repeat another set's (the `whether` rows of a that-deleted CP + Q set, the NP
   rows of an NP vs. PP `of` set) loses its base copy and keeps only all-new

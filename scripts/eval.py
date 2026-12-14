@@ -67,6 +67,47 @@ def token_logprobs(text, model, tokenizer, device):
     return targets, torch.log_softmax(logits, dim=-1).gather(1, targets[:, None])[:, 0]
 
 
+# --score-target followup: where a multi-sentence item's follow-up starts. A second turn
+# ('A: .. B: ..', with the 'B:' label in the context) or a second sentence ('.. It is not raining.') anywhere; a second clause
+# joined by ', and'/', but' only in sem/prag items, whose conditions are built as a
+# clause plus a follow-up ('John knows it is raining, and it is not raining.') - in a
+# syntax item a comma is part of the structure under test.
+_TURN = re.compile(r"(?<=B:) ")
+_SENTENCE = re.compile(r"(?<=[.?!]) (?=[A-Z])")
+_CLAUSE = re.compile(r"(?<=,) (?=(?:and|but) )")
+
+
+def split_followup(text, category=""):
+    """(context, target) with context + target == text and target starting at the last
+    follow-up boundary (the space before it goes with the target, so it tokenizes as it
+    would mid-sentence), or ("", text) for a single-sentence item."""
+    patterns = [_TURN, _SENTENCE] + ([_CLAUSE] if category == "sem/prag" else [])
+    for pattern in patterns:
+        starts = [m.start() for m in pattern.finditer(text)]
+        if starts:
+            return text[:starts[-1]], text[starts[-1]:]
+    return "", text
+
+
+def target_logprob(context, target, model, tokenizer, device):
+    """Mean log-probability per token of `target`, each token conditioned on BOS, all of
+    `context` and the target tokens before it. Context and target are tokenized
+    separately, so the boundary always falls between tokens (the target starts with
+    a space, which BPE tokenizers attach to its first word, as they would in the full
+    text)."""
+    bos = tokenizer.bos_token_id if tokenizer.bos_token_id is not None else tokenizer.eos_token_id
+    if bos is None:
+        raise ValueError(f"{tokenizer.name_or_path} has no BOS or EOS token to condition on")
+    context_ids = tokenizer(context, add_special_tokens=False).input_ids if context else []
+    target_ids = tokenizer(target, add_special_tokens=False).input_ids
+    input_ids = torch.tensor([[bos] + context_ids + target_ids], device=device)
+    with torch.no_grad():
+        logits = model(input_ids, return_dict=True).logits[0, :-1].float()
+    targets = input_ids[0, 1:]
+    logprobs = torch.log_softmax(logits, dim=-1).gather(1, targets[:, None])[:, 0]
+    return logprobs[len(context_ids):].mean().item()
+
+
 def sentence_logprob(text, model, tokenizer, device):
     """Mean log-probability per token, i.e. length-normalized.
 
@@ -80,21 +121,44 @@ def sentence_logprob(text, model, tokenizer, device):
     return logprobs.mean().item()
 
 
-def build_logprob_cache(pairs_df, model, tokenizer, device):
+def sentence_category(pairs_df):
+    """text -> category, for split_followup."""
+    long = pd.concat([
+        pairs_df[["sentence1", "category"]].set_axis(["text", "category"], axis=1),
+        pairs_df[["sentence2", "category"]].set_axis(["text", "category"], axis=1),
+    ])
+    return dict(zip(long["text"], long["category"]))
+
+
+def build_logprob_cache(pairs_df, model, tokenizer, device, score_target="full"):
     """Score every distinct sentence text once and cache the result.
 
     The same sentence text can appear in many rows (shared across condition_types, or
     reused as e.g. both a minuend and a subtrahend sentence), so scoring by unique text
-    avoids redundant forward passes.
+    avoids redundant forward passes. With score_target="followup", a multi-sentence
+    item is scored on its follow-up only, given the rest as context (split_followup);
+    a single-sentence item is still scored whole.
     """
     texts = pd.unique(pd.concat([pairs_df["sentence1"], pairs_df["sentence2"]]))
-    return {text: sentence_logprob(text, model, tokenizer, device) for text in texts}
+    if score_target == "full":
+        return {text: sentence_logprob(text, model, tokenizer, device) for text in texts}
+    categories = sentence_category(pairs_df)
+    return {
+        text: target_logprob(*split_followup(text, categories.get(text, "")), model, tokenizer, device)
+        for text in texts
+    }
 
 
-def score_pairs(pairs_df, cache):
+def score_pairs(pairs_df, cache, score_target="full"):
     """Attach each pair's sentence-level logprobs and their margin (sentence1 - sentence2)
-    using the cached scores."""
+    using the cached scores. With score_target="followup", also the scored span of each
+    sentence (sentence1_target, sentence2_target)."""
     pairs_df = pairs_df.copy()
+    if score_target == "followup":
+        for col in ("sentence1", "sentence2"):
+            pairs_df[f"{col}_target"] = [
+                split_followup(text, cat)[1].strip() for text, cat in zip(pairs_df[col], pairs_df["category"])
+            ]
     pairs_df["sentence1_logprob"] = pairs_df["sentence1"].map(cache)
     pairs_df["sentence2_logprob"] = pairs_df["sentence2"].map(cache)
     pairs_df["margin"] = pairs_df["sentence1_logprob"] - pairs_df["sentence2_logprob"]
@@ -143,11 +207,15 @@ def summarize_with_controls(results, group_by):
     stats = df.groupby(keys + ["bucket"])["correct"].agg(n="count", accuracy="mean")
     stats = stats.unstack("bucket")
 
+    def column(stat, bucket, fill):
+        # a file with no control (or no critical) assertions has no such column
+        return stats[(stat, bucket)] if (stat, bucket) in stats.columns else pd.Series(fill, index=stats.index)
+
     summary = pd.DataFrame(index=stats.index)
-    summary["n"] = stats.get(("n", "critical"), 0).fillna(0).astype(int)
-    summary["accuracy"] = stats.get(("accuracy", "critical"), np.nan)
-    summary["control_n"] = stats.get(("n", "control"), 0).fillna(0).astype(int)
-    summary["control_accuracy"] = stats.get(("accuracy", "control"), np.nan)
+    summary["n"] = column("n", "critical", 0).fillna(0).astype(int)
+    summary["accuracy"] = column("accuracy", "critical", np.nan)
+    summary["control_n"] = column("n", "control", 0).fillna(0).astype(int)
+    summary["control_accuracy"] = column("accuracy", "control", np.nan)
     summary = summary.reset_index()
     if not group_by:
         summary = summary.drop(columns="_all")
@@ -183,20 +251,24 @@ def slugify_model_name(model_name):
 OUTPUT_NAMES = {"pairs": "pairs_scored.csv", "details": "eval_results.csv", "summary": "eval_summary.json"}
 
 
-def output_prefix(pairs_path, childes_format):
-    """Filename prefix naming a run's inputs: 'childes_formatted_' for --childes-format, then
-    the pairs file's tag ('pairs.csv' -> '', 'pairs_pairwise.csv' -> 'pairwise_')."""
+def output_prefix(pairs_path, childes_format, score_target="full"):
+    """Filename prefix naming a run's inputs: 'followup_' for --score-target followup,
+    'childes_formatted_' for --childes-format, then the pairs file's tag ('pairs.csv' ->
+    '', 'pairs_pairwise.csv' -> 'pairwise_')."""
     stem = os.path.splitext(os.path.basename(pairs_path))[0]
     tag = "" if stem == "pairs" else stem.removeprefix("pairs_") + "_"
-    return ("childes_formatted_" if childes_format else "") + tag
+    return (("followup_" if score_target == "followup" else "")
+            + ("childes_formatted_" if childes_format else "") + tag)
 
 
 def output_paths(output_dir, model_key, prefix):
     """{'pairs', 'details', 'summary'} -> <output_dir>/<model_key>/<prefix><name>, creating
     the model's directory."""
     model_dir = os.path.join(output_dir, model_key)
-    os.makedirs(model_dir, exist_ok=True)
-    return {kind: os.path.join(model_dir, prefix + name) for kind, name in OUTPUT_NAMES.items()}
+    paths = {kind: os.path.join(model_dir, prefix + name) for kind, name in OUTPUT_NAMES.items()}
+    # a prefix may name a subdirectory ('sem_versions/followup_')
+    os.makedirs(os.path.dirname(paths["pairs"]), exist_ok=True)
+    return paths
 
 
 def apply_childes_format(pairs_df):
@@ -207,8 +279,10 @@ def apply_childes_format(pairs_df):
     return pairs_df
 
 
-def load_model(model_name, device, cache_dir):
-    """Load any causal LM (gpt2, Llama, etc.) and its tokenizer via the Auto* classes."""
+def load_model(model_name, device, cache_dir, max_gpu_memory=None):
+    """Load any causal LM (gpt2, Llama, etc.) and its tokenizer via the Auto* classes.
+    max_gpu_memory (e.g. "5GiB") shards the model across every visible GPU with at most
+    that much on each, for GPUs that are partly taken by other jobs."""
     tokenizer = AutoTokenizer.from_pretrained(model_name, cache_dir=cache_dir, trust_remote_code=True)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
@@ -223,9 +297,16 @@ def load_model(model_name, device, cache_dir):
         dtype = torch.float16
     else:
         dtype = torch.bfloat16
-    model = AutoModelForCausalLM.from_pretrained(
-        model_name, cache_dir=cache_dir, torch_dtype=dtype, trust_remote_code=True
-    ).to(device)
+    if max_gpu_memory:
+        max_memory = {i: max_gpu_memory for i in range(torch.cuda.device_count())}
+        model = AutoModelForCausalLM.from_pretrained(
+            model_name, cache_dir=cache_dir, torch_dtype=dtype, trust_remote_code=True,
+            device_map="auto", max_memory=max_memory,
+        )
+    else:
+        model = AutoModelForCausalLM.from_pretrained(
+            model_name, cache_dir=cache_dir, torch_dtype=dtype, trust_remote_code=True
+        ).to(device)
     model.eval()
     return model, tokenizer
 
@@ -235,16 +316,20 @@ def run_eval_for_model(model_name, pairs_df, args, prefix):
     print(f"\n=== {model_name} ===")
     print(f"Loading {model_name} on {args.device} (cache: {args.cache_dir or 'huggingface_hub default'})...")
     model, tokenizer = load_model(model_name, args.device, args.cache_dir)
-
-    cache = build_logprob_cache(pairs_df, model, tokenizer, args.device)
-    scored_pairs = score_pairs(pairs_df, cache)
-    results = score_assertions(scored_pairs)
-
+    evaluate_loaded(model, tokenizer, model_name, pairs_df, args.output_dir, args.device, args.score_target, prefix)
     del model
     if args.device == "cuda":
         torch.cuda.empty_cache()
 
-    paths = output_paths(args.output_dir, slugify_model_name(model_name), prefix)
+
+def evaluate_loaded(model, tokenizer, model_name, pairs_df, output_dir, device, score_target, prefix):
+    """Score pairs_df with an already-loaded model and write its outputs to
+    <output_dir>/<model>/ (scripts/eval_sem_versions.py reuses one load for many files)."""
+    cache = build_logprob_cache(pairs_df, model, tokenizer, device, score_target)
+    scored_pairs = score_pairs(pairs_df, cache, score_target)
+    results = score_assertions(scored_pairs)
+
+    paths = output_paths(output_dir, slugify_model_name(model_name), prefix)
     pairs_output, details_output, summary_output = paths["pairs"], paths["details"], paths["summary"]
 
     scored_pairs.to_csv(pairs_output, index=False)
@@ -296,6 +381,13 @@ def main():
         "--childes-format", action="store_true",
         help="Score sentences in CHILDES transcript style (lowercase, space before punctuation).",
     )
+    parser.add_argument(
+        "--score-target", choices=["full", "followup"], default="full",
+        help="full: mean logprob of the whole item. followup: for multi-sentence items "
+             "(a B: turn, a second sentence, or a sem/prag ', and'/', but' clause), mean "
+             "logprob of the last follow-up only, given the rest as context; "
+             "single-sentence items are still scored whole. Outputs get a 'followup_' prefix.",
+    )
     args = parser.parse_args()
     models = args.models or [
         "BabyLM-community/BabyLM-2026-Baseline-GPT2-Strict", "BabyLM-community/babylm-baseline-100m-gpt-bert-causal-focus", "gpt2", "mistralai/Mistral-7B-Instruct-v0.3", "meta-llama/Llama-3.1-8B", "meta-llama/Llama-3.1-8B-Instruct",
@@ -306,7 +398,7 @@ def main():
         raise SystemExit(f"No rows found in {args.pairs}")
     if args.childes_format:
         pairs_df = apply_childes_format(pairs_df)
-    prefix = output_prefix(args.pairs, args.childes_format)
+    prefix = output_prefix(args.pairs, args.childes_format, args.score_target)
 
     for model_name in models:
         run_eval_for_model(model_name, pairs_df, args, prefix)

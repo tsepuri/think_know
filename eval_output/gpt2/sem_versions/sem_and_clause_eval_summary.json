@@ -1,0 +1,51 @@
+{
+  "model": "gpt2",
+  "n_assertions": 300,
+  "overall_accuracy": 0.647,
+  "overall_control_accuracy": NaN,
+  "by_phenomenon": [
+    {
+      "phenomenon": "Entailment",
+      "n": 100,
+      "accuracy": 0.65,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "n": 200,
+      "accuracy": 0.645,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ],
+  "by_phenomenon_subtype_matrix_type": [
+    {
+      "phenomenon": "Entailment",
+      "subtype": "cancelability",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.65,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "negation",
+      "matrix_type": "declarative",
+      "n": 100,
+      "accuracy": 0.58,
+      "control_n": 0,
+      "control_accuracy": null
+    },
+    {
+      "phenomenon": "Projection",
+      "subtype": "polar",
+      "matrix_type": "polar_question",
+      "n": 100,
+      "accuracy": 0.71,
+      "control_n": 0,
+      "control_accuracy": null
+    }
+  ]
+}

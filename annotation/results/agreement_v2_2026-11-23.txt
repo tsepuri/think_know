@@ -1,0 +1,106 @@
+           labels  overlap  unsure
+annotator                         
+pp            115       20    0.03
+tsepuri        14        5    0.00 
+
+## Inter-rater reliability (overlap items both coders labelled)
+
+pp vs tsepuri, n=3 items
+  overall:       agreement 1.000 [0.44, 1.00] (n=3), kappa 1.000
+  declarative:   agreement 1.000 [0.44, 1.00] (n=3), kappa 1.000 (coded declarative: pp 2, tsepuri 2)
+  interrogative: agreement 1.000 [0.44, 1.00] (n=3), kappa nan (coded interrogative: pp 0, tsepuri 0)
+  polar (items both call the same clausal category): agreement 1.000 [0.34, 1.00] (n=2), kappa nan
+
+## Parsers vs. human labels (128 judgments of 125 items; unclear dropped)
+
+### all
+                                             %gra original               %gra post hoc               CAIT original               CAIT post hoc
+overall accuracy                0.820 [0.74, 0.88] (n=128)  0.859 [0.79, 0.91] (n=128)  0.836 [0.76, 0.89] (n=128)  0.844 [0.77, 0.90] (n=128)
+overall kappa                                        0.767                       0.816                       0.784                       0.795
+declarative recall               0.917 [0.80, 0.97] (n=48)   0.917 [0.80, 0.97] (n=48)   0.938 [0.83, 0.98] (n=48)   0.938 [0.83, 0.98] (n=48)
+declarative precision            0.898 [0.78, 0.96] (n=49)   0.898 [0.78, 0.96] (n=49)   0.918 [0.81, 0.97] (n=49)   0.918 [0.81, 0.97] (n=49)
+interrogative recall             0.733 [0.48, 0.89] (n=15)   0.933 [0.70, 0.99] (n=15)   0.933 [0.70, 0.99] (n=15)   0.933 [0.70, 0.99] (n=15)
+interrogative precision          0.733 [0.48, 0.89] (n=15)   0.824 [0.59, 0.94] (n=17)   0.737 [0.51, 0.88] (n=19)   0.778 [0.55, 0.91] (n=18)
+polar accuracy (human clausal)   0.952 [0.87, 0.98] (n=63)   0.952 [0.87, 0.98] (n=63)   0.968 [0.89, 0.99] (n=63)   0.952 [0.87, 0.98] (n=63)
+polar recall                      0.667 [0.35, 0.88] (n=9)    0.889 [0.56, 0.98] (n=9)    0.778 [0.45, 0.94] (n=9)    0.889 [0.56, 0.98] (n=9)
+polar precision                   1.000 [0.61, 1.00] (n=6)   0.800 [0.49, 0.94] (n=10)    1.000 [0.65, 1.00] (n=7)   0.800 [0.49, 0.94] (n=10)
+
+### think
+                                            %gra original              %gra post hoc              CAIT original              CAIT post hoc
+overall accuracy                0.855 [0.75, 0.92] (n=62)  0.871 [0.77, 0.93] (n=62)  0.871 [0.77, 0.93] (n=62)  0.871 [0.77, 0.93] (n=62)
+overall kappa                                       0.726                      0.756                      0.751                      0.751
+declarative recall              0.929 [0.81, 0.98] (n=42)  0.929 [0.81, 0.98] (n=42)  0.952 [0.84, 0.99] (n=42)  0.952 [0.84, 0.99] (n=42)
+declarative precision           0.951 [0.84, 0.99] (n=41)  0.951 [0.84, 0.99] (n=41)  0.952 [0.84, 0.99] (n=42)  0.952 [0.84, 0.99] (n=42)
+interrogative recall                                  n=0                        n=0                        n=0                        n=0
+interrogative precision          0.000 [0.00, 0.79] (n=1)   0.000 [0.00, 0.79] (n=1)   0.000 [0.00, 0.79] (n=1)   0.000 [0.00, 0.79] (n=1)
+polar accuracy (human clausal)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)  0.976 [0.88, 1.00] (n=42)
+polar recall                     0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)   0.800 [0.38, 0.96] (n=5)
+polar precision                  1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)   1.000 [0.51, 1.00] (n=4)
+
+### know
+                                            %gra original              %gra post hoc              CAIT original              CAIT post hoc
+overall accuracy                0.788 [0.67, 0.87] (n=66)  0.848 [0.74, 0.92] (n=66)  0.803 [0.69, 0.88] (n=66)  0.818 [0.71, 0.89] (n=66)
+overall kappa                                       0.715                      0.793                      0.723                      0.746
+declarative recall               0.833 [0.44, 0.97] (n=6)   0.833 [0.44, 0.97] (n=6)   0.833 [0.44, 0.97] (n=6)   0.833 [0.44, 0.97] (n=6)
+declarative precision            0.625 [0.31, 0.86] (n=8)   0.625 [0.31, 0.86] (n=8)   0.714 [0.36, 0.92] (n=7)   0.714 [0.36, 0.92] (n=7)
+interrogative recall            0.733 [0.48, 0.89] (n=15)  0.933 [0.70, 0.99] (n=15)  0.933 [0.70, 0.99] (n=15)  0.933 [0.70, 0.99] (n=15)
+interrogative precision         0.786 [0.52, 0.92] (n=14)  0.875 [0.64, 0.97] (n=16)  0.778 [0.55, 0.91] (n=18)  0.824 [0.59, 0.94] (n=17)
+polar accuracy (human clausal)  0.905 [0.71, 0.97] (n=21)  0.905 [0.71, 0.97] (n=21)  0.952 [0.77, 0.99] (n=21)  0.905 [0.71, 0.97] (n=21)
+polar recall                     0.500 [0.15, 0.85] (n=4)   1.000 [0.51, 1.00] (n=4)   0.750 [0.30, 0.95] (n=4)   1.000 [0.51, 1.00] (n=4)
+polar precision                  1.000 [0.34, 1.00] (n=2)   0.667 [0.30, 0.90] (n=6)   1.000 [0.44, 1.00] (n=3)   0.667 [0.30, 0.90] (n=6)
+
+### human (rows) vs %gra post hoc (columns)
+gra                 NP  PP  declarative  discourse  interrogative  matrix_wh_question  none  parenthetical  so  All
+human                                                                                                              
+NP                   9   0            2          0              0                   0     0              0   0   11
+PP                   0   2            0          0              0                   0     0              0   0    2
+declarative          0   1           44          0              1                   0     2              0   0   48
+discourse            0   0            0          1              2                   0     0              0   0    3
+interrogative        0   0            0          1             14                   0     0              0   0   15
+matrix_wh_question   0   0            1          0              0                   8     0              0   0    9
+none                 0   0            1          0              0                   0    28              1   0   30
+parenthetical        0   1            1          0              0                   0     4              0   0    6
+so                   0   0            0          0              0                   0     0              0   4    4
+All                  9   4           49          2             17                   8    34              1   4  128
+
+### human (rows) vs CAIT post hoc (columns)
+cait                (no parse)  NP  PP  declarative  discourse  interrogative  matrix_wh_question  none  so  All
+human                                                                                                           
+NP                           0   8   0            1          0              0                   0     2   0   11
+PP                           0   0   2            0          0              0                   0     0   0    2
+declarative                  0   1   0           45          0              1                   0     1   0   48
+discourse                    0   0   0            0          1              2                   0     0   0    3
+interrogative                0   0   0            0          0             14                   0     1   0   15
+matrix_wh_question           0   0   0            1          0              0                   7     1   0    9
+none                         1   0   0            1          0              1                   0    27   0   30
+parenthetical                0   0   0            1          0              0                   0     5   0    6
+so                           0   0   0            0          0              0                   0     0   4    4
+All                          1   9   2           49          1             18                   7    37   4  128
+
+### items where either parser disagrees with the coder (25)
+      item annotator              human  polar                gra          cait                                                                  gloss
+think-0214        pp               none  False        declarative   declarative                                                think you like it a lot
+ know-0218        pp          discourse  False      interrogative interrogative                                                              know what
+think-0229        pp matrix_wh_question  False        declarative   declarative speaking of which Honey when do you think you wanna get a big girl bed
+ know-0052        pp      parenthetical  False        declarative   declarative yeah that's enough okay Owen you know I'd like to try to get you to...
+think-0055        pp        declarative  False                 PP          none and some like I think like for Thanksgiving I gave her a project to...
+ know-0242        pp      interrogative  False          discourse interrogative                  you know what I could spell I could spell baby sitter
+ know-0243        pp        declarative  False               none            NP and she said I know somewhere somewhere you could go that has got v...
+think-0247        pp      parenthetical  False               none          none well the first one I mean I I read her this I think second and on t...
+ know-0062        pp               none  False      parenthetical          none                                             yeah I know I totally know
+ know-0251        pp               none  False               none    (no parse)                                                                no know
+think-0252        pp                 NP  False                 NP          none                                        thought the caterpillar crossly
+ know-0260        pp                 NP  False        declarative            NP                     you know me I don't mind I love pancakes for lunch
+ know-0261        pp matrix_wh_question  False matrix_wh_question          none                                   what foods do you think that he knew
+ know-0270        pp                 NP  False                 NP          none this one was wearing shoes while the other one was wearing sneakers...
+think-0274        pp        declarative  False               none   declarative                                                     I thought you know
+ know-0275        pp                 NP  False        declarative            NP                                                  you know that one huh
+ know-0276        pp      interrogative  False      interrogative          none                        there's his hat don't know if his hat comes off
+ know-0277        pp                 NP  False                 NP   declarative                   like she knows the cup you're sposta drink out of it
+think-0284        pp        declarative  False      interrogative interrogative    because I think what happened was Joe jumped into the paddling pool
+ know-0288        pp          discourse  False      interrogative interrogative                                                               know why
+ know-0301        pp               none  False               none interrogative                                   I don't know what's that turtle like
+think-0305        pp      parenthetical  False               none          none                               were your boots making noise you thought
+think-0226        pp      parenthetical  False               none          none                                                   it comes out I think
+ know-0044        pp      parenthetical  False                 PP          none the only thing we get in new york City you know for people that don...
+ know-0313   tsepuri      parenthetical  False               none          none                                                  the next thing I knew

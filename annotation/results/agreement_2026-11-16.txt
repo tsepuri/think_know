@@ -1,0 +1,115 @@
+           labels  overlap  unsure
+annotator                         
+pp            119       40    0.04
+tsepuri       109       37    0.01 
+
+## Inter-rater reliability (overlap items both coders labelled)
+
+pp vs tsepuri, n=37 items
+  overall:       agreement 0.919 [0.79, 0.97] (n=37), kappa 0.878
+  declarative:   agreement 0.973 [0.86, 1.00] (n=37), kappa 0.946 (coded declarative: pp 19, tsepuri 20)
+  interrogative: agreement 1.000 [0.91, 1.00] (n=37), kappa 1.000 (coded interrogative: pp 2, tsepuri 2)
+  polar (items both call the same clausal category): agreement 0.952 [0.77, 0.99] (n=21), kappa 0.774
+  disagreements: think-0003 (ellipsis / parenthetical), think-0008 (NP / declarative), think-0022 (ellipsis / matrix_wh_question)
+
+## Parsers vs. human labels (225 judgments of 188 items; unclear dropped)
+
+### all
+                                             %gra original               %gra post hoc               CAIT original               CAIT post hoc
+overall accuracy                0.813 [0.76, 0.86] (n=225)  0.880 [0.83, 0.92] (n=225)  0.831 [0.78, 0.87] (n=225)  0.853 [0.80, 0.89] (n=225)
+overall kappa                                        0.739                       0.825                       0.757                       0.786
+declarative recall              0.858 [0.78, 0.91] (n=113)  0.947 [0.89, 0.98] (n=113)  0.885 [0.81, 0.93] (n=113)  0.920 [0.86, 0.96] (n=113)
+declarative precision            0.990 [0.94, 1.00] (n=98)  0.991 [0.95, 1.00] (n=108)  0.990 [0.95, 1.00] (n=101)  0.981 [0.93, 0.99] (n=106)
+interrogative recall             1.000 [0.85, 1.00] (n=21)   0.952 [0.77, 0.99] (n=21)   1.000 [0.85, 1.00] (n=21)   0.905 [0.71, 0.97] (n=21)
+interrogative precision          0.913 [0.73, 0.98] (n=23)   1.000 [0.84, 1.00] (n=20)   0.913 [0.73, 0.98] (n=23)   1.000 [0.83, 1.00] (n=19)
+polar accuracy (human clausal)  0.866 [0.80, 0.91] (n=134)  0.881 [0.81, 0.93] (n=134)  0.881 [0.81, 0.93] (n=134)  0.881 [0.81, 0.93] (n=134)
+polar recall                     0.591 [0.39, 0.77] (n=22)   0.682 [0.47, 0.84] (n=22)   0.682 [0.47, 0.84] (n=22)   0.682 [0.47, 0.84] (n=22)
+polar precision                  0.591 [0.39, 0.77] (n=22)   0.625 [0.43, 0.79] (n=24)   0.625 [0.43, 0.79] (n=24)   0.625 [0.43, 0.79] (n=24)
+
+### think
+                                             %gra original               %gra post hoc               CAIT original               CAIT post hoc
+overall accuracy                0.789 [0.71, 0.85] (n=128)  0.875 [0.81, 0.92] (n=128)  0.812 [0.74, 0.87] (n=128)  0.844 [0.77, 0.90] (n=128)
+overall kappa                                        0.571                       0.714                       0.600                       0.646
+declarative recall               0.845 [0.76, 0.90] (n=97)   0.938 [0.87, 0.97] (n=97)   0.876 [0.80, 0.93] (n=97)   0.918 [0.85, 0.96] (n=97)
+declarative precision            0.988 [0.93, 1.00] (n=83)   0.989 [0.94, 1.00] (n=92)   0.988 [0.94, 1.00] (n=86)   0.978 [0.92, 0.99] (n=91)
+interrogative recall                                   n=0                         n=0                         n=0                         n=0
+interrogative precision                                n=0                         n=0                         n=0                         n=0
+polar accuracy (human clausal)   0.897 [0.82, 0.94] (n=97)   0.918 [0.85, 0.96] (n=97)   0.918 [0.85, 0.96] (n=97)   0.918 [0.85, 0.96] (n=97)
+polar recall                     0.667 [0.44, 0.84] (n=18)   0.778 [0.55, 0.91] (n=18)   0.778 [0.55, 0.91] (n=18)   0.778 [0.55, 0.91] (n=18)
+polar precision                  0.750 [0.51, 0.90] (n=16)   0.778 [0.55, 0.91] (n=18)   0.778 [0.55, 0.91] (n=18)   0.778 [0.55, 0.91] (n=18)
+
+### know
+                                            %gra original              %gra post hoc              CAIT original              CAIT post hoc
+overall accuracy                0.845 [0.76, 0.90] (n=97)  0.887 [0.81, 0.94] (n=97)  0.856 [0.77, 0.91] (n=97)  0.866 [0.78, 0.92] (n=97)
+overall kappa                                       0.798                      0.848                      0.804                      0.817
+declarative recall              0.938 [0.72, 0.99] (n=16)  1.000 [0.81, 1.00] (n=16)  0.938 [0.72, 0.99] (n=16)  0.938 [0.72, 0.99] (n=16)
+declarative precision           1.000 [0.80, 1.00] (n=15)  1.000 [0.81, 1.00] (n=16)  1.000 [0.80, 1.00] (n=15)  1.000 [0.80, 1.00] (n=15)
+interrogative recall            1.000 [0.85, 1.00] (n=21)  0.952 [0.77, 0.99] (n=21)  1.000 [0.85, 1.00] (n=21)  0.905 [0.71, 0.97] (n=21)
+interrogative precision         0.913 [0.73, 0.98] (n=23)  1.000 [0.84, 1.00] (n=20)  0.913 [0.73, 0.98] (n=23)  1.000 [0.83, 1.00] (n=19)
+polar accuracy (human clausal)  0.784 [0.63, 0.89] (n=37)  0.784 [0.63, 0.89] (n=37)  0.784 [0.63, 0.89] (n=37)  0.784 [0.63, 0.89] (n=37)
+polar recall                     0.250 [0.05, 0.70] (n=4)   0.250 [0.05, 0.70] (n=4)   0.250 [0.05, 0.70] (n=4)   0.250 [0.05, 0.70] (n=4)
+polar precision                  0.167 [0.03, 0.56] (n=6)   0.167 [0.03, 0.56] (n=6)   0.167 [0.03, 0.56] (n=6)   0.167 [0.03, 0.56] (n=6)
+
+### human (rows) vs %gra post hoc (columns)
+gra                 NP  PP  declarative  ellipsis  infinitival  interrogative  matrix_wh_question  All
+human                                                                                                 
+NP                  15   1            0         1            0              0                   0   17
+PP                   0   2            0         3            0              0                   0    5
+declarative          6   0          107         0            0              0                   0  113
+ellipsis             0   0            0        45            0              0                   1   46
+interrogative        0   0            0         1            0             20                   0   21
+matrix_wh_question   0   0            1         1            0              0                   9   11
+parenthetical        1   0            0         8            3              0                   0   12
+All                 22   3          108        59            3             20                  10  225
+
+### human (rows) vs CAIT post hoc (columns)
+cait                NP  PP  declarative  ellipsis  interrogative  matrix_wh_question  parenthetical  All
+human                                                                                                   
+NP                  14   0            1         2              0                   0              0   17
+PP                   0   2            0         3              0                   0              0    5
+declarative          5   0          104         3              0                   1              0  113
+ellipsis             0   0            0        45              0                   1              0   46
+interrogative        0   0            0         2             19                   0              0   21
+matrix_wh_question   0   0            0         1              0                   8              2   11
+parenthetical        0   0            1        10              0                   1              0   12
+All                 19   2          106        66             19                  11              2  225
+
+### items where either parser disagrees with the coder (37)
+      item annotator              human  polar                gra               cait                                                                  gloss
+think-0063   tsepuri        declarative  False                 NP           ellipsis                                                     do you think daddy
+ know-0001   tsepuri      parenthetical  False           ellipsis           ellipsis                                    we our life is one big crumb i know
+think-0064   tsepuri      parenthetical  False                 NP        declarative so oh boy I think I think the spoons he liked because he's used to ...
+think-0003   tsepuri      parenthetical  False           ellipsis           ellipsis                                                     and I just thought
+ know-0069   tsepuri                 NP  False                 NP           ellipsis                                                   no you wanna know ma
+think-0006   tsepuri                 PP  False           ellipsis           ellipsis      how_about anything else you can think of that would be very heavy
+think-0008   tsepuri        declarative   True                 NP        declarative                                                       do you think she
+think-0078   tsepuri        declarative   True        declarative matrix_wh_question    and now also which of the toys do you think that he liked the least
+think-0010   tsepuri matrix_wh_question  False matrix_wh_question      parenthetical                                              what do you think they're
+think-0011   tsepuri        declarative  False        declarative                 NP                                    I think the birds again you love it
+ know-0084   tsepuri      parenthetical  False           ellipsis           ellipsis                 but you know what if you put these two pieces together
+ know-0012   tsepuri      parenthetical  False        infinitival           ellipsis when she eats and she's been dipping it in and you know getting som...
+ know-0087   tsepuri      parenthetical  False           ellipsis matrix_wh_question           who my grandma grandma I know but which babysit did you have
+think-0092   tsepuri                 PP  False           ellipsis           ellipsis                                those are all the people I can think of
+think-0178   tsepuri      parenthetical  False           ellipsis           ellipsis                                     nine plus seven is sixteen I think
+ know-0179   tsepuri        declarative  False        declarative           ellipsis       you know she said that shape in the dark might not have been bad
+think-0024   tsepuri        declarative  False                 NP                 NP                                  and you said that she might think the
+ know-0200   tsepuri      parenthetical  False           ellipsis           ellipsis                                                yes it fell down I know
+ know-0001        pp      parenthetical  False           ellipsis           ellipsis                                    we our life is one big crumb i know
+ know-0099        pp                 NP  False           ellipsis           ellipsis                    that was something I didn't think he was gonna know
+think-0006        pp                 PP  False           ellipsis           ellipsis      how_about anything else you can think of that would be very heavy
+think-0008        pp                 NP  False                 NP        declarative                                                       do you think she
+think-0110        pp      parenthetical  False           ellipsis           ellipsis                                                   one of these I think
+think-0010        pp matrix_wh_question  False matrix_wh_question      parenthetical                                              what do you think they're
+think-0011        pp        declarative  False        declarative                 NP                                    I think the birds again you love it
+ know-0012        pp      parenthetical  False        infinitival           ellipsis when she eats and she's been dipping it in and you know getting som...
+think-0124        pp matrix_wh_question  False           ellipsis           ellipsis                                                          whaddya think
+think-0022        pp           ellipsis  False matrix_wh_question matrix_wh_question                                                      what do you think
+think-0141        pp        declarative  False                 NP                 NP                                           think white one called white
+think-0024        pp        declarative  False                 NP                 NP                                  and you said that she might think the
+ know-0159        pp      interrogative   True           ellipsis           ellipsis                                                          you know what
+ know-0160        pp      parenthetical  False        infinitival           ellipsis but he definitely is interested in self feeding with a spoon so he ...
+think-0165        pp matrix_wh_question  False        declarative matrix_wh_question                                           how far you think you can go
+think-0166        pp        declarative  False        declarative           ellipsis I mean she I think that last time we were here I think she played w...
+think-0169        pp        declarative   True                 NP        declarative                                  do you think this clown's fat or thin
+ know-0038        pp      interrogative   True      interrogative           ellipsis                                              you know what sweetie pie
+ know-0039        pp                 NP  False                 PP                 NP                                                 I do know that by this

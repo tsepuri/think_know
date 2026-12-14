@@ -1,0 +1,325 @@
+{"annotator":"tsepuri","item":"think-0000","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":35950,"time":"2026-11-21T00:25:50.801Z"}
+{"annotator":"tsepuri","item":"think-0000","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3555,"time":"2026-11-21T00:25:57.624Z"}
+{"annotator":"pp","item":"know-0211","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":370440,"time":"2026-11-21T23:33:29.950Z"}
+{"annotator":"pp","item":"think-0040","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":286994,"time":"2026-11-21T23:38:17.379Z"}
+{"annotator":"pp","item":"know-0212","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":273152,"time":"2026-11-21T23:42:50.947Z"}
+{"annotator":"pp","item":"know-0213","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":83073,"time":"2026-11-21T23:44:14.244Z"}
+{"annotator":"pp","item":"think-0041","matrix":"matrix_wh_question","embedded":"none","unsure":false,"notes":"","ms":7317733,"time":"2026-11-22T01:46:12.431Z"}
+{"annotator":"pp","item":"think-0214","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":35651,"time":"2026-11-22T01:46:48.240Z"}
+{"annotator":"pp","item":"know-0215","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"\"you know what\" no embedded clause?","ms":66534,"time":"2026-11-22T01:47:55.064Z"}
+{"annotator":"pp","item":"think-0042","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":28680632,"time":"2026-11-22T09:45:55.884Z"}
+{"annotator":"pp","item":"know-0216","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":16997,"time":"2026-11-22T09:46:13.021Z"}
+{"annotator":"pp","item":"think-0217","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":5042,"time":"2026-11-22T09:46:18.197Z"}
+{"annotator":"pp","item":"know-0043","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":4186,"time":"2026-11-22T09:46:22.611Z"}
+{"annotator":"pp","item":"know-0218","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":44307,"time":"2026-11-22T09:47:08.347Z"}
+{"annotator":"pp","item":"think-0219","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":8512,"time":"2026-11-22T09:47:17.001Z"}
+{"annotator":"pp","item":"know-0044","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"embedded clause of parenthetical??","ms":79038,"time":"2026-11-22T09:48:36.333Z"}
+{"annotator":"pp","item":"think-0220","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":9482,"time":"2026-11-22T09:48:45.954Z"}
+{"annotator":"pp","item":"think-0221","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3927,"time":"2026-11-22T09:48:49.991Z"}
+{"annotator":"pp","item":"know-0045","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":9447,"time":"2026-11-22T09:48:59.596Z"}
+{"annotator":"pp","item":"think-0222","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":4856,"time":"2026-11-22T09:49:04.564Z"}
+{"annotator":"pp","item":"think-0223","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3874,"time":"2026-11-22T09:49:08.547Z"}
+{"annotator":"pp","item":"think-0046","matrix":"declarative","embedded":"so","unsure":false,"notes":"","ms":11024,"time":"2026-11-22T09:49:19.710Z"}
+{"annotator":"pp","item":"think-0224","matrix":"matrix_wh_question","embedded":"none","unsure":false,"notes":"","ms":110941,"time":"2026-11-22T09:51:10.907Z"}
+{"annotator":"pp","item":"think-0225","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":10431,"time":"2026-11-22T09:51:21.485Z"}
+{"annotator":"pp","item":"know-0047","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":15103,"time":"2026-11-22T09:51:36.732Z"}
+{"annotator":"pp","item":"think-0226","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"embedded clause of parenthetical ?","ms":291663,"time":"2026-11-22T09:56:28.671Z"}
+{"annotator":"pp","item":"think-0227","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":8601,"time":"2026-11-22T09:56:37.403Z"}
+{"annotator":"pp","item":"think-0048","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":174044,"time":"2026-11-22T09:59:31.731Z"}
+{"annotator":"pp","item":"know-0228","matrix":"polar_question","embedded":"none","unsure":false,"notes":"","ms":19923,"time":"2026-11-22T09:59:51.797Z"}
+{"annotator":"pp","item":"think-0229","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":16484,"time":"2026-11-22T10:00:08.411Z"}
+{"annotator":"pp","item":"think-0049","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":217438,"time":"2026-11-22T10:03:46.045Z"}
+{"annotator":"pp","item":"know-0230","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":6300,"time":"2026-11-22T10:03:52.480Z"}
+{"annotator":"pp","item":"think-0231","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":49734,"time":"2026-11-22T10:04:42.346Z"}
+{"annotator":"pp","item":"know-0050","matrix":"polar_question","embedded":"NP","unsure":false,"notes":"","ms":21956,"time":"2026-11-22T10:05:04.472Z"}
+{"annotator":"pp","item":"know-0232","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":16521,"time":"2026-11-22T10:05:21.128Z"}
+{"annotator":"pp","item":"know-0050","matrix":"polar_question","embedded":"NP","unsure":false,"notes":"concealed question","ms":10438,"time":"2026-11-22T10:05:41.441Z"}
+{"annotator":"pp","item":"know-0232","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":12859,"time":"2026-11-22T10:05:54.523Z"}
+{"annotator":"pp","item":"think-0233","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":4230,"time":"2026-11-22T10:05:58.851Z"}
+{"annotator":"pp","item":"know-0051","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3314,"time":"2026-11-22T10:06:02.280Z"}
+{"annotator":"pp","item":"think-0234","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3805,"time":"2026-11-22T10:06:06.182Z"}
+{"annotator":"pp","item":"think-0235","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":8338,"time":"2026-11-22T10:06:14.813Z"}
+{"annotator":"pp","item":"think-0235","matrix":"declarative","embedded":"so","unsure":false,"notes":"","ms":2793,"time":"2026-11-22T10:06:20.171Z"}
+{"annotator":"pp","item":"know-0052","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":42708,"time":"2026-11-22T10:07:03.207Z"}
+{"annotator":"pp","item":"think-0236","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":96326,"time":"2026-11-22T10:08:39.764Z"}
+{"annotator":"pp","item":"think-0237","matrix":"polar_question","embedded":"PP","unsure":true,"notes":"","ms":825393,"time":"2026-11-22T10:22:25.397Z"}
+{"annotator":"pp","item":"know-0053","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":128545,"time":"2026-11-22T10:24:34.151Z"}
+{"annotator":"pp","item":"know-0238","matrix":"declarative","embedded":"none","unsure":false,"notes":"know in a relative clause modifying the noun before (the circus)","ms":78376,"time":"2026-11-22T10:25:52.761Z"}
+{"annotator":"pp","item":"think-0239","matrix":"imperative","embedded":"none","unsure":false,"notes":"","ms":7179,"time":"2026-11-22T10:26:00.087Z"}
+{"annotator":"pp","item":"think-0239","matrix":"imperative","embedded":"declarative","unsure":false,"notes":"","ms":12153,"time":"2026-11-22T10:26:15.232Z"}
+{"annotator":"pp","item":"know-0054","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":3782,"time":"2026-11-22T10:26:19.120Z"}
+{"annotator":"pp","item":"know-0240","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3722,"time":"2026-11-22T10:26:22.940Z"}
+{"annotator":"pp","item":"know-0241","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":10878,"time":"2026-11-22T10:26:33.950Z"}
+{"annotator":"pp","item":"know-0052","matrix":"parenthetical","embedded":"declarative","unsure":false,"notes":"","ms":8539,"time":"2026-11-22T10:27:42.041Z"}
+{"annotator":"pp","item":"know-0241","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2439,"time":"2026-11-22T10:28:11.064Z"}
+{"annotator":"pp","item":"think-0055","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":7047,"time":"2026-11-22T10:28:18.276Z"}
+{"annotator":"pp","item":"know-0242","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":9162,"time":"2026-11-22T10:28:27.579Z"}
+{"annotator":"pp","item":"know-0243","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6510,"time":"2026-11-22T10:28:34.441Z"}
+{"annotator":"pp","item":"know-0056","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3118,"time":"2026-11-22T10:28:37.674Z"}
+{"annotator":"pp","item":"know-0244","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":26071833,"time":"2026-11-22T17:43:09.862Z"}
+{"annotator":"pp","item":"know-0245","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":4124,"time":"2026-11-22T17:43:14.101Z"}
+{"annotator":"pp","item":"know-0057","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":12895,"time":"2026-11-22T17:43:27.129Z"}
+{"annotator":"pp","item":"know-0246","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4790,"time":"2026-11-22T17:43:32.028Z"}
+{"annotator":"pp","item":"think-0247","matrix":"parenthetical","embedded":"declarative","unsure":false,"notes":"","ms":280137,"time":"2026-11-22T17:48:12.479Z"}
+{"annotator":"pp","item":"know-0061","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3737,"time":"2026-11-22T17:48:16.316Z"}
+{"annotator":"pp","item":"know-0248","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3239,"time":"2026-11-22T17:48:19.653Z"}
+{"annotator":"pp","item":"know-0249","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"no do-support","ms":96978,"time":"2026-11-22T17:49:56.911Z"}
+{"annotator":"pp","item":"know-0062","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3653,"time":"2026-11-22T17:50:00.671Z"}
+{"annotator":"pp","item":"know-0250","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":10737,"time":"2026-11-22T17:50:11.548Z"}
+{"annotator":"pp","item":"know-0251","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3260,"time":"2026-11-22T17:50:14.920Z"}
+{"annotator":"pp","item":"think-0252","matrix":"declarative","embedded":"NP","unsure":true,"notes":"crossly modifying \"thought\"?","ms":110161,"time":"2026-11-22T17:52:05.415Z"}
+{"annotator":"pp","item":"think-0253","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3902,"time":"2026-11-22T17:52:09.408Z"}
+{"annotator":"pp","item":"think-0254","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"don't we\" as a tag question","ms":68411,"time":"2026-11-22T17:53:18.168Z"}
+{"annotator":"pp","item":"think-0255","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3602,"time":"2026-11-22T17:53:21.909Z"}
+{"annotator":"pp","item":"know-0256","matrix":"polar_question","embedded":"NP","unsure":false,"notes":"","ms":9193,"time":"2026-11-22T17:53:31.275Z"}
+{"annotator":"pp","item":"know-0257","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2814,"time":"2026-11-22T17:53:34.220Z"}
+{"annotator":"pp","item":"think-0258","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":5352,"time":"2026-11-22T17:53:39.735Z"}
+{"annotator":"pp","item":"know-0259","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":30012,"time":"2026-11-22T17:54:09.913Z"}
+{"annotator":"pp","item":"know-0260","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":7284,"time":"2026-11-22T17:54:17.342Z"}
+{"annotator":"pp","item":"know-0261","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"know is embedded under think","ms":274967,"time":"2026-11-22T17:58:52.649Z"}
+{"annotator":"pp","item":"think-0262","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":15084,"time":"2026-11-22T17:59:07.889Z"}
+{"annotator":"pp","item":"know-0263","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":14714,"time":"2026-11-22T17:59:22.752Z"}
+{"annotator":"pp","item":"know-0264","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4364,"time":"2026-11-22T17:59:27.248Z"}
+{"annotator":"pp","item":"know-0265","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":18028,"time":"2026-11-22T17:59:45.437Z"}
+{"annotator":"pp","item":"think-0266","matrix":"declarative","embedded":"unclear","unsure":false,"notes":"incomplete","ms":53120,"time":"2026-11-22T18:00:38.780Z"}
+{"annotator":"pp","item":"think-0267","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"isn't it\" as a tag","ms":14705,"time":"2026-11-22T18:00:53.655Z"}
+{"annotator":"pp","item":"think-0267","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"isn't it\" as a tag questin","ms":4743,"time":"2026-11-22T18:01:08.413Z"}
+{"annotator":"pp","item":"think-0267","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"isn't it\" as a tag question","ms":4153,"time":"2026-11-22T18:01:17.518Z"}
+{"annotator":"pp","item":"think-0268","matrix":"declarative","embedded":"none","unsure":false,"notes":"ellipsis","ms":27815,"time":"2026-11-22T18:01:45.608Z"}
+{"annotator":"pp","item":"know-0269","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2698,"time":"2026-11-22T18:01:48.442Z"}
+{"annotator":"pp","item":"know-0270","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":23216,"time":"2026-11-22T18:02:11.826Z"}
+{"annotator":"pp","item":"know-0271","matrix":"polar_question","embedded":"none","unsure":false,"notes":"","ms":4220,"time":"2026-11-22T18:02:16.180Z"}
+{"annotator":"pp","item":"know-0272","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3062,"time":"2026-11-22T18:02:19.377Z"}
+{"annotator":"pp","item":"think-0273","matrix":"polar_question","embedded":"so","unsure":false,"notes":"","ms":6174,"time":"2026-11-22T18:02:25.713Z"}
+{"annotator":"pp","item":"think-0274","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":32301,"time":"2026-11-22T18:02:58.248Z"}
+{"annotator":"pp","item":"know-0275","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":7208,"time":"2026-11-22T18:03:05.629Z"}
+{"annotator":"pp","item":"think-0274","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"might function as a question given the question mark?","ms":12216,"time":"2026-11-22T18:03:21.384Z"}
+{"annotator":"pp","item":"know-0275","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":1176,"time":"2026-11-22T18:03:22.697Z"}
+{"annotator":"pp","item":"know-0276","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":13834,"time":"2026-11-22T18:03:36.688Z"}
+{"annotator":"pp","item":"know-0277","matrix":"declarative","embedded":"NP","unsure":false,"notes":"sposta = supposed to?","ms":140651,"time":"2026-11-22T18:05:57.703Z"}
+{"annotator":"pp","item":"think-0278","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":34025,"time":"2026-11-22T18:06:31.934Z"}
+{"annotator":"pp","item":"think-0279","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3102,"time":"2026-11-22T18:06:35.176Z"}
+{"annotator":"pp","item":"know-0280","matrix":"polar_question","embedded":"none","unsure":false,"notes":"","ms":3484,"time":"2026-11-22T18:06:38.793Z"}
+{"annotator":"pp","item":"know-0281","matrix":"polar_question","embedded":"NP","unsure":false,"notes":"","ms":8177,"time":"2026-11-22T18:06:47.134Z"}
+{"annotator":"pp","item":"know-0282","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":3665,"time":"2026-11-22T18:06:50.935Z"}
+{"annotator":"pp","item":"think-0283","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":6589,"time":"2026-11-22T18:06:57.812Z"}
+{"annotator":"pp","item":"think-0284","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":11921,"time":"2026-11-22T18:07:09.894Z"}
+{"annotator":"pp","item":"think-0285","matrix":"matrix_wh_question","embedded":"none","unsure":false,"notes":"","ms":254609,"time":"2026-11-22T18:11:25.833Z"}
+{"annotator":"pp","item":"think-0286","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6213,"time":"2026-11-22T18:11:32.211Z"}
+{"annotator":"pp","item":"know-0287","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"\"don't you\" as a tag question","ms":16967,"time":"2026-11-22T18:11:49.339Z"}
+{"annotator":"pp","item":"know-0288","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"why instead of what","ms":32080,"time":"2026-11-22T18:12:21.594Z"}
+{"annotator":"pp","item":"know-0288","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"why instead of what","ms":475,"time":"2026-11-22T18:12:41.439Z"}
+{"annotator":"pp","item":"think-0289","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":12236,"time":"2026-11-22T18:12:53.836Z"}
+{"annotator":"pp","item":"know-0290","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4642,"time":"2026-11-22T18:12:58.618Z"}
+{"annotator":"pp","item":"think-0291","matrix":"polar_question","embedded":"so","unsure":false,"notes":"","ms":4489,"time":"2026-11-22T18:13:03.248Z"}
+{"annotator":"pp","item":"think-0292","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":7417,"time":"2026-11-22T18:13:10.827Z"}
+{"annotator":"pp","item":"know-0293","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2549,"time":"2026-11-22T18:13:13.516Z"}
+{"annotator":"pp","item":"know-0294","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":6838,"time":"2026-11-22T18:13:20.529Z"}
+{"annotator":"pp","item":"know-0295","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2345,"time":"2026-11-22T18:13:23.016Z"}
+{"annotator":"pp","item":"think-0296","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"can you\" as a tag question","ms":11519,"time":"2026-11-22T18:13:34.744Z"}
+{"annotator":"pp","item":"think-0297","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":5761,"time":"2026-11-22T18:13:40.665Z"}
+{"annotator":"pp","item":"know-0298","matrix":"declarative","embedded":"PP","unsure":false,"notes":"","ms":5489,"time":"2026-11-22T18:13:46.325Z"}
+{"annotator":"pp","item":"know-0299","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":2995,"time":"2026-11-22T18:13:49.443Z"}
+{"annotator":"pp","item":"think-0300","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":9669,"time":"2026-11-22T18:13:59.284Z"}
+{"annotator":"pp","item":"know-0301","matrix":"declarative","embedded":"none","unsure":true,"notes":"it could be two sentences \"I don't know. What's that turtle like,\" or \"what's that turtle like\" as the embedded clause for \"know\" but subject and auxiliary are inverted","ms":147826,"time":"2026-11-22T18:16:27.478Z"}
+{"annotator":"pp","item":"know-0302","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":4320,"time":"2026-11-22T18:16:31.938Z"}
+{"annotator":"pp","item":"think-0303","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":3374,"time":"2026-11-22T18:16:35.468Z"}
+{"annotator":"pp","item":"think-0304","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":2704,"time":"2026-11-22T18:16:38.316Z"}
+{"annotator":"pp","item":"think-0305","matrix":"parenthetical","embedded":"interrogative","unsure":false,"notes":"","ms":26215,"time":"2026-11-22T18:17:04.692Z"}
+{"annotator":"pp","item":"think-0226","matrix":"parenthetical","embedded":"declarative","unsure":false,"notes":"embedded clause of parenthetical ?","ms":5710,"time":"2026-11-23T17:30:52.324Z"}
+{"annotator":"pp","item":"know-0044","matrix":"parenthetical","embedded":"declarative","unsure":false,"notes":"embedded clause of parenthetical??","ms":8024,"time":"2026-11-23T17:31:32.319Z"}
+{"annotator":"tsepuri","item":"know-0307","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":708209,"time":"2026-11-23T18:09:13.186Z"}
+{"annotator":"tsepuri","item":"think-0306","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":40606,"time":"2026-11-23T18:09:53.833Z"}
+{"annotator":"tsepuri","item":"think-0037","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":7401,"time":"2026-11-23T18:10:01.285Z"}
+{"annotator":"tsepuri","item":"think-0308","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":20576,"time":"2026-11-23T18:10:21.899Z"}
+{"annotator":"tsepuri","item":"know-0309","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":11065,"time":"2026-11-23T18:10:33.003Z"}
+{"annotator":"tsepuri","item":"think-0040","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6020,"time":"2026-11-23T18:10:39.127Z"}
+{"annotator":"tsepuri","item":"think-0310","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":10449,"time":"2026-11-23T18:10:49.614Z"}
+{"annotator":"tsepuri","item":"think-0311","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":2880,"time":"2026-11-23T18:10:52.523Z"}
+{"annotator":"tsepuri","item":"think-0041","matrix":"matrix_wh_question","embedded":"none","unsure":false,"notes":"","ms":35064,"time":"2026-11-23T18:11:27.627Z"}
+{"annotator":"tsepuri","item":"think-0312","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":77849,"time":"2026-11-23T18:12:45.513Z"}
+{"annotator":"tsepuri","item":"know-0313","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"continues on next utterance","ms":853006,"time":"2026-11-23T18:26:58.636Z"}
+{"annotator":"tsepuri","item":"think-0042","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":15819,"time":"2026-11-23T18:27:14.602Z"}
+{"annotator":"tsepuri","item":"know-0314","matrix":"polar_question","embedded":"NP","unsure":false,"notes":"","ms":16816,"time":"2026-11-23T18:27:31.455Z"}
+{"annotator":"tsepuri","item":"know-0315","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":13316,"time":"2026-11-30T17:28:43.014Z"}
+{"annotator":"tsepuri","item":"think-0046","matrix":"declarative","embedded":"so","unsure":false,"notes":"","ms":130863,"time":"2026-11-30T17:30:53.921Z"}
+{"annotator":"tsepuri","item":"think-0316","matrix":"imperative","embedded":"none","unsure":false,"notes":"","ms":20384,"time":"2026-11-30T17:31:14.349Z"}
+{"annotator":"tsepuri","item":"think-0317","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":33284,"time":"2026-11-30T17:31:47.679Z"}
+{"annotator":"tsepuri","item":"think-0048","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":46319,"time":"2026-11-30T17:32:34.038Z"}
+{"annotator":"tsepuri","item":"know-0318","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":229092,"time":"2026-11-30T17:36:23.181Z"}
+{"annotator":"tsepuri","item":"know-0319","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":6771,"time":"2026-11-30T17:36:30.048Z"}
+{"annotator":"tsepuri","item":"know-d000","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":1819966,"time":"2026-12-03T21:53:04.333Z"}
+{"annotator":"tsepuri","item":"know-d001","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":39560,"time":"2026-12-03T21:53:43.943Z"}
+{"annotator":"tsepuri","item":"know-d002","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":10510,"time":"2026-12-03T21:53:54.495Z"}
+{"annotator":"tsepuri","item":"know-d003","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":15489,"time":"2026-12-03T21:54:10.027Z"}
+{"annotator":"tsepuri","item":"know-d001","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":1251,"time":"2026-12-03T21:54:31.199Z"}
+{"annotator":"tsepuri","item":"know-d002","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":868,"time":"2026-12-03T21:54:32.099Z"}
+{"annotator":"tsepuri","item":"know-d003","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":910,"time":"2026-12-03T21:54:33.049Z"}
+{"annotator":"tsepuri","item":"know-d004","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":321982,"time":"2026-12-03T21:59:55.067Z"}
+{"annotator":"tsepuri","item":"think-d005","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":5446,"time":"2026-12-03T22:00:00.559Z"}
+{"annotator":"tsepuri","item":"think-d006","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"this is actually a declarative use but is used in an interrogative way","ms":45351,"time":"2026-12-03T22:00:45.952Z"}
+{"annotator":"tsepuri","item":"know-d007","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":45246,"time":"2026-12-03T22:01:31.243Z"}
+{"annotator":"tsepuri","item":"know-d008","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":16089,"time":"2026-12-03T22:01:47.373Z"}
+{"annotator":"tsepuri","item":"think-d009","matrix":"matrix_wh_question","embedded":"NP","unsure":false,"notes":"","ms":11943,"time":"2026-12-03T22:01:59.363Z"}
+{"annotator":"tsepuri","item":"know-d010","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":9550,"time":"2026-12-03T22:02:08.956Z"}
+{"annotator":"tsepuri","item":"think-d011","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":8960,"time":"2026-12-03T22:02:17.959Z"}
+{"annotator":"tsepuri","item":"think-d012","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":7020,"time":"2026-12-03T22:02:25.024Z"}
+{"annotator":"tsepuri","item":"think-d013","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"declarative but actually interrogative","ms":32412,"time":"2026-12-03T22:02:57.489Z"}
+{"annotator":"tsepuri","item":"know-d014","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":11804,"time":"2026-12-03T22:03:09.335Z"}
+{"annotator":"tsepuri","item":"know-d015","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":6087,"time":"2026-12-03T22:03:15.468Z"}
+{"annotator":"tsepuri","item":"think-d016","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":14996,"time":"2026-12-03T22:03:30.506Z"}
+{"annotator":"tsepuri","item":"think-d016","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":2258,"time":"2026-12-03T22:03:42.782Z"}
+{"annotator":"tsepuri","item":"think-d017","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":9147,"time":"2026-12-03T22:03:51.969Z"}
+{"annotator":"tsepuri","item":"know-d018","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":10348,"time":"2026-12-03T22:04:02.358Z"}
+{"annotator":"tsepuri","item":"know-d019","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":8559,"time":"2026-12-03T22:04:10.965Z"}
+{"annotator":"tsepuri","item":"think-d020","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":149146,"time":"2026-12-03T22:06:40.155Z"}
+{"annotator":"tsepuri","item":"know-d021","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":10512,"time":"2026-12-03T22:06:50.715Z"}
+{"annotator":"tsepuri","item":"know-d022","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":4885,"time":"2026-12-03T22:06:55.635Z"}
+{"annotator":"tsepuri","item":"know-d023","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":35528,"time":"2026-12-03T22:07:31.207Z"}
+{"annotator":"tsepuri","item":"think-d024","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":14325,"time":"2026-12-03T22:07:45.578Z"}
+{"annotator":"tsepuri","item":"think-d025","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":31474,"time":"2026-12-03T22:08:17.093Z"}
+{"annotator":"tsepuri","item":"know-d026","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":204292,"time":"2026-12-03T22:11:41.426Z"}
+{"annotator":"tsepuri","item":"think-d027","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":8055,"time":"2026-12-03T22:11:49.520Z"}
+{"annotator":"tsepuri","item":"think-d028","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":32928,"time":"2026-12-03T22:12:22.491Z"}
+{"annotator":"tsepuri","item":"think-d029","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"could be reframed as decl","ms":56438,"time":"2026-12-03T22:13:18.975Z"}
+{"annotator":"tsepuri","item":"know-d030","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":5003,"time":"2026-12-03T22:13:24.037Z"}
+{"annotator":"tsepuri","item":"think-d031","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":36642,"time":"2026-12-03T22:14:00.733Z"}
+{"annotator":"tsepuri","item":"know-d032","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":7312,"time":"2026-12-03T22:14:08.128Z"}
+{"annotator":"tsepuri","item":"know-d033","matrix":"parenthetical","embedded":"none","unsure":false,"notes":"","ms":55995,"time":"2026-12-03T22:15:04.170Z"}
+{"annotator":"tsepuri","item":"think-d034","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6974,"time":"2026-12-03T22:15:11.197Z"}
+{"annotator":"tsepuri","item":"know-d035","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":33557,"time":"2026-12-03T22:15:44.806Z"}
+{"annotator":"tsepuri","item":"think-d036","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":30810,"time":"2026-12-03T22:16:15.657Z"}
+{"annotator":"tsepuri","item":"think-d036","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":11195,"time":"2026-12-03T22:16:29.994Z"}
+{"annotator":"tsepuri","item":"know-d037","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":5976,"time":"2026-12-03T22:16:36.023Z"}
+{"annotator":"tsepuri","item":"know-d038","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":17189,"time":"2026-12-03T22:16:53.260Z"}
+{"annotator":"tsepuri","item":"know-d039","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":31378,"time":"2026-12-03T22:17:24.686Z"}
+{"annotator":"tsepuri","item":"know-d040","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":45138,"time":"2026-12-03T22:18:09.873Z"}
+{"annotator":"tsepuri","item":"know-d041","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":6701,"time":"2026-12-03T22:18:16.624Z"}
+{"annotator":"tsepuri","item":"think-d042","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"shortened decl use in fact","ms":151832,"time":"2026-12-03T22:20:48.501Z"}
+{"annotator":"tsepuri","item":"think-d042","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"shortened decl use in fact","ms":9257,"time":"2026-12-03T22:21:13.727Z"}
+{"annotator":"tsepuri","item":"think-d043","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":104314,"time":"2026-12-03T22:22:58.083Z"}
+{"annotator":"tsepuri","item":"know-d044","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":6475,"time":"2026-12-03T22:23:04.611Z"}
+{"annotator":"tsepuri","item":"think-d036","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6895,"time":"2026-12-03T22:24:35.439Z"}
+{"annotator":"tsepuri","item":"think-d031","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":10415,"time":"2026-12-03T22:24:56.522Z"}
+{"annotator":"tsepuri","item":"think-d017","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":24678,"time":"2026-12-03T22:34:53.155Z"}
+{"annotator":"tsepuri","item":"think-d013","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"declarative but actually interrogative","ms":12177,"time":"2026-12-03T22:35:20.320Z"}
+{"annotator":"tsepuri","item":"know-d014","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":38354,"time":"2026-12-03T22:35:58.725Z"}
+{"annotator":"tsepuri","item":"think-d016","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4308,"time":"2026-12-03T22:36:05.240Z"}
+{"annotator":"tsepuri","item":"think-d017","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":2469,"time":"2026-12-03T22:36:07.746Z"}
+{"annotator":"tsepuri","item":"know-d044","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4998,"time":"2026-12-03T22:36:18.804Z"}
+{"annotator":"tsepuri","item":"think-d045","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":6324,"time":"2026-12-03T22:36:25.177Z"}
+{"annotator":"tsepuri","item":"think-d046","matrix":"polar_question","embedded":"declarative","unsure":false,"notes":"","ms":42600,"time":"2026-12-03T22:37:07.827Z"}
+{"annotator":"tsepuri","item":"think-d047","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":60904,"time":"2026-12-03T22:38:08.787Z"}
+{"annotator":"tsepuri","item":"know-d048","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":7155,"time":"2026-12-03T22:38:15.988Z"}
+{"annotator":"tsepuri","item":"know-d049","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":8154,"time":"2026-12-03T22:38:24.189Z"}
+{"annotator":"tsepuri","item":"know-d050","matrix":"matrix_wh_question","embedded":"interrogative","unsure":false,"notes":"","ms":13107,"time":"2026-12-03T22:38:37.341Z"}
+{"annotator":"tsepuri","item":"know-d051","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":4720,"time":"2026-12-03T22:38:42.110Z"}
+{"annotator":"tsepuri","item":"know-d052","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":14187,"time":"2026-12-03T22:38:56.347Z"}
+{"annotator":"tsepuri","item":"know-d053","matrix":"declarative","embedded":"NP","unsure":false,"notes":"","ms":17534,"time":"2026-12-03T22:39:13.932Z"}
+{"annotator":"tsepuri","item":"know-d054","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":13304,"time":"2026-12-03T22:39:27.317Z"}
+{"annotator":"tsepuri","item":"think-d055","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":14946,"time":"2026-12-03T22:39:42.328Z"}
+{"annotator":"tsepuri","item":"know-d056","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":25305,"time":"2026-12-03T22:40:08.051Z"}
+{"annotator":"tsepuri","item":"know-d057","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":16509,"time":"2026-12-03T22:40:25.166Z"}
+{"annotator":"tsepuri","item":"think-d058","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":31044,"time":"2026-12-03T22:40:56.258Z"}
+{"annotator":"tsepuri","item":"know-d059","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":4252,"time":"2026-12-03T22:41:00.555Z"}
+{"annotator":"tsepuri","item":"know-d060","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":57870,"time":"2026-12-03T22:41:58.476Z"}
+{"annotator":"tsepuri","item":"know-d061","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":37549,"time":"2026-12-03T22:42:36.078Z"}
+{"annotator":"tsepuri","item":"know-d062","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":9591,"time":"2026-12-03T22:42:45.727Z"}
+{"annotator":"tsepuri","item":"know-d063","matrix":"you_know_what","embedded":"none","unsure":false,"notes":"","ms":3833,"time":"2026-12-03T22:42:49.604Z"}
+{"annotator":"tsepuri","item":"think-d064","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":8157,"time":"2026-12-03T22:42:57.828Z"}
+{"annotator":"tsepuri","item":"know-d065","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":13996,"time":"2026-12-03T22:43:11.876Z"}
+{"annotator":"tsepuri","item":"know-d066","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4658,"time":"2026-12-03T22:43:16.586Z"}
+{"annotator":"tsepuri","item":"know-d067","matrix":"matrix_wh_question","embedded":"interrogative","unsure":false,"notes":"","ms":14851,"time":"2026-12-03T22:43:31.544Z"}
+{"annotator":"tsepuri","item":"think-d068","matrix":"polar_question","embedded":"interrogative","unsure":false,"notes":"","ms":52416,"time":"2026-12-03T22:44:24.015Z"}
+{"annotator":"tsepuri","item":"know-d069","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":21057,"time":"2026-12-03T22:44:45.126Z"}
+{"annotator":"tsepuri","item":"think-d070","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":462276,"time":"2026-12-03T22:52:27.454Z"}
+{"annotator":"tsepuri","item":"know-d071","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":4686,"time":"2026-12-03T22:52:32.183Z"}
+{"annotator":"tsepuri","item":"think-d072","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":59874,"time":"2026-12-03T22:53:32.116Z"}
+{"annotator":"tsepuri","item":"think-d073","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":5855,"time":"2026-12-03T22:53:38.023Z"}
+{"annotator":"tsepuri","item":"think-d074","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":4200,"time":"2026-12-03T22:53:42.264Z"}
+{"annotator":"tsepuri","item":"know-d075","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":7376,"time":"2026-12-03T22:53:49.749Z"}
+{"annotator":"tsepuri","item":"think-d076","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":12305,"time":"2026-12-03T22:54:02.106Z"}
+{"annotator":"tsepuri","item":"think-d077","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":16831,"time":"2026-12-03T22:54:18.990Z"}
+{"annotator":"tsepuri","item":"know-d078","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":23886,"time":"2026-12-03T22:54:42.926Z"}
+{"annotator":"tsepuri","item":"think-d079","matrix":"unclear","embedded":"unclear","unsure":false,"notes":"","ms":56030,"time":"2026-12-03T22:55:39.004Z"}
+{"annotator":"tsepuri","item":"think-d080","matrix":"declarative","embedded":"PP","unsure":false,"notes":"","ms":32952,"time":"2026-12-03T22:56:12.018Z"}
+{"annotator":"tsepuri","item":"know-d081","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":12803,"time":"2026-12-03T22:56:24.871Z"}
+{"annotator":"pp","item":"know-d100","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":233258,"time":"2026-12-05T00:42:15.534Z"}
+{"annotator":"pp","item":"know-d104","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":39038,"time":"2026-12-06T06:48:37.797Z"}
+{"annotator":"pp","item":"know-d108","matrix":"declarative","embedded":"none","unsure":false,"notes":"period is missing after \"i know\"?","ms":195831,"time":"2026-12-06T06:51:53.844Z"}
+{"annotator":"pp","item":"know-d115","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":25954,"time":"2026-12-06T06:52:19.965Z"}
+{"annotator":"pp","item":"think-d132","matrix":"declarative","embedded":"NP","unsure":true,"notes":"missing comma between \"probably\" and \"what\"?","ms":223060,"time":"2026-12-06T06:56:03.321Z"}
+{"annotator":"pp","item":"think-d138","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"","ms":35857166,"time":"2026-12-06T16:53:40.763Z"}
+{"annotator":"pp","item":"think-d138","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"not sure what the sentence means, might be missing punctuations ","ms":47215,"time":"2026-12-06T16:58:24.805Z"}
+{"annotator":"pp","item":"think-d143","matrix":"declarative","embedded":"none","unsure":true,"notes":"not sure if \"Daddy shall we take him for a walk in the park\" is the embedded clause because the it's inverted","ms":464007,"time":"2026-12-06T17:06:09.087Z"}
+{"annotator":"pp","item":"know-d144","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":40106,"time":"2026-12-06T17:06:49.362Z"}
+{"annotator":"pp","item":"know-d147","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":6988,"time":"2026-12-06T17:06:56.526Z"}
+{"annotator":"pp","item":"know-d144","matrix":"declarative","embedded":"interrogative","unsure":true,"notes":"missing punctuations; might be a restart after \"why let me know when you're on\"","ms":79166,"time":"2026-12-06T17:08:22.545Z"}
+{"annotator":"pp","item":"know-d147","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":1746,"time":"2026-12-06T17:08:24.640Z"}
+{"annotator":"pp","item":"know-d149","matrix":"declarative","embedded":"none","unsure":false,"notes":"might be a speech error; restart after","ms":313510,"time":"2026-12-06T17:13:38.523Z"}
+{"annotator":"pp","item":"know-d149","matrix":"declarative","embedded":"none","unsure":true,"notes":"might be a speech error; restart after","ms":3048,"time":"2026-12-06T17:13:45.302Z"}
+{"annotator":"pp","item":"think-d153","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":11500,"time":"2026-12-06T17:13:57.079Z"}
+{"annotator":"pp","item":"know-d158","matrix":"declarative","embedded":"none","unsure":true,"notes":"missing comma between \"i don't know\" and \"did we ...\"","ms":2003670,"time":"2026-12-06T17:47:20.957Z"}
+{"annotator":"pp","item":"know-d161","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":18401,"time":"2026-12-06T17:47:39.534Z"}
+{"annotator":"pp","item":"think-d162","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":15052,"time":"2026-12-06T17:47:54.745Z"}
+{"annotator":"pp","item":"know-d168","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":20196,"time":"2026-12-06T17:48:15.113Z"}
+{"annotator":"pp","item":"think-d169","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"\"what you think it is\"","ms":690867,"time":"2026-12-06T17:59:46.219Z"}
+{"annotator":"pp","item":"know-d158","matrix":"declarative","embedded":"none","unsure":true,"notes":"\"i don't know\" and \"did we ...\" are probably two sentences","ms":21779,"time":"2026-12-06T18:00:19.896Z"}
+{"annotator":"pp","item":"think-d132","matrix":"declarative","embedded":"NP","unsure":true,"notes":" \"what do you think...\" after  \"probably\" might be a separate sentence ","ms":33882,"time":"2026-12-06T18:01:37.156Z"}
+{"annotator":"pp","item":"think-d169","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"\"what you think it is\"","ms":2374,"time":"2026-12-06T18:01:44.577Z"}
+{"annotator":"pp","item":"think-d171","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":15977,"time":"2026-12-06T18:02:00.816Z"}
+{"annotator":"pp","item":"think-d176","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":28418,"time":"2026-12-06T18:02:29.423Z"}
+{"annotator":"pp","item":"think-d184","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":12935,"time":"2026-12-06T18:02:42.539Z"}
+{"annotator":"pp","item":"think-d185","matrix":"declarative","embedded":"interrogative","unsure":true,"notes":"\"what a silly_billy\" is a wh-exclamative? not sure if it should be categorized as an interrogative","ms":555176,"time":"2026-12-06T18:11:58.066Z"}
+{"annotator":"pp","item":"know-d186","matrix":"declarative","embedded":"none","unsure":true,"notes":"\"you know\" and \"did you hide it\" are two separate sentences?","ms":391228,"time":"2026-12-06T18:18:29.567Z"}
+{"annotator":"pp","item":"think-d187","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":84296,"time":"2026-12-06T18:19:54.164Z"}
+{"annotator":"pp","item":"think-d169","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"\"what you think it is\"","ms":49720,"time":"2026-12-06T18:20:46.981Z"}
+{"annotator":"pp","item":"think-d187","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"\"why i thought...\"","ms":7194,"time":"2026-12-06T18:20:58.063Z"}
+{"annotator":"pp","item":"think-d187","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"\"why i thought...\"","ms":3295,"time":"2026-12-06T18:21:15.035Z"}
+{"annotator":"pp","item":"think-d188","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":7092,"time":"2026-12-06T18:21:22.293Z"}
+{"annotator":"pp","item":"know-d189","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":4038,"time":"2026-12-06T18:21:26.480Z"}
+{"annotator":"pp","item":"know-d190","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":1102268,"time":"2026-12-06T18:39:48.976Z"}
+{"annotator":"pp","item":"know-d191","matrix":"declarative","embedded":"none","unsure":false,"notes":"elided ","ms":1248890,"time":"2026-12-06T19:00:38.088Z"}
+{"annotator":"pp","item":"know-d192","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"followed by \"that\" but \"whether\" also appears after. not sure if it's a speech error","ms":7396463,"time":"2026-12-06T21:03:54.859Z"}
+{"annotator":"pp","item":"think-d193","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":196272,"time":"2026-12-06T21:07:11.474Z"}
+{"annotator":"pp","item":"think-d194","matrix":"declarative","embedded":"unclear","unsure":true,"notes":"not sure if \"if we're going...\" is the antecedent of a condition that's being cut off in the embedded clause","ms":31993505,"time":"2026-12-07T06:00:26.395Z"}
+{"annotator":"pp","item":"think-d195","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":16731,"time":"2026-12-07T06:00:43.298Z"}
+{"annotator":"pp","item":"think-d196","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":169210,"time":"2026-12-07T06:03:32.720Z"}
+{"annotator":"pp","item":"think-d176","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":37201,"time":"2026-12-07T06:04:49.905Z"}
+{"annotator":"pp","item":"think-d169","matrix":"declarative","embedded":"declarative","unsure":true,"notes":"\"what you think it is\" -- free relative clause?","ms":812080,"time":"2026-12-07T06:18:58.107Z"}
+{"annotator":"pp","item":"think-d196","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":2793,"time":"2026-12-07T06:19:04.760Z"}
+{"annotator":"pp","item":"think-d197","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":10454,"time":"2026-12-07T06:19:15.395Z"}
+{"annotator":"pp","item":"think-d198","matrix":"declarative","embedded":"PP","unsure":false,"notes":"","ms":8059,"time":"2026-12-07T06:19:23.637Z"}
+{"annotator":"pp","item":"think-d194","matrix":"declarative","embedded":"interrogative","unsure":true,"notes":"not sure if \"if we're going...\" is the antecedent of a condition that's being cut off in the embedded clause","ms":4511,"time":"2026-12-07T06:19:40.134Z"}
+{"annotator":"pp","item":"think-d198","matrix":"declarative","embedded":"PP","unsure":false,"notes":"","ms":1878,"time":"2026-12-07T06:19:55.262Z"}
+{"annotator":"pp","item":"know-d199","matrix":"declarative","embedded":"none","unsure":false,"notes":"\"I don't know\" and \"is that big car\" are two separate sentences?","ms":11342754,"time":"2026-12-07T09:28:58.402Z"}
+{"annotator":"pp","item":"know-d200","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":18708,"time":"2026-12-07T09:29:17.279Z"}
+{"annotator":"pp","item":"know-d201","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":80893,"time":"2026-12-07T09:30:38.523Z"}
+{"annotator":"pp","item":"know-d202","matrix":"declarative","embedded":"none","unsure":false,"notes":"","ms":19289,"time":"2026-12-07T09:30:57.986Z"}
+{"annotator":"pp","item":"know-d203","matrix":"you_know_what","embedded":"none","unsure":true,"notes":"","ms":178815,"time":"2026-12-07T09:33:57.085Z"}
+{"annotator":"pp","item":"know-d204","matrix":"polar_question","embedded":"declarative","unsure":true,"notes":"not sure if it's polar or declarative matrix","ms":87305,"time":"2026-12-07T09:35:24.740Z"}
+{"annotator":"pp","item":"think-d205","matrix":"declarative","embedded":"none","unsure":true,"notes":"\"think\" and \"am I spelling it the right way.\" might belong to separate sentences (or  am I spelling it the right way. is in quotation","ms":159191,"time":"2026-12-07T09:38:04.197Z"}
+{"annotator":"pp","item":"know-d206","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":11274,"time":"2026-12-07T09:38:15.641Z"}
+{"annotator":"pp","item":"know-d207","matrix":"declarative","embedded":"none","unsure":false,"notes":"\"I know\" and \"are these ears?\" separate sentences","ms":38129,"time":"2026-12-07T09:38:53.936Z"}
+{"annotator":"pp","item":"think-d208","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":10722,"time":"2026-12-07T09:39:09.952Z"}
+{"annotator":"pp","item":"think-d208","matrix":"matrix_wh_question","embedded":"declarative","unsure":false,"notes":"","ms":12951,"time":"2026-12-07T09:39:09.953Z"}
+{"annotator":"pp","item":"think-d209","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":26596,"time":"2026-12-07T09:39:36.753Z"}
+{"annotator":"pp","item":"know-d210","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":18557,"time":"2026-12-07T09:39:55.472Z"}
+{"annotator":"pp","item":"think-d211","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"maybe it's direct quotation?","ms":22094602,"time":"2026-12-07T15:48:11.397Z"}
+{"annotator":"pp","item":"know-d212","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":41205,"time":"2026-12-07T15:48:52.762Z"}
+{"annotator":"pp","item":"know-d212","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":2004,"time":"2026-12-07T15:49:30.454Z"}
+{"annotator":"pp","item":"think-d213","matrix":"declarative","embedded":"NP","unsure":true,"notes":"","ms":32449,"time":"2026-12-07T15:50:03.084Z"}
+{"annotator":"pp","item":"know-d212","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":2244,"time":"2026-12-07T15:50:09.359Z"}
+{"annotator":"pp","item":"think-d213","matrix":"declarative","embedded":"NP","unsure":true,"notes":"","ms":8483,"time":"2026-12-07T15:50:18.110Z"}
+{"annotator":"pp","item":"think-d214","matrix":"declarative","embedded":"none","unsure":false,"notes":"speech error? restart the sentence after \"I think\" bc there is another \"i think\" in the next sentence?","ms":101362,"time":"2026-12-07T15:51:59.694Z"}
+{"annotator":"pp","item":"think-d215","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":27703,"time":"2026-12-07T15:52:27.568Z"}
+{"annotator":"pp","item":"think-d214","matrix":"declarative","embedded":"none","unsure":false,"notes":"speech error? restart the sentence after \"I think\" bc there is another \"i think\" in the next sentence?","ms":68398,"time":"2026-12-07T15:53:39.815Z"}
+{"annotator":"pp","item":"think-d214","matrix":"declarative","embedded":"none","unsure":true,"notes":"speech error? restart the sentence after \"I think\" bc there is another \"i think\" in the next sentence?","ms":3276,"time":"2026-12-07T15:53:52.824Z"}
+{"annotator":"pp","item":"think-d215","matrix":"declarative","embedded":"declarative","unsure":false,"notes":"","ms":8121,"time":"2026-12-07T15:54:01.110Z"}
+{"annotator":"pp","item":"know-d216","matrix":"polar_question","embedded":"PP","unsure":false,"notes":"","ms":13616,"time":"2026-12-07T15:54:14.894Z"}
+{"annotator":"pp","item":"know-d216","matrix":"polar_question","embedded":"PP","unsure":false,"notes":"","ms":4407,"time":"2026-12-07T15:55:14.488Z"}
+{"annotator":"pp","item":"think-d217","matrix":"polar_question","embedded":"PP","unsure":false,"notes":"not sure if it's a polar quesiton without do support","ms":147108,"time":"2026-12-07T15:57:41.871Z"}
+{"annotator":"pp","item":"know-d218","matrix":"polar_question","embedded":"none","unsure":true,"notes":"not sure if they are two separate sentences. \"is that the light bulb?\" inverted word order?","ms":2853913,"time":"2026-12-07T16:45:15.997Z"}
+{"annotator":"pp","item":"know-d219","matrix":"declarative","embedded":"interrogative","unsure":false,"notes":"","ms":12323,"time":"2026-12-07T16:45:28.488Z"}
+{"annotator":"pp","item":"know-d212","matrix":"declarative","embedded":"interrogative","unsure":true,"notes":"not sure if \"if she played\" is the embedded clause of \"I don't know,\" or \"I don't know\" is an independent sentence, and \"if she played\" is the antecedent of a conditional","ms":81834,"time":"2026-12-07T16:46:55.826Z"}
+{"annotator":"pp","item":"know-d203","matrix":"you_know_what","embedded":"none","unsure":true,"notes":"speech error that is corrected later?","ms":33446,"time":"2026-12-07T16:47:52.948Z"}
